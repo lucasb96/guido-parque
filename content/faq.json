@@ -440,16 +440,23 @@
     {
         "id": "quem-vistoria",
         "cat": "vistoria",
-        "status": "informado",
+        "status": "oficial",
         "q": "Quem pode participar da vistoria? Posso levar alguém?",
-        "a": "<ul>\n<li>O <strong>proprietário</strong> ou alguém que <strong>conste no contrato</strong>.</li>\n<li>Pode levar <strong>1 acompanhante</strong>, que não precisa constar no contrato.</li>\n<li>Se ninguém do contrato puder ir, é preciso uma <strong>procuração</strong>.</li>\n<li>Para levar um <strong>engenheiro ou arquiteto particular</strong>, leve o <strong>contrato de prestação de serviços</strong> com o profissional.</li>\n<li>Um engenheiro ou representante da Cury acompanha a vistoria.</li>\n</ul>",
+        "a": "<ul>\n<li>O <strong>proprietário</strong> ou alguém que <strong>conste no contrato</strong>.</li>\n<li>Pode levar <strong>1 acompanhante</strong>, que não precisa constar no contrato.</li>\n<li>Se ninguém do contrato puder ir, é preciso uma <strong>procuração</strong>.</li>\n<li>Para levar um <strong>engenheiro, arquiteto ou empresa de vistoria</strong>, apresente uma <strong>cópia do contrato de prestação de serviços</strong> com o profissional.</li>\n<li>Um engenheiro ou representante da Cury acompanha a vistoria.</li>\n</ul>\n<p class=\"note\"><strong>Exigências da Cury para profissional contratado</strong> (e-mail \"Informativo Cury – Vistorias\", novembro de 2026). O profissional só entra na unidade se você apresentar:</p>\n<ol>\n<li>cópia do <strong>contrato de prestação de serviços</strong>;</li>\n<li>a <strong>ART recolhida</strong> no conselho profissional (CREA ou, para arquiteto, o RRT no CAU);</li>\n<li>no contrato, uma <strong>cláusula que autorize a divulgação do trabalho</strong>, de acordo com a LGPD e o Código de Ética do CREA.</li>\n</ol>\n<p><strong>Sem esses documentos, a Cury não faz a vistoria</strong>, o que pode atrasar a entrega das suas chaves. Ao contratar, peça ao profissional que já inclua a cláusula e emita a ART antes da data agendada.</p>",
         "tags": [
+            "ART",
+            "LGPD",
+            "RRT",
             "acompanhante",
-            "procuração",
-            "engenheiro",
             "arquiteto",
+            "contrato",
+            "empresa de vistoria",
+            "engenheiro",
+            "levar",
             "participar",
-            "levar"
+            "procuração",
+            "profissional",
+            "vistoriador"
         ],
         "src": [
             "1fmD7Ct2ofgkIGLUld3krUsf4ipz7OZbv",
@@ -457,7 +464,7 @@
         ],
         "sort": 16,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:02"
+        "updated_at": "2026-11-29 15:00:00"
     },
     {
         "id": "vistoria-reprovada",
