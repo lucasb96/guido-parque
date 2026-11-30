@@ -946,3 +946,35 @@ html.scroll-locked body { padding-right: var(--scrollbar-w, 0px); }
   .nav { flex-shrink: 0; overflow: visible; }
   .topbar.is-compact .top-search { flex: 1 1 200px; min-width: 140px; }
 }
+
+/* ---------- Destaque no topo (sobe sobre o fundo do topo, no lugar da Situação atual) ---------- */
+.highlight {
+  position: relative; margin-top: -40px; padding: 20px 24px; border-radius: var(--radius); box-shadow: var(--shadow-lg);
+  background: linear-gradient(135deg, #fff7e8, var(--surface) 60%); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+}
+.highlight[hidden] { display: none; }
+.highlight:not([hidden]) + .status-card { margin-top: 18px; }
+.highlight-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.highlight-head h2 { margin: 0; font-size: 1.2rem; }
+.highlight-head p { margin: 2px 0 0; color: var(--ink-2); font-size: 0.92rem; }
+.highlight-icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--accent); color: #fff; flex: none; }
+.highlight-icon .ico { width: 24px; height: 24px; }
+.highlight-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.highlight-item { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); }
+.highlight-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.highlight-item strong { font-size: 1rem; color: var(--ink); }
+.highlight-detail { font-size: 0.85rem; color: var(--ink-2); }
+.highlight-link { margin-top: 14px; }
+@media (max-width: 760px) { .highlight-grid { grid-template-columns: 1fr; } .highlight { padding: 18px; } }
+:root[data-theme="dark"] .highlight { background: var(--surface); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .highlight { background: var(--surface); } }
+
+.highlight-strip { display: none; }
+@media (max-width: 760px) {
+  .highlight-strip {
+    display: flex; align-items: center; gap: 10px; margin: 0 0 18px; padding: 10px 14px; border-radius: 12px;
+    background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.3); color: #fff; text-decoration: none; font-size: 0.9rem; line-height: 1.35;
+  }
+  .highlight-strip .ico { width: 20px; height: 20px; flex: none; color: var(--accent); }
+  .highlight-strip span:nth-child(2) { flex: 1; }
+}

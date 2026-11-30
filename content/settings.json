@@ -1899,5 +1899,29 @@
             }
         },
         "nota_sindico": "O síndico eleito é morador: a previsão não diz se haverá remuneração, nem quanto custarão as assessorias jurídica e de engenharia que a OMA indica contratar nesse caso"
+    },
+    "highlight": {
+        "title": "Resultado da AGI: condomínio instalado",
+        "text": "Votação encerrada em 27/11. Mandato de 2 anos.",
+        "items": [
+            {
+                "label": "Síndico",
+                "value": "Michael Gonçalves da Silva",
+                "detail": "Morador, Torre 02 · 75% dos votos"
+            },
+            {
+                "label": "Subsíndico",
+                "value": "Marcos Alves de Jesus Januario",
+                "detail": "Torre 04 · 84% dos votos"
+            },
+            {
+                "label": "Conselho",
+                "value": "Israel, Angelica e William",
+                "detail": "Efetivos · suplentes: Victor e Isaías"
+            }
+        ],
+        "link": "#faq-resultado-agi",
+        "link_label": "Ver o resultado completo",
+        "until": "2026-12-20"
     }
 }

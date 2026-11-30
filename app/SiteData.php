@@ -87,6 +87,7 @@ final class SiteData
             'gallery' => ['albums' => $albums],
             'places' => Places::withLines(setting('places')),
             'rateio' => setting('condo_rateio'),
+            'highlight' => setting('highlight'),
             'announcements' => array_values(array_filter((array) setting('announcements', []), fn ($a) => !empty($a['title']))),
         ];
     }

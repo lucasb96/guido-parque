@@ -1518,6 +1518,40 @@
     else if (!count) lsSet(WN.visitKey, today);
   }
 
+
+  /* ---------------- Destaque no topo (resultado da AGI, próximos marcos…) ----------------
+     content/settings.json -> highlight: {title, text?, items?: [{label, value, detail?}], link?, link_label?, until?: "AAAA-MM-DD"}
+     Some sozinho depois de "until". Editável no painel: Avançado -> Destaque do topo. */
+  function renderHighlight() {
+    const H = D.highlight;
+    const box = $("#highlight");
+    if (!box || !H || !H.title) return;
+    if (H.until && new Date().toISOString().slice(0, 10) > H.until) return;
+    const items = (H.items || []).filter((i) => i && i.value);
+    box.innerHTML = `
+      <div class="highlight-head">
+        <span class="highlight-icon" aria-hidden="true">${icon("party-popper")}</span>
+        <div><h2 id="highlight-title">${escapeHtml(H.title)}</h2>${H.text ? `<p>${escapeHtml(H.text)}</p>` : ""}</div>
+      </div>
+      ${items.length ? `<div class="highlight-grid">${items
+        .map((i) => `<div class="highlight-item"><span class="highlight-label">${escapeHtml(i.label || "")}</span>
+          <strong>${escapeHtml(i.value)}</strong>${i.detail ? `<span class="highlight-detail">${escapeHtml(i.detail)}</span>` : ""}</div>`)
+        .join("")}</div>` : ""}
+      ${H.link ? `<a class="btn btn-sm highlight-link" href="${escapeHtml(H.link)}">${escapeHtml(H.link_label || "Ver mais")} →</a>` : ""}`;
+    box.hidden = false;
+    // No celular o cartão fica abaixo da primeira tela: uma faixa curta no alto do topo leva até ele
+    const first = items[0];
+    const strip = document.createElement("a");
+    strip.className = "highlight-strip";
+    strip.href = "#highlight";
+    strip.innerHTML = `${icon("party-popper")}<span><strong>${escapeHtml(H.title)}</strong>${first ? ` · ${escapeHtml(first.label)}: ${escapeHtml(first.value)}` : ""}</span><span aria-hidden="true">→</span>`;
+    strip.addEventListener("click", (e) => { e.preventDefault(); goTo("#highlight"); });
+    const hero = $(".hero .container");
+    if (hero) hero.prepend(strip);
+    const a = $(".highlight-link", box);
+    if (a && a.getAttribute("href").startsWith("#")) a.addEventListener("click", (e) => { e.preventDefault(); goTo(a.getAttribute("href")); });
+  }
+
   /* ---------------- Voltar ao topo ---------------- */
   const toTop = $("#to-top");
   const updateToTop = () => toTop.classList.toggle("show", window.scrollY > 600);
@@ -1597,6 +1631,7 @@
   openFromHash();
   openDocFromHash();
   initWhatsNew();
+  renderHighlight();
   window.addEventListener("hashchange", () => {
     openFromHash();
     openDocFromHash();
