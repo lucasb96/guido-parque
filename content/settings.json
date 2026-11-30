@@ -77,9 +77,9 @@
         },
         {
             "label": "AGI",
-            "value": "Votação encerrada",
-            "detail": "Resultado na segunda, 30/11 (próximo dia útil) · 346 de 744 aptos participaram",
-            "tone": "warn"
+            "value": "Realizada",
+            "detail": "Síndico eleito: Michael Gonçalves da Silva (morador) · 75% dos votos",
+            "tone": "ok"
         },
         {
             "label": "Chaves",
@@ -202,8 +202,8 @@
         {
             "date": "30/11/2026",
             "title": "Resultado da AGI",
-            "text": "Divulgado no próximo dia útil após o encerramento.",
-            "state": "next"
+            "text": "Condomínio instalado. Síndico: Michael Gonçalves da Silva (morador, Torre 02). Subsíndico: Marcos Alves de Jesus Januario (Torre 04).",
+            "state": "done"
         },
         {
             "date": "30/11/2026",
@@ -616,7 +616,7 @@
             "doc_date": "11/2026"
         }
     },
-    "updated_at": "27/11/2026",
+    "updated_at": "30/11/2026",
     "vendor_sheet_id": "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I",
     "places": {
         "origin": {
@@ -1659,10 +1659,10 @@
     },
     "announcements": [
         {
-            "date": "27/11/2026",
-            "title": "Votação da AGI encerrada: resultado na segunda, 30/11",
-            "text": "346 de 744 apartamentos participaram (19h49). Pelo comunicado da OMA, o resultado sai no próximo dia útil.",
-            "link": "#faq-candidatos-agi"
+            "date": "30/11/2026",
+            "title": "Resultado da AGI: Michael Gonçalves da Silva é o síndico eleito",
+            "text": "Morador da Torre 02, com 75% dos votos. Veja também o subsíndico e o Conselho eleitos.",
+            "link": "#faq-resultado-agi"
         },
         {
             "date": "29/11/2026",
@@ -1735,7 +1735,7 @@
                 "total": 324000
             }
         },
-        "sindico_profissional": 14,
+        "sindico_profissional": 0,
         "torres": {
             "A": {
                 "terreo": {
@@ -1897,6 +1897,7 @@
                     "16": "0.001317|34.22"
                 }
             }
-        }
+        },
+        "nota_sindico": "O síndico eleito é morador: a previsão não diz se haverá remuneração, nem quanto custarão as assessorias jurídica e de engenharia que a OMA indica contratar nesse caso"
     }
 }

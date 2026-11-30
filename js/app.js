@@ -290,7 +290,7 @@
           <tr><th>Total no 1º ano</th><td>${brl(ano(tb, sb.parcelas))}</td><td>${brl(ano(tc, sc.parcelas))}</td></tr>
         </tbody>
       </table>
-      <p class="calc-note">Inclui a cota (${brl(cota)}) e o fundo de reserva (${brl(fundo)}). <strong>Não inclui:</strong> mais ${brl(R.sindico_profissional)} se for eleito síndico profissional, e o rateio da água e da luz das áreas comuns, cobrado conforme o consumo de cada mês.</p>`;
+      <p class="calc-note">Inclui a cota (${brl(cota)}) e o fundo de reserva (${brl(fundo)}). <strong>Não inclui:</strong> ${R.sindico_profissional ? `mais ${brl(R.sindico_profissional)} se for eleito síndico profissional, e ` : ""}o rateio da água e da luz das áreas comuns, cobrado conforme o consumo de cada mês${R.nota_sindico ? `. ${R.nota_sindico}` : ""}.</p>`;
   }
   document.addEventListener("change", (e) => {
     const box = e.target.closest("[data-calc]");
@@ -323,7 +323,7 @@
       <div class="faq-a" id="ans-${item.id}" hidden>
         <div class="faq-a-body">${withCalc(withVideos(item.a))}</div>
         <footer class="faq-foot">
-          <div class="sources"><span class="src-title">Fonte:</span>${sources}</div>
+          ${sources ? `<div class="sources"><span class="src-title">Fonte:</span>${sources}</div>` : "<div></div>"}
           <div class="share">
             <button type="button" class="icon-btn" data-action="copy" title="Copiar link desta pergunta">${icon("link")} Copiar link</button>
             <button type="button" class="icon-btn" data-action="whats" title="Enviar no WhatsApp">${icon("message-circle")} WhatsApp</button>
