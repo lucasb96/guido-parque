@@ -1652,6 +1652,31 @@
         "updated_at": "2026-11-13 23:28:27"
     },
     {
+        "id": "boas-vindas-oma",
+        "cat": "condominio",
+        "status": "oficial",
+        "q": "Como falar com a administradora (OMA)? Quando é o plantão de dúvidas?",
+        "a": "<p>A OMA enviou o <a href=\"#doc-1W4KeBzcmLc3-RHQLx6xzxydi6-fCRM1N\">comunicado de boas-vindas</a> e o <a href=\"https://sway.cloud.microsoft/WfZ86zrAtHvXZ9dH?ref=Link\" target=\"_blank\" rel=\"noopener\">manual de boas-vindas</a>, com as informações para a fase de implantação.</p>\n<p><strong>Plantão de dúvidas:</strong> <strong>quarta, 02/12/2026, das 18h às 19h</strong>, pelo Zoom, com a OMA e a sindicatura. O link de acesso está no e-mail e no folder da OMA. Por segurança, ele não é publicado aqui.</p>\n<p><strong>Equipe de atendimento da OMA</strong> (segunda a sexta, das 8h30 às 18h):</p>\n<ul>\n<li>Alan Braga, gerente de atendimento: (11) 3145-5482</li>\n<li>Fuvia Mariano, assistente: (11) 3145-5479</li>\n<li>Central da OMA: (11) 3191-5000</li>\n</ul>\n<p>Também dá para falar pelo <a href=\"#faq-portal-oma-winker\">portal e app da OMA (Winker)</a>.</p>",
+        "tags": [
+            "OMA",
+            "administradora",
+            "contato",
+            "telefone",
+            "atendimento",
+            "plantão",
+            "dúvidas",
+            "Zoom",
+            "manual",
+            "boas-vindas"
+        ],
+        "src": [
+            "1W4KeBzcmLc3-RHQLx6xzxydi6-fCRM1N"
+        ],
+        "sort": 69,
+        "published": 1,
+        "updated_at": "2026-12-01 18:30:00"
+    },
+    {
         "id": "portal-oma-winker",
         "cat": "condominio",
         "status": "oficial",
