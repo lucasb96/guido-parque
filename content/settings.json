@@ -212,6 +212,18 @@
             "state": "next"
         },
         {
+            "date": "Desde 01/12/26",
+            "title": "Vistoria da área comum",
+            "text": "O síndico vistoria as áreas comuns com a Cury. No 1º dia, as Torres 1 e 2 foram concluídas, com mais de 340 pontos a corrigir pela construtora (<a href=\"#faq-implantacao-condominio\">veja o resumo</a>).",
+            "state": "current"
+        },
+        {
+            "date": "Desde 01/12/26",
+            "title": "Implantação do condomínio pela OMA",
+            "text": "Registro da ata da AGI, CNPJ, certificado digital, CCM, seguro obrigatório, elevadores, troca de titularidade de água, luz e gás e desdobro do IPTU. A OMA envia relatórios do andamento.",
+            "state": "current"
+        },
+        {
             "date": "02/12/2026",
             "title": "Plantão de dúvidas da OMA (Zoom)",
             "text": "Das 18h às 19h, com a OMA e a sindicatura: mudanças, reformas, portal e implantação. O link está no e-mail da OMA. Veja também o <a href=\"https://sway.cloud.microsoft/WfZ86zrAtHvXZ9dH?ref=Link\" target=\"_blank\" rel=\"noopener\">manual de boas-vindas</a>.",
@@ -230,15 +242,15 @@
             "state": "next"
         },
         {
-            "date": "Após a AGI",
-            "title": "Implantação do condomínio pela OMA",
-            "text": "Registro da ata da AGI, CNPJ, certificado digital, CCM, seguro obrigatório, elevadores, troca de titularidade de água, luz e gás e desdobro do IPTU. A OMA envia relatórios do andamento.",
+            "date": "07/12/2026",
+            "title": "Novos procedimentos de portaria",
+            "text": "Início previsto das regras de controle de acesso e atendimento da portaria.",
             "state": "next"
         },
         {
-            "date": "Após a AGI",
-            "title": "Vistoria da área comum",
-            "text": "O síndico eleito vistoria e aceita as áreas comuns.",
+            "date": "1ª quinzena de dez.",
+            "title": "Reconhecimento facial e 16 câmeras principais",
+            "text": "Primeira etapa do pacote completo de segurança (GR Segurança). As demais instalações serão feitas por etapas.",
             "state": "next"
         },
         {
@@ -1666,6 +1678,12 @@
     "announcements": [
         {
             "date": "01/12/2026",
+            "title": "Comunicado do síndico: 1º dia de implantação",
+            "text": "Vistoria das Torres 1 e 2 (mais de 340 pontos a corrigir), limpeza pesada, segurança completa, portaria a partir de 07/12 e boletos.",
+            "link": "#faq-implantacao-condominio"
+        },
+        {
+            "date": "01/12/2026",
             "title": "Plantão de dúvidas da OMA: quarta, 02/12, das 18h às 19h",
             "text": "Pelo Zoom, com o link enviado por e-mail pela OMA. O manual de boas-vindas também já está disponível.",
             "link": "#faq-boas-vindas-oma"
@@ -1916,7 +1934,8 @@
                 }
             }
         },
-        "nota_sindico": "O síndico eleito é morador: a previsão não diz se haverá remuneração, nem quanto custarão as assessorias jurídica e de engenharia que a OMA indica contratar nesse caso"
+        "nota_sindico": "O síndico eleito é morador: a previsão não diz se haverá remuneração, nem quanto custarão as assessorias jurídica e de engenharia que a OMA indica contratar nesse caso",
+        "seguranca_aprovada": "completa"
     },
     "highlight": {
         "title": "Resultado da AGI: condomínio instalado",

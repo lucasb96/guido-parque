@@ -283,7 +283,7 @@
     $(".calc-out", box).innerHTML = `
       <p class="calc-unit">Torre ${torre} · ${ap} · ${area.replace(".", ",")} m² · fração ideal ${frStr.replace(".", ",")}</p>
       <table class="calc-table">
-        <thead><tr><th></th><th>Segurança básica</th><th>Segurança completa</th></tr></thead>
+        <thead><tr><th></th><th>Segurança básica${R.seguranca_aprovada === "basica" ? " <span class=\"calc-ok\">✓ aprovada</span>" : ""}</th><th>Segurança completa${R.seguranca_aprovada === "completa" ? " <span class=\"calc-ok\">✓ aprovada</span>" : ""}</th></tr></thead>
         <tbody>
           <tr><th>Primeiros meses</th><td><strong>${brl(tb)}</strong><small>por ${sb.parcelas} meses</small></td><td><strong>${brl(tc)}</strong><small>por ${sc.parcelas} meses</small></td></tr>
           <tr><th>Depois das parcelas</th><td>${brl(base)}</td><td>${brl(base)}</td></tr>
