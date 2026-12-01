@@ -1157,8 +1157,8 @@
     "1W4KeBzcmLc3-RHQLx6xzxydi6-fCRM1N": {
         "id": "1W4KeBzcmLc3-RHQLx6xzxydi6-fCRM1N",
         "name": "BOAS VINDAS OMA OFICIAL - GUIDO PARQUE NAÇÕES UNIDAS.pdf",
-        "title": null,
-        "description": null,
+        "title": "Boas-vindas da OMA (comunicado oficial)",
+        "description": "Apresentação da administradora, plantão de dúvidas de 02/12 e contatos da equipe de atendimento.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1168,12 +1168,12 @@
         "first_seen": "2026-12-01 18:00:33",
         "text_status": "ok",
         "char_count": 1167,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "01/12/2026"
     },
     "1WH_7llLSuEMB2P6D2f9BYZN2FR_B0nk6": {
         "id": "1WH_7llLSuEMB2P6D2f9BYZN2FR_B0nk6",
