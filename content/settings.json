@@ -212,6 +212,18 @@
             "state": "next"
         },
         {
+            "date": "02/12/2026",
+            "title": "Plantão de dúvidas da OMA (Zoom)",
+            "text": "Das 18h às 19h, com a OMA e a sindicatura: mudanças, reformas, portal e implantação. O link está no e-mail da OMA. Veja também o <a href=\"https://sway.cloud.microsoft/WfZ86zrAtHvXZ9dH?ref=Link\" target=\"_blank\" rel=\"noopener\">manual de boas-vindas</a>.",
+            "state": "next"
+        },
+        {
+            "date": "04/12/2026",
+            "title": "Encontro Cury Portas Abertas no empreendimento",
+            "text": "Situação da unidade, agendamento da vistoria, Financeiro e apresentação da OMA. Horário conforme o convite por e-mail (confira o spam). As chaves não são entregues nesse dia.",
+            "state": "next"
+        },
+        {
             "date": "07/12/2026",
             "title": "Início das vistorias nas unidades",
             "text": "Vistoria acompanhada por um engenheiro da Cury, junto com a entrega das chaves.",
@@ -221,12 +233,6 @@
             "date": "Após a AGI",
             "title": "Implantação do condomínio pela OMA",
             "text": "Registro da ata da AGI, CNPJ, certificado digital, CCM, seguro obrigatório, elevadores, troca de titularidade de água, luz e gás e desdobro do IPTU. A OMA envia relatórios do andamento.",
-            "state": "next"
-        },
-        {
-            "date": "Em breve",
-            "title": "Boas-vindas da OMA",
-            "text": "Folder digital com orientações sobre mudanças, reformas e o Portal OMA, e um plantão de dúvidas online. Data, horário e link virão no folder.",
             "state": "next"
         },
         {
@@ -616,7 +622,7 @@
             "doc_date": "11/2026"
         }
     },
-    "updated_at": "30/11/2026",
+    "updated_at": "01/12/2026",
     "vendor_sheet_id": "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I",
     "places": {
         "origin": {
@@ -1658,6 +1664,18 @@
         ]
     },
     "announcements": [
+        {
+            "date": "01/12/2026",
+            "title": "Plantão de dúvidas da OMA: quarta, 02/12, das 18h às 19h",
+            "text": "Pelo Zoom, com o link enviado por e-mail pela OMA. O manual de boas-vindas também já está disponível.",
+            "link": "#faq-boas-vindas-oma"
+        },
+        {
+            "date": "01/12/2026",
+            "title": "Encontro Cury Portas Abertas em 04/12",
+            "text": "No empreendimento, em horários diferentes para cada proprietário, conforme o convite por e-mail.",
+            "link": "#linha-do-tempo"
+        },
         {
             "date": "30/11/2026",
             "title": "Resultado da AGI: Michael Gonçalves da Silva é o síndico eleito",
