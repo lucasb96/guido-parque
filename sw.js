@@ -7,7 +7,14 @@
  *
  * Ao publicar mudanças no CSS/JS/HTML, aumente a VERSION para os aparelhos baixarem a versão nova.
  */
-const VERSION = "v8-2026-11-15";
+// Notificações push (OneSignal). Só recebe mensagens se o site tiver um app do OneSignal configurado.
+try {
+  importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
+} catch (e) {
+  // sem internet ou CDN fora do ar: o site continua funcionando, só sem push
+}
+
+const VERSION = "v9-2026-12-01";
 const SHELL_CACHE = `gp-shell-${VERSION}`;
 const DATA_CACHE = "gp-data";
 const IMG_CACHE = "gp-img";

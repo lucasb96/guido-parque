@@ -88,6 +88,7 @@ final class SiteData
             'places' => Places::withLines(setting('places')),
             'rateio' => setting('condo_rateio'),
             'highlight' => setting('highlight'),
+            'push' => setting('push'),
             'announcements' => array_values(array_filter((array) setting('announcements', []), fn ($a) => !empty($a['title']))),
         ];
     }
