@@ -1,0 +1,83 @@
+# Envia uma notificação push (OneSignal) para todos os inscritos.
+# Uso: GitHub → Actions → "Enviar aviso (notificação)" → Run workflow → preencher título e texto.
+# Precisa do secret ONESIGNAL_API_KEY (REST API Key do OneSignal). O ID do app vem de content/settings.json.
+name: Enviar aviso (notificação)
+
+on:
+  workflow_dispatch:
+    inputs:
+      titulo:
+        description: "Título (curto)"
+        required: true
+        default: "Novidade na Central de Dúvidas"
+      texto:
+        description: "Texto do aviso"
+        required: true
+      link:
+        description: "Link ao tocar (ex.: #faq-quando-vistoria). Vazio = página inicial"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aviso
+  cancel-in-progress: false
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enviar pelo OneSignal
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          TITULO: ${{ inputs.titulo }}
+          TEXTO: ${{ inputs.texto }}
+          LINK: ${{ inputs.link }}
+        run: |
+          set -euo pipefail
+          if [ -z "${ONESIGNAL_API_KEY:-}" ]; then
+            echo "::error::Falta o secret ONESIGNAL_API_KEY (Settings → Secrets and variables → Actions)."
+            exit 1
+          fi
+          APP_ID=$(jq -r '.push.onesignal_app_id // empty' content/settings.json)
+          [ -n "$APP_ID" ] || { echo "::error::push.onesignal_app_id vazio em content/settings.json"; exit 1; }
+
+          SITE="https://lucasb96.github.io/guido-parque/"
+          case "$LINK" in
+            "") URL="$SITE" ;;
+            http*) URL="$LINK" ;;
+            \#*) URL="$SITE$LINK" ;;
+            *) URL="$SITE#$LINK" ;;
+          esac
+
+          BODY=$(jq -n --arg app "$APP_ID" --arg t "$TITULO" --arg m "$TEXTO" --arg u "$URL" '{
+            app_id: $app,
+            target_channel: "push",
+            included_segments: ["Total Subscriptions"],
+            headings: {en: $t, pt: $t},
+            contents: {en: $m, pt: $m},
+            web_url: $u
+          }')
+
+          RESP=$(curl -sS -w '\n%{http_code}' -X POST "https://api.onesignal.com/notifications?c=push" \
+            -H "Authorization: Key $ONESIGNAL_API_KEY" \
+            -H "Content-Type: application/json" \
+            -d "$BODY")
+          CODE=$(echo "$RESP" | tail -n1)
+          JSON=$(echo "$RESP" | sed '$d')
+          echo "HTTP $CODE"
+          echo "$JSON" | jq '{id, errors}' || echo "$JSON"
+          if [ "$CODE" -ge 300 ] || echo "$JSON" | jq -e '(.errors // []) | length > 0' >/dev/null 2>&1; then
+            echo "::error::O OneSignal recusou o envio (veja a resposta acima)."
+            exit 1
+          fi
+          {
+            echo "### Aviso enviado ✅"
+            echo "**$TITULO** — $TEXTO"
+            echo ""
+            echo "Link: $URL"
+          } >> "$GITHUB_STEP_SUMMARY"
