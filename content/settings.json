@@ -1941,5 +1941,8 @@
         "link": "#faq-resultado-agi",
         "link_label": "Ver o resultado completo",
         "until": "2026-12-20"
+    },
+    "push": {
+        "onesignal_app_id": ""
     }
 }

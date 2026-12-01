@@ -1552,6 +1552,60 @@
     if (a && a.getAttribute("href").startsWith("#")) a.addEventListener("click", (e) => { e.preventDefault(); goTo(a.getAttribute("href")); });
   }
 
+
+  /* ---------------- Notificações push (OneSignal) ----------------
+     Liga quando content/settings.json -> push.onesignal_app_id estiver preenchido (painel: Avançado -> Notificações).
+     Usa o mesmo service worker do site (sw.js importa o código do OneSignal). No iPhone, só com o site
+     instalado na Tela de Início (iOS 16.4+): antes disso o botão explica como instalar. */
+  function initPush() {
+    const appId = D.push && D.push.onesignal_app_id;
+    const box = $("#push-box");
+    if (!appId || !box || !("serviceWorker" in navigator)) return;
+    const btn = $("#push-btn");
+    const msg = $("#push-msg");
+    const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+    const iOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const say = (t) => { msg.textContent = t; };
+    box.hidden = false;
+
+    if (iOS && !standalone) {
+      btn.addEventListener("click", () =>
+        say("No iPhone, primeiro instale o site: toque em Compartilhar → \"Adicionar à Tela de Início\" e abra o app por lá. Depois toque aqui de novo."));
+      return;
+    }
+    if (!("Notification" in window)) { box.hidden = true; return; }
+
+    const scope = new URL("./", location.href).pathname; // ex.: /guido-parque/
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    const s = document.createElement("script");
+    s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+    s.defer = true;
+    s.onerror = () => { box.hidden = true; }; // CDN do OneSignal fora do ar: some o botão
+    document.head.appendChild(s);
+    const ready = new Promise((resolve) => window.OneSignalDeferred.push(async (OneSignal) => {
+      await OneSignal.init({
+        appId,
+        serviceWorkerPath: scope.replace(/^\//, "") + "sw.js",
+        serviceWorkerParam: { scope },
+        allowLocalhostAsSecureOrigin: true,
+      });
+      resolve(OneSignal);
+    }));
+    const refresh = (OneSignal) => {
+      const on = OneSignal.Notifications.permission && OneSignal.User.PushSubscription.optedIn;
+      btn.hidden = !!on;
+      say(on ? "Notificações ativadas neste aparelho ✓" : Notification.permission === "denied" ? "Notificações bloqueadas no navegador: libere nas configurações do site." : "");
+    };
+    ready.then(refresh).catch(() => { box.hidden = true; });
+    btn.addEventListener("click", async () => {
+      try {
+        const OneSignal = await ready;
+        await OneSignal.User.PushSubscription.optIn();
+        refresh(OneSignal);
+      } catch { say("Não foi possível ativar agora. Tente de novo mais tarde."); }
+    });
+  }
+
   /* ---------------- Voltar ao topo ---------------- */
   const toTop = $("#to-top");
   const updateToTop = () => toTop.classList.toggle("show", window.scrollY > 600);
@@ -1632,6 +1686,7 @@
   openDocFromHash();
   initWhatsNew();
   renderHighlight();
+  initPush();
   window.addEventListener("hashchange", () => {
     openFromHash();
     openDocFromHash();

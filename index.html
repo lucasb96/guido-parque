@@ -310,7 +310,13 @@
       <button type="button" class="viewer-close" id="whatsnew-close" aria-label="Fechar">&times;</button>
     </div>
     <ul class="whatsnew-list" id="whatsnew-list"></ul>
-    <div class="whatsnew-foot"><button type="button" class="btn" id="whatsnew-ok">Entendi</button></div>
+    <div class="whatsnew-foot">
+      <div class="push-box" id="push-box" hidden>
+        <button type="button" class="btn btn-ghost btn-sm" id="push-btn"><svg class="ico" aria-hidden="true"><use href="img/icons.svg#i-bell"/></svg> Receber notificações</button>
+        <span class="push-msg" id="push-msg"></span>
+      </div>
+      <button type="button" class="btn" id="whatsnew-ok">Entendi</button>
+    </div>
   </dialog>
 
   <dialog id="viewer" class="viewer" aria-labelledby="viewer-title">
