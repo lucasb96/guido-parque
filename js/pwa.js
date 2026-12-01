@@ -89,7 +89,8 @@
     if (hint) {
       hint.innerHTML =
         'No Safari, toque em <strong>Compartilhar</strong> <svg class="ico" aria-hidden="true"><use href="img/icons.svg#i-share"/></svg> ' +
-        'e depois em <strong>Adicionar à Tela de Início</strong> <svg class="ico" aria-hidden="true"><use href="img/icons.svg#i-square-plus"/></svg>.';
+        'e depois em <strong>Adicionar à Tela de Início</strong> <svg class="ico" aria-hidden="true"><use href="img/icons.svg#i-square-plus"/></svg>. ' +
+        'Abra pelo ícone novo para ativar os avisos no celular.';
     }
     const btn = $("#install-btn");
     if (btn) btn.hidden = true;

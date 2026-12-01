@@ -89,6 +89,36 @@
     <!-- DESTAQUE (painel: Avançado -> Destaque do topo) -->
     <section class="highlight" id="highlight" aria-labelledby="highlight-title" hidden></section>
 
+    <!-- INSTALAR COMO APP -->
+    <div class="install-card" id="install-card" hidden>
+      <span class="install-icon"><img src="img/icon-192.png" alt="" width="44" height="44" /></span>
+      <div class="install-text">
+        <strong>Instale no seu celular</strong>
+        <span id="install-hint">Abra como um app, direto da tela inicial, receba os avisos da Comissão e use o checklist da vistoria até sem internet.</span>
+      </div>
+      <div class="install-actions">
+        <button type="button" class="btn" id="install-btn">
+          <svg class="ico" aria-hidden="true"><use href="img/icons.svg#i-download"/></svg> Instalar
+        </button>
+        <button type="button" class="btn btn-ghost" id="install-dismiss">Agora não</button>
+      </div>
+    </div>
+
+    <!-- ATIVAR NOTIFICAÇÕES -->
+    <div class="install-card" id="notify-card" hidden>
+      <span class="install-icon notify-icon"><svg class="ico" aria-hidden="true"><use href="img/icons.svg#i-bell"/></svg></span>
+      <div class="install-text">
+        <strong>Receba os avisos no celular</strong>
+        <span id="notify-hint">Vistorias, entrega das chaves, novos documentos: a Comissão avisa você na hora, sem depender do grupo.</span>
+      </div>
+      <div class="install-actions">
+        <button type="button" class="btn" id="notify-btn">
+          <svg class="ico" aria-hidden="true"><use href="img/icons.svg#i-bell"/></svg> Ativar notificações
+        </button>
+        <button type="button" class="btn btn-ghost" id="notify-dismiss">Agora não</button>
+      </div>
+    </div>
+
     <!-- STATUS -->
     <section class="status-card" aria-labelledby="status-title">
       <div class="status-head">
@@ -109,20 +139,6 @@
       <span>Você está sem internet. Mostrando a última versão salva. O checklist continua funcionando; busca nos documentos, fotos e vídeos voltam quando a conexão voltar.</span>
     </div>
 
-    <!-- INSTALAR COMO APP -->
-    <div class="install-card" id="install-card" hidden>
-      <span class="install-icon"><img src="img/icon-192.png" alt="" width="44" height="44" /></span>
-      <div class="install-text">
-        <strong>Instale no seu celular</strong>
-        <span id="install-hint">Abra como um app, direto da tela inicial, e use o checklist da vistoria até sem internet.</span>
-      </div>
-      <div class="install-actions">
-        <button type="button" class="btn" id="install-btn">
-          <svg class="ico" aria-hidden="true"><use href="img/icons.svg#i-download"/></svg> Instalar
-        </button>
-        <button type="button" class="btn btn-ghost" id="install-dismiss">Agora não</button>
-      </div>
-    </div>
 
 
     <!-- NÚMEROS -->

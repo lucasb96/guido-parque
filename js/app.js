@@ -1592,18 +1592,42 @@
       });
       resolve(OneSignal);
     }));
+    // Cartão na entrada do site: aparece para quem ainda não ativou (e não pediu "agora não" nos últimos 14 dias)
+    const card = $("#notify-card");
+    const cardHint = $("#notify-hint");
+    const DISMISS_KEY = "gp-notify-dismissed";
+    let dismissedAt = 0;
+    try { dismissedAt = +localStorage.getItem(DISMISS_KEY) || 0; } catch {}
+    const cardAllowed = Date.now() - dismissedAt > 14 * 864e5;
+
     const refresh = (OneSignal) => {
       const on = OneSignal.Notifications.permission && OneSignal.User.PushSubscription.optedIn;
+      const denied = Notification.permission === "denied";
       btn.hidden = !!on;
-      say(on ? "Notificações ativadas neste aparelho ✓" : Notification.permission === "denied" ? "Notificações bloqueadas no navegador: libere nas configurações do site." : "");
+      say(on ? "Notificações ativadas neste aparelho ✓" : denied ? "Notificações bloqueadas no navegador: libere nas configurações do site." : "");
+      if (card) card.hidden = !!on || denied || !cardAllowed;
     };
-    ready.then(refresh).catch(() => { box.hidden = true; });
-    btn.addEventListener("click", async () => {
+    ready.then(refresh).catch(() => { box.hidden = true; if (card) card.hidden = true; });
+
+    const activate = async () => {
       try {
         const OneSignal = await ready;
         await OneSignal.User.PushSubscription.optIn();
         refresh(OneSignal);
+        if (OneSignal.User.PushSubscription.optedIn) {
+          if (card) card.hidden = true;
+          if (typeof toast === "function") toast("Notificações ativadas ✓");
+        } else if (Notification.permission === "denied" && cardHint) {
+          if (card) card.hidden = false;
+          cardHint.textContent = "As notificações estão bloqueadas neste navegador. Libere nas configurações do site (cadeado ao lado do endereço) e tente de novo.";
+        }
       } catch { say("Não foi possível ativar agora. Tente de novo mais tarde."); }
+    };
+    btn.addEventListener("click", activate);
+    $("#notify-btn")?.addEventListener("click", activate);
+    $("#notify-dismiss")?.addEventListener("click", () => {
+      if (card) card.hidden = true;
+      try { localStorage.setItem(DISMISS_KEY, String(Date.now())); } catch {}
     });
   }
 

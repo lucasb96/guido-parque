@@ -985,3 +985,8 @@ html.scroll-locked body { padding-right: var(--scrollbar-w, 0px); }
 .push-box[hidden] { display: none; }
 .push-box .btn .ico { width: 16px; height: 16px; }
 .push-msg { font-size: 0.82rem; color: var(--ink-2); }
+
+/* ---------- Cartão "Ativar notificações" (mesmo visual do cartão de instalar) ---------- */
+#notify-card { margin-top: 12px; }
+.notify-icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--brand, #0f766e); color: #fff; flex: none; }
+.notify-icon .ico { width: 24px; height: 24px; }
