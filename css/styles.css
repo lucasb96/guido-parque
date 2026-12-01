@@ -990,3 +990,6 @@ html.scroll-locked body { padding-right: var(--scrollbar-w, 0px); }
 #notify-card { margin-top: 12px; }
 .notify-icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--brand, #0f766e); color: #fff; flex: none; }
 .notify-icon .ico { width: 24px; height: 24px; }
+
+/* Opção de segurança aprovada na AGI */
+.calc-ok { display: block; font-size: 0.75rem; font-weight: 700; color: var(--ok, #15803d); }
