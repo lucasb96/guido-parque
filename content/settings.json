@@ -1943,6 +1943,7 @@
         "until": "2026-12-20"
     },
     "push": {
-        "onesignal_app_id": "6c51f3c8-a963-4d9c-a721-4ba69971e8a8"
+        "onesignal_app_id": "6c51f3c8-a963-4d9c-a721-4ba69971e8a8",
+        "safari_web_id": "web.onesignal.auto.1560ab56-4a76-4fcb-b8cd-3f5423fe1d6c"
     }
 }

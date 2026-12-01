@@ -1585,6 +1585,7 @@
     const ready = new Promise((resolve) => window.OneSignalDeferred.push(async (OneSignal) => {
       await OneSignal.init({
         appId,
+        ...(D.push.safari_web_id ? { safari_web_id: D.push.safari_web_id } : {}),
         serviceWorkerPath: scope.replace(/^\//, "") + "sw.js",
         serviceWorkerParam: { scope },
         allowLocalhostAsSecureOrigin: true,
