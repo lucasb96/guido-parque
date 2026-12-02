@@ -1346,8 +1346,8 @@
     "1_eTrl1YE9MzswtK2jr8MRw80WkGnhJkf": {
         "id": "1_eTrl1YE9MzswtK2jr8MRw80WkGnhJkf",
         "name": "MANUALCADASTROVISITANTESWINKER.pdf",
-        "title": null,
-        "description": null,
+        "title": "Manual Winker: cadastro de visitantes e prestadores",
+        "description": "Como liberar visitas únicas, temporárias (ex.: diarista) e permanentes (ex.: familiar) pelo app da OMA.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1357,12 +1357,12 @@
         "first_seen": "2026-12-02 09:22:19",
         "text_status": "ok",
         "char_count": 1666,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026"
     },
     "1_rZq15Euxd6I6nzfR7Tpo4obKXPHaHCZ": {
         "id": "1_rZq15Euxd6I6nzfR7Tpo4obKXPHaHCZ",
@@ -1493,8 +1493,8 @@
     "1c2b2hlAh6eZ6X52yelHjkUHfQBJQC9nu": {
         "id": "1c2b2hlAh6eZ6X52yelHjkUHfQBJQC9nu",
         "name": "MANUAL_BALANCETE_INTERATIVO_CONDÔMINOS - WINKER.pdf",
-        "title": null,
-        "description": null,
+        "title": "Manual Winker: balancete interativo",
+        "description": "Como consultar receitas, despesas, contas anexadas e relatórios do condomínio no portal da OMA.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1504,18 +1504,18 @@
         "first_seen": "2026-12-02 09:22:19",
         "text_status": "ok",
         "char_count": 962,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026"
     },
     "1cGH7lmTiZR14RlFmHTUUYwVJ6Uj6QWVi": {
         "id": "1cGH7lmTiZR14RlFmHTUUYwVJ6Uj6QWVi",
         "name": "MANUAL_ASSEMBLEIA_ONLINE (1).pdf",
-        "title": null,
-        "description": null,
+        "title": "Manual Winker: assembleia online",
+        "description": "Como participar, assinar a presença e votar nas assembleias virtuais pelo portal da OMA.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1525,12 +1525,12 @@
         "first_seen": "2026-12-02 09:22:19",
         "text_status": "ok",
         "char_count": 749,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026"
     },
     "1cebM5rwBE4nDBFKPknbV1pgn6V8uDFIo": {
         "id": "1cebM5rwBE4nDBFKPknbV1pgn6V8uDFIo",
@@ -1871,8 +1871,8 @@
     "1oH_30Z1cSV545drEEBR2aO6zKQiVlX7X": {
         "id": "1oH_30Z1cSV545drEEBR2aO6zKQiVlX7X",
         "name": "WINKERMANUALCADASTROOUTROSMORADOREScompressed.pdf",
-        "title": null,
-        "description": null,
+        "title": "Manual Winker: cadastro de moradores, veículos e animais",
+        "description": "Como incluir outros moradores, veículos e animais de estimação na sua unidade, pelo portal ou app da OMA (Winker).",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1882,12 +1882,12 @@
         "first_seen": "2026-12-02 09:22:19",
         "text_status": "ok",
         "char_count": 1517,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026"
     },
     "1omihkM0OaDwZ84Y0tnUgFFguuiaxBOUM": {
         "id": "1omihkM0OaDwZ84Y0tnUgFFguuiaxBOUM",
