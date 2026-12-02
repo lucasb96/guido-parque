@@ -511,6 +511,14 @@
         "is_public": 1,
         "review_status": "reviewed"
     },
+    "1_eTrl1YE9MzswtK2jr8MRw80WkGnhJkf": {
+        "title": "Manual Winker: cadastro de visitantes e prestadores",
+        "description": "Como liberar visitas únicas, temporárias (ex.: diarista) e permanentes (ex.: familiar) pelo app da OMA.",
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
     "1_rZq15Euxd6I6nzfR7Tpo4obKXPHaHCZ": {
         "title": null,
         "description": null,
@@ -556,6 +564,22 @@
         "description": null,
         "doc_type": "",
         "doc_date": "",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1c2b2hlAh6eZ6X52yelHjkUHfQBJQC9nu": {
+        "title": "Manual Winker: balancete interativo",
+        "description": "Como consultar receitas, despesas, contas anexadas e relatórios do condomínio no portal da OMA.",
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1cGH7lmTiZR14RlFmHTUUYwVJ6Uj6QWVi": {
+        "title": "Manual Winker: assembleia online",
+        "description": "Como participar, assinar a presença e votar nas assembleias virtuais pelo portal da OMA.",
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
     },
@@ -684,6 +708,14 @@
         "description": "Ficha técnica, plantas, localização e lista de lazer.",
         "doc_type": "Comercial",
         "doc_date": "10/2023",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1oH_30Z1cSV545drEEBR2aO6zKQiVlX7X": {
+        "title": "Manual Winker: cadastro de moradores, veículos e animais",
+        "description": "Como incluir outros moradores, veículos e animais de estimação na sua unidade, pelo portal ou app da OMA (Winker).",
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
     },

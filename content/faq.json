@@ -1714,7 +1714,7 @@
         "cat": "condominio",
         "status": "oficial",
         "q": "O que é o portal/app da OMA (Winker) e para que serve?",
-        "a": "<p>É o <strong>portal do condomínio</strong>, mantido pela administradora <strong>OMA</strong> na plataforma <strong>Winker</strong>. O acesso foi liberado em <strong>17/11/2026</strong>, com usuário e senha enviados por e-mail.</p>\n<ul>\n<li><strong>Acesso:</strong> <a href=\"https://app.winker.com.br/intra/default/login?wl=oma\" target=\"_blank\" rel=\"noopener\">portal OMA (app.winker.com.br)</a> ou app <strong>Winker</strong> (App Store e Google Play).</li>\n<li><strong>Agora:</strong> é por ele que acontece a <a href=\"#faq-como-participar-agi\">AGI</a> (vídeo, documentos e votação em 27/11).</li>\n<li><strong>Depois da instalação do condomínio</strong>, a plataforma oferece funções como <strong>reservas online</strong> das áreas comuns, <strong>2ª via de boletos</strong>, <strong>aviso de chegada de correspondências</strong>, <strong>troca de mensagens</strong> com a administração e <strong>acesso às câmeras de segurança</strong>.</li>\n</ul>\n<p class=\"note\">Quais funções serão ativadas, e as regras de uso (como as de reserva), dependem da administração e do Regulamento Interno. Ative as notificações do app para receber os avisos em tempo real.</p>",
+        "a": "<p>É o <strong>portal do condomínio</strong>, mantido pela administradora <strong>OMA</strong> na plataforma <strong>Winker</strong>. O acesso foi liberado em <strong>17/11/2026</strong>, com usuário e senha enviados por e-mail.</p>\n<ul>\n<li><strong>Acesso:</strong> <a href=\"https://app.winker.com.br/intra/default/login?wl=oma\" target=\"_blank\" rel=\"noopener\">portal OMA (app.winker.com.br)</a> ou app <strong>Winker</strong> (App Store e Google Play).</li>\n<li><strong>Agora:</strong> é por ele que acontece a <a href=\"#faq-como-participar-agi\">AGI</a> (vídeo, documentos e votação em 27/11).</li>\n<li><strong>Depois da instalação do condomínio</strong>, a plataforma oferece funções como <strong>reservas online</strong> das áreas comuns, <strong>2ª via de boletos</strong>, <strong>aviso de chegada de correspondências</strong>, <strong>troca de mensagens</strong> com a administração e <strong>acesso às câmeras de segurança</strong>.</li>\n</ul>\n<p><strong>Manuais da OMA:</strong> veja <a href=\"#faq-manuais-winker\">como cadastrar moradores, visitantes e veículos, consultar o balancete e votar nas assembleias</a>.</p>\n<p class=\"note\">Quais funções serão ativadas, e as regras de uso (como as de reserva), dependem da administração e do Regulamento Interno. Ative as notificações do app para receber os avisos em tempo real.</p>",
         "tags": [
             "OMA",
             "Winker",
@@ -1732,11 +1732,48 @@
         ],
         "src": [
             "1wjD1oXGHV4ywWnR5PL49Q2YkA120VsZh",
-            "1WxWk9aXyhp9Vhhvd17tN2hpwl9ZL7wsa"
+            "1WxWk9aXyhp9Vhhvd17tN2hpwl9ZL7wsa",
+            "1oH_30Z1cSV545drEEBR2aO6zKQiVlX7X",
+            "1_eTrl1YE9MzswtK2jr8MRw80WkGnhJkf"
         ],
         "sort": 69,
         "published": 1,
-        "updated_at": "2026-11-17 22:11:10"
+        "updated_at": "2026-12-02 09:40:00"
+    },
+    {
+        "id": "manuais-winker",
+        "cat": "condominio",
+        "status": "oficial",
+        "q": "Como cadastro moradores, visitantes e veículos no app da OMA (Winker)?",
+        "a": "<p>A OMA publicou em 02/12/2026 quatro manuais do <a href=\"#faq-portal-oma-winker\">portal e app Winker</a>. Entre com o seu usuário e senha e siga os passos abaixo.</p>\n<p><strong>Outros moradores, veículos e animais</strong> (<a href=\"#doc-1oH_30Z1cSV545drEEBR2aO6zKQiVlX7X\">manual</a>): na página principal, toque no <strong>seu nome de usuário</strong>, escolha o que quer cadastrar (morador, veículo ou animal), preencha os dados e salve.</p>\n<p><strong>Visitantes e prestadores de serviço</strong> (<a href=\"#doc-1_eTrl1YE9MzswtK2jr8MRw80WkGnhJkf\">manual</a>). Todos precisam ser cadastrados no app, em um destes tipos:</p>\n<ul>\n<li><strong>Única:</strong> entra uma vez só. Informe nome, dia e horário previsto.</li>\n<li><strong>Temporária:</strong> serviços de curto prazo, como diarista. Informe os dias, os dias da semana e os horários.</li>\n<li><strong>Permanente:</strong> sem data de saída, como um familiar. Informe a data de início e os dias da semana.</li>\n</ul>\n<p>Na aba <strong>\"Mais informações\"</strong>, informe os documentos do visitante (para a segurança) e toque em <strong>Enviar</strong>.</p>\n<p><strong>Contas do condomínio</strong> (<a href=\"#doc-1c2b2hlAh6eZ6X52yelHjkUHfQBJQC9nu\">manual</a>): na aba <strong>\"Balancete Interativo\"</strong> você vê receitas e despesas por mês, a porcentagem de cada serviço, a conta anexada de cada despesa e relatórios filtrados por período.</p>\n<p><strong>Assembleias online</strong> (<a href=\"#doc-1cGH7lmTiZR14RlFmHTUUYwVJ6Uj6QWVi\">manual</a>): menu <strong>\"Assembleia\"</strong> → <strong>\"Participar\"</strong> → assine a lista de presença → escolha a opção de cada item e toque em <strong>\"Registrar voto\"</strong>. Se tiver dificuldade, use um computador com o Chrome atualizado e entre com antecedência.</p>\n<p class=\"note\">Vale deixar moradores, veículos e visitantes frequentes cadastrados antes da mudança: os <a href=\"#faq-implantacao-condominio\">novos procedimentos de portaria</a> começam a partir de 07/12. O suporte do app é pelo WhatsApp, pelo QR Code que está no fim de cada manual.</p>",
+        "tags": [
+            "Winker",
+            "OMA",
+            "app",
+            "portal",
+            "cadastro",
+            "morador",
+            "visitante",
+            "prestador",
+            "diarista",
+            "veículo",
+            "carro",
+            "pet",
+            "animal",
+            "balancete",
+            "assembleia",
+            "portaria",
+            "manual"
+        ],
+        "src": [
+            "1oH_30Z1cSV545drEEBR2aO6zKQiVlX7X",
+            "1_eTrl1YE9MzswtK2jr8MRw80WkGnhJkf",
+            "1c2b2hlAh6eZ6X52yelHjkUHfQBJQC9nu",
+            "1cGH7lmTiZR14RlFmHTUUYwVJ6Uj6QWVi"
+        ],
+        "sort": 69,
+        "published": 1,
+        "updated_at": "2026-12-02 09:40:00"
     },
     {
         "id": "requisitos-sindico-profissional",
