@@ -1166,16 +1166,21 @@
     {
         "id": "gas-individual",
         "cat": "instalacoes",
-        "status": "informado",
-        "q": "O gás é individualizado?",
-        "a": "<p>Em nov/2026, os <strong>medidores de gás individuais já estavam instalados</strong> e o gás estava ligado com medidor definitivo. A <strong>forma de cobrança</strong> (individual ou rateio) será decidida <strong>em assembleia</strong>.</p>\n<p>Antes disso, a informação era de que o rateio seria feito pela administradora, conforme o tipo de unidade.</p>",
+        "status": "oficial",
+        "q": "O gás é individualizado? Como ligo o gás no meu nome?",
+        "a": "<p><strong>Sim.</strong> O síndico confirmou em 01/12/2026 que <strong>as unidades já estão com o gás individualizado</strong>: cada apartamento tem o seu medidor e a sua conta na Comgás.</p>\n<p><strong>Quando pedir:</strong> só <strong>depois de receber as chaves</strong>, já com o imóvel em mãos. Aí você pede o <strong>desbloqueio do medidor</strong> e a <strong>troca de titularidade</strong> para o seu nome.</p>\n<p><strong>Tenha em mãos:</strong> CPF e RG do novo titular (ou CNPJ/IE, se for empresa) e, de preferência, o contrato de compra.</p>\n<p><strong>Opção 1: telefone.</strong> Ligue para <strong>0800 011 0197</strong> e escolha a <strong>opção 3</strong>; o atendimento continua pelo WhatsApp.</p>\n<p><strong>Opção 2: site.</strong> Em <a href=\"https://virtual.comgas.com.br/\" target=\"_blank\" rel=\"noopener\">virtual.comgas.com.br</a>:</p>\n<ol>\n<li><strong>Ligar/religar o gás</strong> → <strong>Vamos lá</strong> → <strong>Quero fazer uma solicitação</strong>;</li>\n<li><strong>Sim, eu estou com os documentos</strong>;</li>\n<li>Informe o endereço do <strong>Guido Parque</strong>: CEP <strong>05802-140</strong>, Av. Guido Caloi, número <strong>1987</strong>, e escolha <strong>o seu apartamento</strong> na lista;</li>\n<li>Confira o endereço, escolha <strong>Pessoa Física</strong>, preencha nome (sem acentos), CPF, RG e e-mail, aceite o termo e toque em <strong>Continuar</strong>.</li>\n</ol>\n<p class=\"note\"><strong>Atenção:</strong> as imagens do guia da Comgás enviado pelo síndico usam um endereço de <strong>exemplo</strong> (R. Amador Bueno, 432, CEP 11013-152), que <strong>não é o do Guido Parque</strong>. Use o CEP do nosso prédio. Se o seu apartamento não aparecer na lista, toque em \"Não achei meu apto/bloco\" ou peça pelo 0800.</p>\n<p>Antes da individualização, a informação era de que o gás seria rateado pela administradora. Isso não vale mais.</p>",
         "tags": [
-            "gás",
-            "medidor",
-            "individualizado",
-            "rateio",
+            "0800",
+            "Comgás",
+            "chaves",
             "cobrança",
-            "Comgás"
+            "desbloqueio",
+            "gás",
+            "individualizado",
+            "ligação",
+            "medidor",
+            "rateio",
+            "titularidade"
         ],
         "src": [
             "1A7OVlY9phIIREcowlMLHcVJb_DPHkCFbxJhNXiY4H7o",
@@ -1183,7 +1188,7 @@
         ],
         "sort": 47,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:05"
+        "updated_at": "2026-12-02 09:00:00"
     },
     {
         "id": "energia",
