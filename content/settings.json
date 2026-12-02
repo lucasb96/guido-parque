@@ -634,7 +634,7 @@
             "doc_date": "11/2026"
         }
     },
-    "updated_at": "01/12/2026",
+    "updated_at": "02/12/2026",
     "vendor_sheet_id": "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I",
     "places": {
         "origin": {
@@ -1676,6 +1676,12 @@
         ]
     },
     "announcements": [
+        {
+            "date": "02/12/2026",
+            "title": "Gás individualizado: como ligar no seu nome",
+            "text": "Depois de receber as chaves, peça à Comgás o desbloqueio do medidor e a troca de titularidade. Veja o passo a passo.",
+            "link": "#faq-gas-individual"
+        },
         {
             "date": "01/12/2026",
             "title": "Comunicado do síndico: 1º dia de implantação",
