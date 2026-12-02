@@ -1678,6 +1678,12 @@
     "announcements": [
         {
             "date": "02/12/2026",
+            "title": "Ligação de energia: como pedir à Enel",
+            "text": "Só depois de receber as chaves e o termo de posse. Veja o telefone, o endereço cadastrado e a nota de liberação.",
+            "link": "#faq-energia"
+        },
+        {
+            "date": "02/12/2026",
             "title": "Regras para obras e reformas (HFX Assessoria)",
             "text": "Toda obra, mesmo pintura ou marcenaria, precisa do Formulário de Unidade. Veja o que exige ART/RRT e o que é proibido.",
             "link": "#faq-reforma-hfx"
