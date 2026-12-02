@@ -1678,6 +1678,12 @@
     "announcements": [
         {
             "date": "02/12/2026",
+            "title": "Regras para obras e reformas (HFX Assessoria)",
+            "text": "Toda obra, mesmo pintura ou marcenaria, precisa do Formulário de Unidade. Veja o que exige ART/RRT e o que é proibido.",
+            "link": "#faq-reforma-hfx"
+        },
+        {
+            "date": "02/12/2026",
             "title": "Manuais do app da OMA (Winker)",
             "text": "Cadastro de moradores, veículos, animais e visitantes, balancete interativo e assembleia online.",
             "link": "#faq-manuais-winker"
