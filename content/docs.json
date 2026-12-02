@@ -423,6 +423,14 @@
         "is_public": 1,
         "review_status": "reviewed"
     },
+    "1Uwlukwx6qaMI7CC7NSWzy4qko2F11vFW": {
+        "title": "Formulário de Unidade para reformas (HFX Assessoria)",
+        "description": "Formulário obrigatório para qualquer obra na unidade, com plano de reforma, termo de responsabilidade e autorização de fiscalização.",
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
     "1VbWkEUluAHemm7fcXcChMqNFITvjKYWa": {
         "title": null,
         "description": null,
@@ -596,6 +604,14 @@
         "description": null,
         "doc_type": "",
         "doc_date": "",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1dBEPqqbJM41eknlklb7AIZusq2Ta2dGp": {
+        "title": "Cartilha de obras e reformas (HFX Assessoria)",
+        "description": "Regras técnicas para reformar a unidade: o que é proibido, o que exige ART/RRT, documentos, prazos de análise e fiscalização.",
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
     },

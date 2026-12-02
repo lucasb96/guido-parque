@@ -334,7 +334,7 @@
         "cat": "entrega",
         "status": "oficial",
         "q": "Recebi as chaves. O que preciso fazer antes de me mudar?",
-        "a": "<ol>\n<li><strong>Agendar a mudança</strong> com a administradora do condomínio. A Convenção proíbe mudanças sem aviso prévio com data e hora.</li>\n<li><strong>Pedir a ligação de energia</strong> à Enel (instalação do medidor/ligação em seu nome).</li>\n<li>Se for reformar, pedir <strong>aprovação prévia do síndico</strong>, com ART/RRT e projeto, quando aplicável.</li>\n<li>Ler o <strong>Manual do Proprietário</strong>, entregue junto com as chaves, antes de furar paredes.</li>\n</ol>",
+        "a": "<ol>\n<li><strong>Agendar a mudança</strong> com a administradora do condomínio. A Convenção proíbe mudanças sem aviso prévio com data e hora.</li>\n<li><strong>Pedir a ligação de energia</strong> à Enel (instalação do medidor/ligação em seu nome).</li>\n<li>Se for reformar, mesmo que só pintura ou marcenaria, enviar o <strong>Formulário de Unidade</strong> à HFX Assessoria e aguardar a aprovação (<a href=\"#faq-reforma-hfx\">veja como</a>).</li>\n<li>Ler o <strong>Manual do Proprietário</strong>, entregue junto com as chaves, antes de furar paredes.</li>\n</ol>",
         "tags": [
             "mudança",
             "mudar",
@@ -351,7 +351,7 @@
         ],
         "sort": 9,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:02"
+        "updated_at": "2026-12-02 11:45:00"
     },
     {
         "id": "kit-proprietario",
@@ -1351,11 +1351,47 @@
         "updated_at": "2026-11-13 22:13:06"
     },
     {
+        "id": "reforma-hfx",
+        "cat": "reforma",
+        "status": "oficial",
+        "q": "Como aprovar uma reforma no apartamento? (HFX Assessoria)",
+        "a": "<p>As reformas nas unidades são analisadas e fiscalizadas pela <strong>HFX Assessoria</strong>, empresa de engenharia contratada pelo condomínio, seguindo a <strong>NBR 16280</strong>. A OMA publicou em 02/12/2026 a <a href=\"#doc-1dBEPqqbJM41eknlklb7AIZusq2Ta2dGp\">cartilha</a> de obras e o <a href=\"#doc-1Uwlukwx6qaMI7CC7NSWzy4qko2F11vFW\">Formulário de Unidade</a>.</p>\n<p><strong>1. Qualquer obra, mesmo pequena, exige o Formulário de Unidade</strong>, preenchido e assinado (<a href=\"https://hfxassessoria.sharepoint.com/:f:/s/ARQUIVOS/EtIcq6B0Mz1Dr3xylSBd-ysBqFlUuunGlo8bhJuzxVaYhA?e=jdn1RX\" target=\"_blank\" rel=\"noopener\">acessar o formulário</a>).</p>\n<p><strong>2. Só o formulário</strong> (sem responsável técnico): pintura, forro de gesso, revestimento em área entregue sem, marcenaria, espelho, box e ar-condicionado <strong>nos pontos previstos pela Cury</strong>.</p>\n<p><strong>3. Com engenheiro, arquiteto ou técnico</strong> (ART, RRT ou TRT): troca de revestimento, impermeabilização, demolição ou construção de paredes, remoção de portas e janelas, mudanças elétricas, hidráulicas ou de gás, nivelamento de sacada, piso sobre piso e içamento de materiais. Envie: formulário, projeto marcando os elementos estruturais, memorial descritivo por cômodo, ART/RRT/TRT de <strong>projeto</strong> e de <strong>execução</strong> (até 70 m², uma RRT pode cobrir as duas) e cronograma. O campo \"Observações\" da ART/RRT precisa descrever tudo o que será feito, ou o pedido é reprovado.</p>\n<p><strong>Prazo:</strong> 3 dias úteis para a análise. Se for reprovado, mais 2 dias úteis após o reenvio. <strong>Tudo é feito por e-mail</strong>, no endereço exclusivo do condomínio que consta no \"Comunicado de Obras HFX\" (portal da OMA ou sindicatura). WhatsApp não vale para aprovação.</p>\n<p><strong>Proibido</strong> (o prédio tem elementos estruturais que não podem ser tocados):</p>\n<ul>\n<li>cortes, rasgos, furos com perfuratriz e nichos em paredes estruturais, lajes, vigas e pilares;</li>\n<li><strong>novos pontos de tomada ou interruptor</strong>, mesmo na mesma linha, e trocar caixinhas <strong>4x2 por 4x4</strong>;</li>\n<li>derivar água ou esgoto das prumadas (shafts) ou misturar os ramais de esgoto;</li>\n<li>mexer na fiação entre o medidor da Enel e o quadro do apartamento;</li>\n<li>nichos na parede da fachada ou na parede de divisa com o vizinho;</li>\n<li>abrir ou usar \"caixão perdido\" (espaço fechado fora da área útil);</li>\n<li>mover ou cobrir sprinklers; detectores só podem ser remanejados no mesmo eixo, com agendamento;</li>\n<li>sobrecarga na laje (banheira, aquário, mezanino) sem aval do projetista estrutural.</li>\n</ul>\n<p><strong>Gás:</strong> mudança no ponto de gás precisa constar na ART/RRT e, no fim, de um <strong>laudo de estanqueidade</strong> de empresa credenciada pela Comgás. O registro by-pass e as grelhas de ventilação não podem ser alterados.</p>\n<p><strong>Durante a obra:</strong> peça antes a <strong>ligação de energia à Enel</strong> (usar a energia da área comum para a obra pode paralisá-la); instale <strong>tela fachadeira</strong>, proteja <strong>ralos</strong> e <strong>corredores</strong> (piso, quinas e paredes até meia altura). A HFX pode entrar na unidade em dias aleatórios para fiscalizar e paralisar a obra se houver irregularidade.</p>\n<p class=\"note\">Atendimento da HFX: segunda a sexta, das 9h às 17h. Ao mandar mensagem, informe condomínio, torre e unidade. A HFX não cuida de ligações de água, luz e gás, chaves, portaria ou garantia da Cury. A cartilha é genérica, para vários prédios; aqui, além dela, valem a Convenção e as regras próprias, como a <a href=\"#faq-fechar-varanda\">proibição de fechar a varanda com vidro</a>. Veja também <a href=\"#faq-o-que-pode-mudar\">o que posso mudar no apartamento</a> e o <a href=\"#faq-horario-obra\">horário de obras</a>.</p>",
+        "tags": [
+            "reforma",
+            "obra",
+            "HFX",
+            "NBR 16280",
+            "ART",
+            "RRT",
+            "TRT",
+            "formulário",
+            "aprovação",
+            "engenheiro",
+            "arquiteto",
+            "tomada",
+            "caixinha 4x4",
+            "gesso",
+            "pintura",
+            "marcenaria",
+            "piso",
+            "gás",
+            "estanqueidade",
+            "tela fachadeira"
+        ],
+        "src": [
+            "1dBEPqqbJM41eknlklb7AIZusq2Ta2dGp",
+            "1Uwlukwx6qaMI7CC7NSWzy4qko2F11vFW"
+        ],
+        "sort": 55,
+        "published": 1,
+        "updated_at": "2026-12-02 11:45:00"
+    },
+    {
         "id": "o-que-pode-mudar",
         "cat": "reforma",
         "status": "oficial",
         "q": "O que posso mudar no apartamento?",
-        "a": "<p class=\"note\"><strong>Atenção:</strong> o prédio é de <strong>alvenaria estrutural</strong>. Por isso é <strong>proibido</strong> remover paredes ou abrir vãos e rasgos nelas, <strong>inclusive para pontos elétricos e hidráulicos</strong> (apresentação da AGI). Toda reforma deve seguir a <strong>NBR 16.280</strong>, com plano de reforma e <strong>ART ou RRT</strong>, conforme as regras que o síndico e a administradora vão definir.</p>\n<p><strong>Em geral é possível</strong> (seguindo as regras do condomínio):</p>\n<ul><li>Retirar portas internas.</li><li>Trocar pisos e revestimentos, rebaixar o teto com gesso e remover a textura do teto.</li></ul>\n<p><strong>Precisa de aprovação do síndico ou da assembleia</strong> (às vezes com ART):</p>\n<ul><li>Mudar o revestimento da varanda ou retirar a porta da varanda.</li><li>Qualquer mudança que altere a fachada.</li><li>Fechadura digital, que deve seguir um padrão definido pelo condomínio.</li></ul>\n<p>Pela Convenção, reformas com mudança de alvenaria, pisos ou ramais hidráulicos precisam de <strong>aprovação prévia do Síndico e do Conselho Consultivo</strong>, com projeto e cronograma, e de assinatura de um <strong>termo de responsabilidade</strong>.</p>\n<p><strong>Como pedir a aprovação</strong> (portal da OMA, item 7 da AGI):</p>\n<ol>\n<li>Depois da AGI, a OMA envia o <strong>material de boas-vindas</strong>, com o link do formulário do <strong>Manual de Obras e Reformas</strong>;</li>\n<li>Preencha o formulário com os serviços que pretende fazer e anexe os documentos pedidos (como a ART ou RRT);</li>\n<li>A empresa responsável analisa. Se estiver tudo certo, a <strong>liberação sai em até 3 dias úteis</strong>.</li>\n</ol>\n<p class=\"note\"><strong>Não comece nenhum serviço antes da aprovação.</strong></p>",
+        "a": "<p class=\"note\"><strong>Atenção:</strong> o prédio é de <strong>alvenaria estrutural</strong>. Por isso é <strong>proibido</strong> remover paredes ou abrir vãos e rasgos nelas, <strong>inclusive para pontos elétricos e hidráulicos</strong> (apresentação da AGI). Toda reforma deve seguir a <strong>NBR 16.280</strong>, com plano de reforma e <strong>ART ou RRT</strong> quando necessário. A aprovação é feita pela <a href=\"#faq-reforma-hfx\">HFX Assessoria, empresa de engenharia do condomínio</a>.</p>\n<p><strong>Em geral é possível</strong> (seguindo as regras do condomínio):</p>\n<ul><li>Retirar portas internas.</li><li>Trocar pisos e revestimentos, rebaixar o teto com gesso e remover a textura do teto.</li></ul>\n<p><strong>Precisa de aprovação do síndico ou da assembleia</strong> (às vezes com ART):</p>\n<ul><li>Mudar o revestimento da varanda ou retirar a porta da varanda.</li><li>Qualquer mudança que altere a fachada.</li><li>Fechadura digital, que deve seguir um padrão definido pelo condomínio.</li></ul>\n<p>Pela Convenção, reformas com mudança de alvenaria, pisos ou ramais hidráulicos precisam de <strong>aprovação prévia do Síndico e do Conselho Consultivo</strong>, com projeto e cronograma, e de assinatura de um <strong>termo de responsabilidade</strong>.</p>\n<p><strong>Como pedir a aprovação</strong> (portal da OMA, item 7 da AGI):</p>\n<ol>\n<li>Depois da AGI, a OMA envia o <strong>material de boas-vindas</strong>, com o link do formulário do <strong>Manual de Obras e Reformas</strong>;</li>\n<li>Preencha o formulário com os serviços que pretende fazer e anexe os documentos pedidos (como a ART ou RRT);</li>\n<li>A empresa responsável analisa. Se estiver tudo certo, a <strong>liberação sai em até 3 dias úteis</strong>.</li>\n</ol>\n<p class=\"note\"><strong>Não comece nenhum serviço antes da aprovação.</strong></p>",
         "tags": [
             "reforma",
             "modificar",
@@ -1378,11 +1414,12 @@
             "1CydSUxYdIqK9def-poi5WRj4R1YRPXuW",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
             "1B9U8its5hlKiCQlRrlo_yhVlIlZyBf2u",
-            "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ"
+            "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
+            "1dBEPqqbJM41eknlklb7AIZusq2Ta2dGp"
         ],
         "sort": 55,
         "published": 1,
-        "updated_at": "2026-11-25 14:30:00"
+        "updated_at": "2026-12-02 11:45:00"
     },
     {
         "id": "fechar-varanda",
