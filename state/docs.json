@@ -1115,8 +1115,8 @@
     "1Uwlukwx6qaMI7CC7NSWzy4qko2F11vFW": {
         "id": "1Uwlukwx6qaMI7CC7NSWzy4qko2F11vFW",
         "name": "FORMULARIO DE UNIDADE HFX.pdf",
-        "title": null,
-        "description": null,
+        "title": "Formulário de Unidade para reformas (HFX Assessoria)",
+        "description": "Formulário obrigatório para qualquer obra na unidade, com plano de reforma, termo de responsabilidade e autorização de fiscalização.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1126,12 +1126,12 @@
         "first_seen": "2026-12-02 11:23:43",
         "text_status": "ok",
         "char_count": 9003,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026"
     },
     "1VbWkEUluAHemm7fcXcChMqNFITvjKYWa": {
         "id": "1VbWkEUluAHemm7fcXcChMqNFITvjKYWa",
@@ -1598,8 +1598,8 @@
     "1dBEPqqbJM41eknlklb7AIZusq2Ta2dGp": {
         "id": "1dBEPqqbJM41eknlklb7AIZusq2Ta2dGp",
         "name": "CARTILHA HFX.pdf",
-        "title": null,
-        "description": null,
+        "title": "Cartilha de obras e reformas (HFX Assessoria)",
+        "description": "Regras técnicas para reformar a unidade: o que é proibido, o que exige ART/RRT, documentos, prazos de análise e fiscalização.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1609,12 +1609,12 @@
         "first_seen": "2026-12-02 11:23:43",
         "text_status": "ok",
         "char_count": 24194,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026"
     },
     "1dCHVGpp-WNS1_Vhi9eIt9yRPBI8_fw6s": {
         "id": "1dCHVGpp-WNS1_Vhi9eIt9yRPBI8_fw6s",
