@@ -1678,6 +1678,12 @@
     "announcements": [
         {
             "date": "02/12/2026",
+            "title": "Manuais do app da OMA (Winker)",
+            "text": "Cadastro de moradores, veículos, animais e visitantes, balancete interativo e assembleia online.",
+            "link": "#faq-manuais-winker"
+        },
+        {
+            "date": "02/12/2026",
             "title": "Gás individualizado: como ligar no seu nome",
             "text": "Depois de receber as chaves, peça à Comgás o desbloqueio do medidor e a troca de titularidade. Veja o passo a passo.",
             "link": "#faq-gas-individual"
