@@ -1,0 +1,185 @@
+## Formulário de Unidade
+
+Documento obrigatório para composição do prontuário técnico da unidade
+
+PREENCHIMENTO OBRIGATÓRIO INDEPENDENTE DO TIPO DE OBRA A SER EXECUTADA.
+
+A ficha HFX ASSESSORIA é universal, podendo ser utilizada para qualquer método construtivo e/ou condomínios.
+
+Nome do Condomínio:
+
+Apartamento/Unidade:
+
+Torre:
+
+Proprietário(a):
+
+Telefone:
+
+E-mail:
+
+| TIPO - Residencial | TIPO - Comercial | TIPO - Studio NR/R |
+|----------------------|--------------------|----------------------|
+| a | a | O |
+
+## Plano de Reforma
+
+| NECESSÁRIO RESPONSÁVEL TÉCNICO ART - RRT - TRT | SIM NÃO | ITENS PREVISTOS PARA INSTALAÇÃO Sem necessidade de responsável técnico | SIM &#124; | NÃO |
+|-------------------------------------------------------------------------------------------------------------------------|-----------|------------------------------------------------------------------------------------------------------------|--------------|-------|
+| Demolição Parcial ou Total de Paredes | | Colocação de Revestimentos em áreas previstas (Contrapiso). | | |
+| Construção de Paredes | | Adequações de pontos de iluminação (Sem cortes em paredes ou violação de quadro elétrico). | | |
+| Adequação de Sistemas de Incêndio, SPK ou Detectores SPK, necessário FAT de Bombeiro. | | Pintura (Em áreas de varanda, atenção às definições de | e | |
+| Troca de Revestimento | | embleia). | | |
+| Envidraçamento de Sacada Conforme projeto e especificações aprovadas em assembleia. | | Forro de Gesso (Atenção com forros de outras cores ou materiais em varandas, consultar ata de assembleia). | | |
+| Remanejamento de Pontos Hidráulicos ou Novas Derivações | | Marcenaria | | |
+| Remanejamento de Pontos Elétricos ou Novas Derivações | | Troca de Pia/Tanque | | |
+| Remanejamento de Ponto de Gás Constar na ART, RRT ou TRT, após a execução | | Aquecedor a Gás (Empresa especializada). | | |
+| apresentar o Laudo de Estanqueidade junto a uma empresa credenciada Comgás. | | Instalação de Ar-Condicionado (Locais previstos). | | |
+| Abertura de Nicho | | | | |
+| Remoção de Portas/Janelas Conforme definições em assembleia. | | RESPONSÁVEL TÉCNICO | | |
+| Instalação de Ar-condicionado Em locais NÃO previstos - As posições das condensadoras devem respeitar as orientações da | | Engenheiro - ART Arquiteto - RRT | | |
+| construtora. Intervenções em laje | | Técnico em Edificações - TRT | | |
+| Necessário aprovação complementar do engenheiro estrutural responsável pelo projeto da edificação + | | | | |
+| aprovação de vizinho ou condomínio em caso de atingir áreas comuns. | | Não se Aplica - N/A | | º |
+
+OUTROS:
+
+ANTES DE PROPOR QUALQUER INTERVENÇÃO NA UNIDADE, É DE EXTREMA IMPORTÂNCIA REALIZAR A LEITURA DO MANUAL DO PROPRIETÁRIO E PROJETOS DISPONIBILIZADO PELA CONSTRUTORA, BEM COMO SE INTEIRAR DAS REGRAS E DEFINIÇÕES DE ASSEMBLEIA, ESSA AÇÃO PODERÁ EVITAR TRANSTORNOS FUTUROS.
+
+- [ ] Estou ciente das informações contidas nesta página. []
+
+## Elementos Estruturais
+
+## Intervenções em elementos estruturais são proibidos!
+
+CONSULTE PROJETOS DISPONIBILIZADOS PELA CONSTRUTORA
+
+- PROIBIDO CORTES OU RASGOS EM LAJES/PAREDES NOS SENTIDOS HORIZONTAIS OU VERTICAIS; 94
+- FUROS COM PERFURATRIZ; EMBUTIR OU TRANSPASSAR REDE FRIGORÍGENA DENTRO DESSES ELEMENTOS; 490949
+- ESCARIFICAÇÕES DO CONCRETO;
+- NICHOS; 90949
+- SOBRECARGAS COMO MEZANINOS, BANHEIRAS, ELEVADORES OU OUTROS COMPONENTES NÃO PREVISTOS; 40
+- NOVOS PONTOS DE TOMADA E/OU INTERRUPTORES (MESMO QUE NA MESMA PROJEÇÃO);
+- TROCA DE CAIXINHAS 4X2 PARA 4X4;
+- RASGOS EM LAJE (ZERO);
+- PERFURAÇÃO DE LAJE.
+
+000490
+
+Responsáveis técnicos contratados pela unidade NÃO POSSUEM AUTONOMIA em intervir diretamente nessas regiões sem o aval dos PROJETISTAS responsáveis pelo projeto estrutural da edificação.
+
+NA DÚVIDA ENTRE EM CONTATO COM O TIME HFX ASSESSORIA
+
+A EDIFICAÇÃO PODERÁ CONTER PAREDES DE BORDA OU INTERNAS EM CONCRETO ARMADO, VIGAS, PILARES OU ALVENARIA ESTRUTURAL; PORTANTO NÃO ESTÁ AUTORIZADA QUALQUER TIPO DE INTERVENÇÃO NESSAS REGIÕES.
+
+- [ ] Estou ciente das informações contidas nesta página. []
+
+## Consentimento de Uso de Dados
+
+De acordo com a Lei de Proteção de Dados (LGPD) a empresa HFX ASSESSORIA, aqui denominada como fiscalizadora no intuito de atender a NBR 16280 a realizar o tratamento, ou seja, a utilização dos dados pessoais, para os fins que serão relacionados a análise documental e fiscalizações na unidade autônoma.
+
+- NOME COMPLETO; NÚMERO DA CARTEIRA DE IDENTIDADE (RG); NÚMERO CADASTRO DE PESSOAS FÍSICAS (CPF); ENDEREÇO RESIDENCIAL; 09
+- NÚMEROS DE TELEFONE, WHATSAPP E ENDEREÇOS DE E-MAIL; COMUNICAÇÃO, VERBAL E ESCRITA, MANTIDA ENTRE O TITULAR E O HFX ASSESSORIA; FOTOGRAFIAS PARA COMPOSIÇÃO DE LAUDOS TÉCNICOS E NOTIFICAÇÕES. 499
+
+## Finalidade do Tratamento de Dados
+
+O Titular autoriza que a HFX ASSESSORIA utilize os dados pessoais listados neste termo para as seguintes finalidades:
+
+- MONTAGEM DO PRONTUÁRIO DA UNIDADE JUNTO A ADMINISTRADORA, SINDICATURA E CONSTRUTORAS COM TODAS AS INFORMAÇÕES PERTINENTES A REFORMA DA UNIDADE E SEUS RESPECTIVOS RESPONSÁVEIS; 4
+- PARA ATENDER POSSÍVEIS SOLICITAÇÕES DOCUMENTAIS PERANTE OS ÓRGÃOS REGIONAIS E FEDERAIS LIGADOS A CONSTRUÇÃO CIVIL COMO CREA, CAU E CFT. 4
+- PARA ATENDER OS REQUÍSITOS DA NBR 16280; 4,4
+- PARA CONFECÇÃO DE LAUDOS DE NOTIFICAÇÃO.
+- INCLUINDO FOTOGRAFIAS DA UNIDADE COM OS APONTAMENTOS CONSTRUTIVOS. +
+
+A HFX ASSESSORIA FICA AUTORIZADA A COMPARTILHAR OS DADOS PESSOAIS DOS TITULARES, ÚNICA E EXCLUSIVAMENTE COM TIME DE ENGENHARIA HFX ASSESSORIA, SINDICATURA, ADMINISTRADORA E CONSTRUTORA.
+
+- [ ] Estou ciente das informações contidas nesta página. []
+
+## Declaração de Responsabilidade Técnica da Reforma
+
+## Responsabilidade Técnica e Legal
+
+Assumo total responsabilidade pelas obras a serem realizadas em minha unidade, bem como pelo estrito cumprimento:
+
+- Da NBR 16.280; *
+- Do Manual do Proprietário; *
+- Da legislação vigente; +
+- Da convenção condominial; +
+- Do regulamento interno do condomínio. +
+
+## Garantia de Segurança Estrutural e Instalações
+
+Declaro que as modificações a serem executadas não afetarão:
+
+- Elementos estruturais da unidade e do edifício (conforme listados no item "Elementos Estruturais"); +
+- Prumadas hidráulicas; *
+- Aterramentos elétricos; *
+- Sistemas de gás; *
+- Cargas elétricas excedentes; 4
+- Sobrecarga de laje; *
+- Ou qualquer outro item que possa comprometer a edificação, áreas comuns ou demais unidades autônomas. *
+
+## Responsabilidade por Danos
+
+Em caso de qualquer tipo de dano causado à estrutura do edifício, áreas comuns ou outras unidades (tais como trincas, fissuras, vazamentos ou deformações), assumo total responsabilidade técnica e legal, comprometendo-me a reparar integralmente os prejuízos causados, respondendo juridicamente pelos mesmos.
+
+## Envio de Documentação Prévia
+
+Comprometo-me a encaminhar eletronicamente (via e-mail) à HFX Assessoria, empresa contratada pelo condomínio, toda a documentação necessária exigida para início das obras, conforme lista previamente disponibilizada.
+
+0949499499
+
+- FORMULÁRIO DE UNIDADE - HFX ASSESSORIA (envio obrigatório);
+- ART | RRT | TRT, REFERENTE A EXECUÇÃO DA REFORMA;
+- ART | RRT | TRT, REFERENTE A ELABORAÇÃO DO PROJETO;
+- PROJETOS COM OS APONTAMENTOS MODIFICATIVOS DA UNIDADE;
+- MEMORIAL DESCRITIVO ESPECIFICANDO AS MODIFICAÇÕES POR CÔMODO;
+- CRONOGRAMA DE OBRAS;
+
+ATIVIDADES DOS ITENS PREVISTOS (PAG.2), APRESENTAR SOMENTE ESTE FORMULÁRIO DE UNIDADE, DEVIDAMENTE PREENCHIDO E ASSINADO, AS DEMAIS DOCUMENTAÇÕES LISTADAS ACIMA NÃO SE FAZ NECESSÁRIO PARA ESSES TIPOS DE INTERVENÇÕES.
+
+- [ ] Estou ciente das informações contidas nesta página. []
+
+(
+
+)
+
+(
+
+(
+
+)
+
+)
+
+(
+
+)
+
+## Autorização de Acesso à Unidade
+
+No período em que a unidade estiver em reforma, a HFX Assessoria terá acesso à unidade em dias e horários aleatórios, dentro do horário comercial ou em período especial previamente acordado com a administradora ou sindicância.
+
+O acesso se destina à atuação do time de engenharia, identificado como Fiscal de Obra, podendo ser composto por engenheiro(a) civil, arquiteto(a) e/ou técnico(a) em edificações, com a finalidade de realizar as devidas avaliações estruturais e estéticas (modificações de fachada), independentemente de quem estiver presente na unidade(proprietário ou prestadores de serviço).
+
+Declaro, ainda, estar ciente de que, em caso de divergências de projeto, modificações estéticas de fachada ou alterações estruturais de qualquer natureza ou proporção a HFX Assessoria poderá paralisar a obra e notificar a unidade até que a intervenção seja corrigida e reavaliada pelo time de engenharia.
+
+IMPORTANTE EM MANTER ESSE ALINHAMENTO ENTRE OS PROPRIETÁRIOS E O TIME DE OBRA, PARA QUE NÃO HAJA TRANSTORNOS OU PARALISAÇÕES DESNECESSÁRIAS.
+
+Teve acesso a cartilha HFX? Sim Não Assinatura do proprietário Data (dia/mês)/Ano)
+
+CPF ( proprietário(a)):
+
+Assinatura do Responsável Técnico (quando aplicável)
+
+NOME:
+
+REGISTRO CREA/CAU/CFT:
+
+NÚMERO DA ART/RRT/TRT:
+
+TELEFONE:
+
+ASSINATURA DIGITAL OU MANUAL OBRIGATÓRIA!
+
+)
