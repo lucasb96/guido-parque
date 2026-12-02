@@ -1,0 +1,55 @@
+## Cadastrando via App
+
+Todos os visitantes (prestadores de serviços, familiares, etc) devem ser recadastrados no novo App.
+
+## Visita Única
+
+5
+
+Informe o seu nome. Preencha os campos com nome, dia e horário previsto da visita e clique em ''Enviar''.
+
+4
+
+É possível cadastrar os visitantes com três tipos de frequência:
+
+Única: cadastrada para entrar uma única vez no condomínio.
+
+Temporária: opção para serviços de curto prazo, como por exemplo o serviço de diarista com dias e horários determinados.
+
+Permanente: válida para uma visita que não tem previsão de saída, com liberação de entrada e saída recorrente, como por exemplo um familiar.
+
+## Visita Temporária
+
+5
+
+Informe o seu nome. Preencha os campos com nome, dias previstos de duração da visita e clique em . ''Enviar''
+
+Viu que fácil?
+
+Sua reserva está feita!
+
+## Visita Permanente
+
+5
+
+Informe o seu nome. Preencha os campos com nome, data de início da visita e clique em . ''Enviar''
+
+Viu que fácil?
+
+Sua reserva está feita!
+
+## Viu que fácil? Sua visita está cadastrada!
+
+Para suporte do aplicativo e portal entre em contato via WhatsApp através do QR Code abaixo:
+
+6
+
+Na aba ''Mais informações'' informe os documentos para a garantia da segurança e clique em . ''Enviar'' Você também pode adicionar uma observação.
+
+6 Na aba ''Mais informações'' selecione os dias da semana recorrentes, horários, documentos da visita e clique em . ''Enviar'' Você também pode adicionar uma observação.
+
+.
+
+6 Na aba ''Mais informações'' selecione os dias da semana recorrentes e documentos da visita e clique em ''Enviar'' Nesse caso não é necessário especificar os horários. Você também pode
+
+adicionar uma observação.
