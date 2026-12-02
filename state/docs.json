@@ -1934,8 +1934,8 @@
     "1o7hKqiIn2VaruNJrH25-rC0CqFgJ1KdR": {
         "id": "1o7hKqiIn2VaruNJrH25-rC0CqFgJ1KdR",
         "name": "2483- LIGAÇÃO DE ENERGIA.pdf",
-        "title": null,
-        "description": null,
+        "title": "Ligação de energia: comunicado da OMA",
+        "description": "Como pedir à Enel a ligação de energia do apartamento: telefone, endereço, nota de liberação, horários e quem pode pedir.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1945,12 +1945,12 @@
         "first_seen": "2026-12-02 14:49:41",
         "text_status": "ok",
         "char_count": 2239,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "02/12/2026"
     },
     "1oH_30Z1cSV545drEEBR2aO6zKQiVlX7X": {
         "id": "1oH_30Z1cSV545drEEBR2aO6zKQiVlX7X",
