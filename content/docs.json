@@ -527,6 +527,14 @@
         "is_public": 1,
         "review_status": "reviewed"
     },
+    "1_1ST1xe6oOnybIUDOeq_8XPTqMgfvlLy": {
+        "title": "Enquete: padrões de fechadura eletrônica, olho mágico, chave tetra e rede de proteção",
+        "description": "Comunicado da OMA com as 3 perguntas da enquete no app (até 07/12, às 12h) e as regras propostas.",
+        "doc_type": "Administradora",
+        "doc_date": "03/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
     "1_eTrl1YE9MzswtK2jr8MRw80WkGnhJkf": {
         "title": "Manual Winker: cadastro de visitantes e prestadores",
         "description": "Como liberar visitas únicas, temporárias (ex.: diarista) e permanentes (ex.: familiar) pelo app da OMA.",
