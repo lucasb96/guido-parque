@@ -1307,7 +1307,7 @@
         "cat": "instalacoes",
         "status": "pendente",
         "q": "Como vai funcionar a internet? Quais operadoras atendem?",
-        "a": "<p>O Memorial não fala de internet especificamente. O que está previsto é:</p>\n<ul>\n<li><strong>Tubulação seca</strong> (sem fios) para futura instalação de <strong>TV a cabo</strong>, com contratação <strong>por conta do morador ou do condomínio</strong>.</li>\n<li><strong>Pontos de TV:</strong> 1 na sala e 1 em um dormitório.</li>\n</ul>\n<p>As operadoras de internet costumam passar o cabo pelo mesmo caminho. Confirme com a operadora na hora de contratar.</p>\n<p><strong>Escolha das operadoras</strong> (<a href=\"#doc-1p_KDaqWu-9ryxrOD1VWqnVB9Nkn5ElDp\">comunicado da OMA de 03/12/2026</a>): o síndico pediu que os moradores <strong>indiquem as empresas de internet</strong> de sua preferência.</p>\n<ol>\n<li><strong>Indicações até sexta, 04/12, às 12h</strong>, pelos e-mails que estão no <a href=\"#doc-1p_KDaqWu-9ryxrOD1VWqnVB9Nkn5ElDp\">comunicado</a>.</li>\n<li>Depois, a OMA abre uma <strong>enquete</strong> para cada morador escolher <strong>até 3 empresas</strong>.</li>\n<li>As mais votadas seguem nas negociações para fazer o <strong>cabeamento</strong> do prédio.</li>\n</ol>\n<p>Até lá, <strong>ainda não se sabe</strong> quais operadoras terão rede no empreendimento.</p>\n<p>Na lista de <a href=\"#fornecedores\">fornecedores</a>, há a indicação de uma moradora que tem um provedor de internet: <strong>Giga Sul Telecom</strong>.</p>\n<p class=\"note\">Pela Convenção, é proibido instalar <strong>antenas individuais</strong> em locais visíveis (inclusive parabólica). Antenas <strong>coletivas</strong> são permitidas.</p>",
+        "a": "<p>O Memorial não fala de internet especificamente. O que está previsto é:</p>\n<ul>\n<li><strong>Tubulação seca</strong> (sem fios) para futura instalação de <strong>TV a cabo</strong>, com contratação <strong>por conta do morador ou do condomínio</strong>.</li>\n<li><strong>Pontos de TV:</strong> 1 na sala e 1 em um dormitório.</li>\n</ul>\n<p>As operadoras de internet costumam passar o cabo pelo mesmo caminho. Confirme com a operadora na hora de contratar.</p>\n<p><strong>Escolha das operadoras</strong> (<a href=\"#doc-1p_KDaqWu-9ryxrOD1VWqnVB9Nkn5ElDp\">comunicado da OMA de 03/12/2026</a>): o síndico pediu que os moradores <strong>indiquem as empresas de internet</strong> de sua preferência.</p>\n<ol>\n<li><strong>Indicações até sexta, 04/12, às 12h</strong>, para os e-mails <a href=\"mailto:condominioguidoparque@outlook.com.br\">condominioguidoparque@outlook.com.br</a> e <a href=\"mailto:fuvia.mariano@oma.com.br\">fuvia.mariano@oma.com.br</a>.</li>\n<li>Depois, a OMA abre uma <strong>enquete</strong> para cada morador escolher <strong>até 3 empresas</strong>.</li>\n<li>As mais votadas seguem nas negociações para fazer o <strong>cabeamento</strong> do prédio.</li>\n</ol>\n<p>Até lá, <strong>ainda não se sabe</strong> quais operadoras terão rede no empreendimento.</p>\n<p>Na lista de <a href=\"#fornecedores\">fornecedores</a>, há a indicação de uma moradora que tem um provedor de internet: <strong>Giga Sul Telecom</strong>.</p>\n<p class=\"note\">Pela Convenção, é proibido instalar <strong>antenas individuais</strong> em locais visíveis (inclusive parabólica). Antenas <strong>coletivas</strong> são permitidas.</p>",
         "tags": [
             "Claro",
             "TIM",
@@ -1333,7 +1333,7 @@
         ],
         "sort": 53,
         "published": 1,
-        "updated_at": "2026-12-03 17:10:00"
+        "updated_at": "2026-12-03 17:40:00"
     },
     {
         "id": "derrubar-parede",
@@ -1551,55 +1551,63 @@
     {
         "id": "fechadura",
         "cat": "reforma",
-        "status": "informado",
+        "status": "analise",
         "q": "Posso trocar a fechadura da porta ou colocar fechadura digital?",
-        "a": "<p>Depende do tipo de troca:</p>\n<ul>\n<li><strong>Fechadura digital ou maçaneta eletrônica:</strong> como a porta de entrada fica de frente para o corredor, ela faz parte do <strong>visual da área comum</strong>. A instalação deve seguir o <strong>padrão que o condomínio definir</strong> e pode precisar de <strong>aprovação em assembleia</strong>.</li>\n<li><strong>Trocar só o miolo (o \"segredo\"):</strong> não muda a aparência da porta, e os documentos não tratam desse caso. Muita gente troca o segredo ao receber as chaves, por segurança.</li>\n<li><strong>Trocar a porta</strong> ou mudar cor e acabamento pelo lado do corredor: pela Convenção, é proibido alterar o aspecto externo e as tonalidades das esquadrias.</li>\n</ul>\n<p class=\"note\">Mudanças em itens entregues pela construtora podem fazer <strong>perder a garantia</strong> daquele item. Antes de instalar uma fechadura digital, espere o padrão ser definido em assembleia.</p>",
+        "a": "<p><strong>Em votação até 07/12, às 12h</strong> (<a href=\"#doc-1_1ST1xe6oOnybIUDOeq_8XPTqMgfvlLy\">enquete da OMA</a>). A proposta da sindicatura é:</p>\n<ul>\n<li><strong>Fechadura eletrônica:</strong> permitida, de <strong>qualquer marca e modelo</strong>, desde que seja <strong>preta, branca ou prata</strong> e fique <strong>exatamente na posição da maçaneta</strong> entregue pela Cury. Na enquete, a outra opção é deixar o padrão para uma assembleia.</li>\n<li><strong>Olho mágico e chave tetra:</strong> permitidos.</li>\n<li><strong>Nenhum desses itens pode ter câmera</strong> ou qualquer forma de monitoramento, gravando ou não: isso pode ferir a privacidade dos vizinhos e gerar processo por danos morais.</li>\n</ul>\n<p><strong>Como votar</strong> (até <strong>segunda, 07/12, às 12h</strong>): entre no <a href=\"#faq-portal-oma-winker\">app ou site da OMA (Winker)</a> → <strong>\"Mensagens\"</strong> → abra a enquete → escolha a opção e <strong>registre o voto em cada pergunta</strong>. Vale <strong>um voto por unidade</strong>. O resultado sai em comunicado.</p>\n<p><strong>Trocar só o miolo (o \"segredo\")</strong> não muda a aparência da porta, e os documentos não tratam desse caso. <strong>Trocar a porta</strong> ou mudar cor e acabamento pelo lado do corredor continua proibido pela Convenção.</p>\n<p class=\"note\">Mudanças em itens entregues pela construtora podem fazer <strong>perder a garantia</strong> daquele item. Espere o resultado da enquete antes de comprar a fechadura.</p>",
         "tags": [
+            "chave",
+            "chave tetra",
+            "câmera",
+            "enquete",
             "fechadura",
             "fechadura digital",
             "fechadura eletrônica",
-            "porta",
-            "chave",
-            "segredo",
-            "miolo",
             "maçaneta",
+            "miolo",
+            "olho mágico",
+            "porta",
+            "segredo",
             "segurança",
             "smart lock"
         ],
         "src": [
+            "1_1ST1xe6oOnybIUDOeq_8XPTqMgfvlLy",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ"
         ],
         "sort": 61,
         "published": 1,
-        "updated_at": "2026-11-13 23:19:30"
+        "updated_at": "2026-12-03 17:40:00"
     },
     {
         "id": "rede-protecao",
         "cat": "reforma",
-        "status": "pendente",
+        "status": "analise",
         "q": "Posso colocar rede de proteção nas janelas e na varanda?",
-        "a": "<p>Os documentos <strong>não tratam especificamente</strong> de rede de proteção (para crianças ou pets). O que eles dizem sobre a fachada:</p>\n<ul>\n<li>É <strong>proibido fechar a varanda com vidro</strong> (norma do Corpo de Bombeiros, citada no Memorial).</li>\n<li>É proibido <strong>alterar a forma externa da fachada</strong> e as tonalidades das esquadrias.</li>\n<li>Mudanças visíveis por fora devem seguir o <strong>padrão definido em assembleia</strong> (cor, material etc.).</li>\n</ul>\n<p>Na prática, a rede de proteção costuma ser permitida em condomínios por segurança, desde que siga um <strong>padrão único de cor e instalação</strong>. Esse padrão deve ser aprovado em assembleia ou no <strong>Regulamento Interno</strong>.</p>",
+        "a": "<p><strong>Em votação até 07/12, às 12h</strong> (<a href=\"#doc-1_1ST1xe6oOnybIUDOeq_8XPTqMgfvlLy\">enquete da OMA</a>). Com o início das mudanças, a sindicatura propõe um <strong>padrão único</strong> para as redes de proteção nas <strong>janelas e varandas</strong> de todos os apartamentos. A enquete pergunta só a <strong>cor</strong>:</p>\n<ul>\n<li><strong>Branco cristal</strong>; ou</li>\n<li><strong>Preto</strong>.</li>\n</ul>\n<p><strong>Como votar</strong> (até <strong>segunda, 07/12, às 12h</strong>): entre no <a href=\"#faq-portal-oma-winker\">app ou site da OMA (Winker)</a> → <strong>\"Mensagens\"</strong> → abra a enquete → escolha a opção e <strong>registre o voto em cada pergunta</strong>. Vale <strong>um voto por unidade</strong>. O resultado sai em comunicado.</p>\n<p>Outras regras da fachada continuam valendo: é <strong>proibido fechar a varanda com vidro</strong> (norma do Corpo de Bombeiros) e alterar a forma externa da fachada.</p>\n<p class=\"note\">Espere o resultado antes de contratar a instalação, para não ter que trocar a rede depois.</p>",
         "tags": [
-            "rede de proteção",
-            "tela",
-            "janela",
-            "varanda",
-            "sacada",
+            "cor",
             "criança",
-            "pet",
+            "enquete",
+            "fachada",
             "gato",
+            "janela",
+            "pet",
+            "rede de proteção",
+            "sacada",
             "segurança",
-            "fachada"
+            "tela",
+            "varanda"
         ],
         "src": [
+            "1_1ST1xe6oOnybIUDOeq_8XPTqMgfvlLy",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73",
             "1B9U8its5hlKiCQlRrlo_yhVlIlZyBf2u"
         ],
         "sort": 62,
         "published": 1,
-        "updated_at": "2026-11-13 23:19:30"
+        "updated_at": "2026-12-03 17:40:00"
     },
     {
         "id": "administradora",

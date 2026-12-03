@@ -238,13 +238,19 @@
         {
             "date": "04/12/2026",
             "title": "Prazo para indicar operadoras de internet",
-            "text": "Até as 12h, pelos e-mails do <a href=\"#faq-internet\">comunicado da OMA</a>. Depois vem uma enquete para escolher até 3 empresas.",
+            "text": "Até as 12h, para condominioguidoparque@outlook.com.br e fuvia.mariano@oma.com.br. Depois vem uma enquete para escolher até 3 empresas (<a href=\"#faq-internet\">detalhes</a>).",
             "state": "next"
         },
         {
             "date": "07/12/2026",
             "title": "Início das vistorias nas unidades",
             "text": "Vistoria acompanhada por um engenheiro da Cury, junto com a entrega das chaves.",
+            "state": "next"
+        },
+        {
+            "date": "07/12/2026",
+            "title": "Fim da enquete de padrões (fechadura, olho mágico e rede de proteção)",
+            "text": "Vote até as 12h no app da OMA, em \"Mensagens\". Veja a <a href=\"#faq-rede-protecao\">rede de proteção</a> e a <a href=\"#faq-fechadura\">fechadura eletrônica</a>.",
             "state": "next"
         },
         {
@@ -1684,8 +1690,14 @@
     "announcements": [
         {
             "date": "03/12/2026",
+            "title": "Enquete: cor da rede de proteção e padrão de fechadura eletrônica",
+            "text": "Vote no app da OMA, em \"Mensagens\", até segunda (07/12), às 12h. Um voto por unidade.",
+            "link": "#faq-rede-protecao"
+        },
+        {
+            "date": "03/12/2026",
             "title": "Indique operadoras de internet até sexta (04/12), às 12h",
-            "text": "O síndico quer saber quais empresas os moradores preferem. Depois, uma enquete escolhe até 3 para fazer o cabeamento.",
+            "text": "Mande para condominioguidoparque@outlook.com.br e fuvia.mariano@oma.com.br. Depois, uma enquete escolhe até 3 empresas para o cabeamento.",
             "link": "#faq-internet"
         },
         {
