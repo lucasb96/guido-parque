@@ -236,6 +236,12 @@
             "state": "next"
         },
         {
+            "date": "04/12/2026",
+            "title": "Prazo para indicar operadoras de internet",
+            "text": "Até as 12h, pelos e-mails do <a href=\"#faq-internet\">comunicado da OMA</a>. Depois vem uma enquete para escolher até 3 empresas.",
+            "state": "next"
+        },
+        {
             "date": "07/12/2026",
             "title": "Início das vistorias nas unidades",
             "text": "Vistoria acompanhada por um engenheiro da Cury, junto com a entrega das chaves.",
@@ -634,7 +640,7 @@
             "doc_date": "11/2026"
         }
     },
-    "updated_at": "02/12/2026",
+    "updated_at": "03/12/2026",
     "vendor_sheet_id": "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I",
     "places": {
         "origin": {
@@ -1676,6 +1682,12 @@
         ]
     },
     "announcements": [
+        {
+            "date": "03/12/2026",
+            "title": "Indique operadoras de internet até sexta (04/12), às 12h",
+            "text": "O síndico quer saber quais empresas os moradores preferem. Depois, uma enquete escolhe até 3 para fazer o cabeamento.",
+            "link": "#faq-internet"
+        },
         {
             "date": "02/12/2026",
             "title": "Ligação de energia: como pedir à Enel",

@@ -1307,29 +1307,33 @@
         "cat": "instalacoes",
         "status": "pendente",
         "q": "Como vai funcionar a internet? Quais operadoras atendem?",
-        "a": "<p>O Memorial não fala de internet especificamente. O que está previsto é:</p>\n<ul>\n<li><strong>Tubulação seca</strong> (sem fios) para futura instalação de <strong>TV a cabo</strong>, com contratação <strong>por conta do morador ou do condomínio</strong>.</li>\n<li><strong>Pontos de TV:</strong> 1 na sala e 1 em um dormitório.</li>\n</ul>\n<p>As operadoras de internet costumam passar o cabo pelo mesmo caminho. Confirme com a operadora na hora de contratar.</p>\n<p><strong>Ainda não se sabe</strong> quais operadoras terão rede no empreendimento. Esse assunto deve ser tratado com a administradora depois da AGI.</p>\n<p>Na lista de <a href=\"#fornecedores\">fornecedores</a>, há a indicação de uma moradora que tem um provedor de internet: <strong>Giga Sul Telecom</strong>.</p>\n<p class=\"note\">Pela Convenção, é proibido instalar <strong>antenas individuais</strong> em locais visíveis (inclusive parabólica). Antenas <strong>coletivas</strong> são permitidas.</p>",
+        "a": "<p>O Memorial não fala de internet especificamente. O que está previsto é:</p>\n<ul>\n<li><strong>Tubulação seca</strong> (sem fios) para futura instalação de <strong>TV a cabo</strong>, com contratação <strong>por conta do morador ou do condomínio</strong>.</li>\n<li><strong>Pontos de TV:</strong> 1 na sala e 1 em um dormitório.</li>\n</ul>\n<p>As operadoras de internet costumam passar o cabo pelo mesmo caminho. Confirme com a operadora na hora de contratar.</p>\n<p><strong>Escolha das operadoras</strong> (<a href=\"#doc-1p_KDaqWu-9ryxrOD1VWqnVB9Nkn5ElDp\">comunicado da OMA de 03/12/2026</a>): o síndico pediu que os moradores <strong>indiquem as empresas de internet</strong> de sua preferência.</p>\n<ol>\n<li><strong>Indicações até sexta, 04/12, às 12h</strong>, pelos e-mails que estão no <a href=\"#doc-1p_KDaqWu-9ryxrOD1VWqnVB9Nkn5ElDp\">comunicado</a>.</li>\n<li>Depois, a OMA abre uma <strong>enquete</strong> para cada morador escolher <strong>até 3 empresas</strong>.</li>\n<li>As mais votadas seguem nas negociações para fazer o <strong>cabeamento</strong> do prédio.</li>\n</ol>\n<p>Até lá, <strong>ainda não se sabe</strong> quais operadoras terão rede no empreendimento.</p>\n<p>Na lista de <a href=\"#fornecedores\">fornecedores</a>, há a indicação de uma moradora que tem um provedor de internet: <strong>Giga Sul Telecom</strong>.</p>\n<p class=\"note\">Pela Convenção, é proibido instalar <strong>antenas individuais</strong> em locais visíveis (inclusive parabólica). Antenas <strong>coletivas</strong> são permitidas.</p>",
         "tags": [
-            "internet",
-            "wi-fi",
-            "wifi",
-            "fibra",
-            "operadora",
-            "provedor",
-            "Vivo",
             "Claro",
             "TIM",
             "TV a cabo",
+            "Vivo",
             "antena",
-            "banda larga"
+            "banda larga",
+            "cabeamento",
+            "enquete",
+            "fibra",
+            "indicação",
+            "internet",
+            "operadora",
+            "provedor",
+            "wi-fi",
+            "wifi"
         ],
         "src": [
+            "1p_KDaqWu-9ryxrOD1VWqnVB9Nkn5ElDp",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I"
         ],
         "sort": 53,
         "published": 1,
-        "updated_at": "2026-11-13 23:19:29"
+        "updated_at": "2026-12-03 17:10:00"
     },
     {
         "id": "derrubar-parede",
