@@ -1385,6 +1385,27 @@
         "doc_type": "",
         "doc_date": ""
     },
+    "1_1ST1xe6oOnybIUDOeq_8XPTqMgfvlLy": {
+        "id": "1_1ST1xe6oOnybIUDOeq_8XPTqMgfvlLy",
+        "name": "2483 ENQUETE PADRÕES FECHADURAS ELETRÔNICAS, OLHO MÁGICO ,CHAVE TETRA E REDES DE PROTEÇÃO.pdf",
+        "title": null,
+        "description": null,
+        "mime": "application/pdf",
+        "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
+        "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
+        "size": 388315,
+        "md5": "89f2ce782d8ccfaa35213e693288b8f5",
+        "modified_time": "2026-12-03T19:56:14.271Z",
+        "first_seen": "2026-12-03 16:56:22",
+        "text_status": "ok",
+        "char_count": 4178,
+        "review_status": "new",
+        "is_public": 1,
+        "duplicate_of": null,
+        "removed": 0,
+        "doc_type": "",
+        "doc_date": ""
+    },
     "1_eTrl1YE9MzswtK2jr8MRw80WkGnhJkf": {
         "id": "1_eTrl1YE9MzswtK2jr8MRw80WkGnhJkf",
         "name": "MANUALCADASTROVISITANTESWINKER.pdf",
@@ -2039,8 +2060,8 @@
     "1p_KDaqWu-9ryxrOD1VWqnVB9Nkn5ElDp": {
         "id": "1p_KDaqWu-9ryxrOD1VWqnVB9Nkn5ElDp",
         "name": "2483 INDICAÇÃO DE EMPRESAS DE INTERNET.pdf",
-        "title": null,
-        "description": null,
+        "title": "Indicação de empresas de internet (comunicado da OMA)",
+        "description": "Pedido do síndico para os moradores indicarem operadoras de internet até 04/12, às 12h, antes de uma enquete para escolher até 3 empresas.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -2050,12 +2071,12 @@
         "first_seen": "2026-12-03 16:53:23",
         "text_status": "ok",
         "char_count": 1017,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "03/12/2026"
     },
     "1q1G5syp1917w9061LXJ3ncAHBZj5xlHi": {
         "id": "1q1G5syp1917w9061LXJ3ncAHBZj5xlHi",
