@@ -238,7 +238,7 @@
         {
             "date": "04/12/2026",
             "title": "Prazo para indicar operadoras de internet",
-            "text": "Até as 12h, para condominioguidoparque@outlook.com.br e fuvia.mariano@oma.com.br. Depois vem uma enquete para escolher até 3 empresas (<a href=\"#faq-internet\">detalhes</a>).",
+            "text": "Indicações encerradas às 12h. A partir daí, a OMA abriu a <a href=\"#faq-internet\">enquete das operadoras</a>.",
             "state": "next"
         },
         {
@@ -249,8 +249,8 @@
         },
         {
             "date": "07/12/2026",
-            "title": "Fim da enquete de padrões (fechadura, olho mágico e rede de proteção)",
-            "text": "Vote até as 12h no app da OMA, em \"Mensagens\". Veja a <a href=\"#faq-rede-protecao\">rede de proteção</a> e a <a href=\"#faq-fechadura\">fechadura eletrônica</a>.",
+            "title": "Fim das enquetes: internet e padrões (fechadura, olho mágico e rede de proteção)",
+            "text": "Vote até as 12h no app da OMA, em \"Mensagens\": <a href=\"#faq-internet\">operadoras de internet</a>, <a href=\"#faq-rede-protecao\">rede de proteção</a> e <a href=\"#faq-fechadura\">fechadura eletrônica</a>.",
             "state": "next"
         },
         {
@@ -646,7 +646,7 @@
             "doc_date": "11/2026"
         }
     },
-    "updated_at": "03/12/2026",
+    "updated_at": "04/12/2026",
     "vendor_sheet_id": "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I",
     "places": {
         "origin": {
@@ -1688,6 +1688,12 @@
         ]
     },
     "announcements": [
+        {
+            "date": "04/12/2026",
+            "title": "Enquete: escolha até 2 operadoras de internet",
+            "text": "Giga Sul, Premium Telecom, Express Network, Futel Telecom ou Nova Network. Claro e Vivo já estão negociando. Vote no app da OMA até 07/12, às 12h.",
+            "link": "#faq-internet"
+        },
         {
             "date": "03/12/2026",
             "title": "Enquete: cor da rede de proteção e padrão de fechadura eletrônica",
