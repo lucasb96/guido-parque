@@ -810,7 +810,7 @@
           title: "Guido Parque Nações Unidas",
         })
           .addTo(PL.map)
-          .bindPopup("<strong>Guido Parque Nações Unidas</strong><br>Av. Guido Caloi, 1987 (localização aproximada)");
+          .bindPopup("<strong>Guido Parque Nações Unidas</strong><br>Av. Guido Caloi, 2131 (localização aproximada)");
         PL.layer = L.layerGroup().addTo(PL.map);
         updateMapMarkers();
       })
