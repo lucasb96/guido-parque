@@ -1157,8 +1157,8 @@
     "1V-5kI3cIzmWtXcnQCuDbwp6_V_Ct9PYU": {
         "id": "1V-5kI3cIzmWtXcnQCuDbwp6_V_Ct9PYU",
         "name": "2483 ENQUETE  EMPRESAS DE INTERNET.pdf",
-        "title": null,
-        "description": null,
+        "title": "Enquete: escolha das empresas de internet",
+        "description": "Comunicado da OMA com as 5 operadoras em votação no app (até 07/12, às 12h); as 2 mais votadas fazem o cabeamento, além de Claro e Vivo.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1168,12 +1168,12 @@
         "first_seen": "2026-12-04 19:12:23",
         "text_status": "ok",
         "char_count": 2248,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "04/12/2026"
     },
     "1VbWkEUluAHemm7fcXcChMqNFITvjKYWa": {
         "id": "1VbWkEUluAHemm7fcXcChMqNFITvjKYWa",
