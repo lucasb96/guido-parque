@@ -1307,9 +1307,14 @@
         "cat": "instalacoes",
         "status": "pendente",
         "q": "Como vai funcionar a internet? Quais operadoras atendem?",
-        "a": "<p>O Memorial não fala de internet especificamente. O que está previsto é:</p>\n<ul>\n<li><strong>Tubulação seca</strong> (sem fios) para futura instalação de <strong>TV a cabo</strong>, com contratação <strong>por conta do morador ou do condomínio</strong>.</li>\n<li><strong>Pontos de TV:</strong> 1 na sala e 1 em um dormitório.</li>\n</ul>\n<p>As operadoras de internet costumam passar o cabo pelo mesmo caminho. Confirme com a operadora na hora de contratar.</p>\n<p><strong>Escolha das operadoras</strong> (<a href=\"#doc-1p_KDaqWu-9ryxrOD1VWqnVB9Nkn5ElDp\">comunicado da OMA de 03/12/2026</a>): o síndico pediu que os moradores <strong>indiquem as empresas de internet</strong> de sua preferência.</p>\n<ol>\n<li><strong>Indicações até sexta, 04/12, às 12h</strong>, para os e-mails <a href=\"mailto:condominioguidoparque@outlook.com.br\">condominioguidoparque@outlook.com.br</a> e <a href=\"mailto:fuvia.mariano@oma.com.br\">fuvia.mariano@oma.com.br</a>.</li>\n<li>Depois, a OMA abre uma <strong>enquete</strong> para cada morador escolher <strong>até 3 empresas</strong>.</li>\n<li>As mais votadas seguem nas negociações para fazer o <strong>cabeamento</strong> do prédio.</li>\n</ol>\n<p>Até lá, <strong>ainda não se sabe</strong> quais operadoras terão rede no empreendimento.</p>\n<p>Na lista de <a href=\"#fornecedores\">fornecedores</a>, há a indicação de uma moradora que tem um provedor de internet: <strong>Giga Sul Telecom</strong>.</p>\n<p class=\"note\">Pela Convenção, é proibido instalar <strong>antenas individuais</strong> em locais visíveis (inclusive parabólica). Antenas <strong>coletivas</strong> são permitidas.</p>",
+        "a": "<p>O Memorial não fala de internet especificamente. O que está previsto é:</p>\n<ul>\n<li><strong>Tubulação seca</strong> (sem fios) para futura instalação de <strong>TV a cabo</strong>, com contratação <strong>por conta do morador ou do condomínio</strong>.</li>\n<li><strong>Pontos de TV:</strong> 1 na sala e 1 em um dormitório.</li>\n</ul>\n<p>As operadoras de internet costumam passar o cabo pelo mesmo caminho. Confirme com a operadora na hora de contratar.</p>\n<p><strong>Claro e Vivo</strong> já estão negociando o cabeamento do prédio.</p>\n<p><strong>Enquete das outras operadoras</strong> (<a href=\"#doc-1V-5kI3cIzmWtXcnQCuDbwp6_V_Ct9PYU\">comunicado da OMA de 04/12/2026</a>): depois das indicações dos moradores, a OMA abriu uma votação. Escolha <strong>até 2</strong> destas empresas:</p>\n<ul>\n<li>Giga Sul</li>\n<li>Premium Telecom</li>\n<li>Express Network</li>\n<li>Futel Telecom</li>\n<li>Nova Network</li>\n</ul>\n<p>As <strong>2 mais votadas</strong> seguem para fazer o <strong>cabeamento</strong> e, depois, poderão oferecer os seus planos aos moradores.</p>\n<p><strong>Como votar</strong> (até <strong>segunda, 07/12, às 12h</strong>): entre no <a href=\"#faq-portal-oma-winker\">app ou site da OMA (Winker)</a> → <strong>\"Mensagens\"</strong> → abra a enquete \"Quais empresas fornecedoras de internet...\" → marque até 2 opções e <strong>registre o voto</strong>. Vale <strong>um voto por unidade</strong>. O resultado sai em comunicado.</p>\n<p>Na lista de <a href=\"#fornecedores\">fornecedores</a>, há a indicação de uma moradora que tem um provedor de internet: <strong>Giga Sul Telecom</strong>.</p>\n<p class=\"note\">Pela Convenção, é proibido instalar <strong>antenas individuais</strong> em locais visíveis (inclusive parabólica). Antenas <strong>coletivas</strong> são permitidas.</p>",
         "tags": [
             "Claro",
+            "Express Network",
+            "Futel Telecom",
+            "Giga Sul",
+            "Nova Network",
+            "Premium Telecom",
             "TIM",
             "TV a cabo",
             "Vivo",
@@ -1326,6 +1331,7 @@
             "wifi"
         ],
         "src": [
+            "1V-5kI3cIzmWtXcnQCuDbwp6_V_Ct9PYU",
             "1p_KDaqWu-9ryxrOD1VWqnVB9Nkn5ElDp",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
@@ -1333,7 +1339,7 @@
         ],
         "sort": 53,
         "published": 1,
-        "updated_at": "2026-12-03 17:40:00"
+        "updated_at": "2026-12-04 19:30:00"
     },
     {
         "id": "derrubar-parede",
