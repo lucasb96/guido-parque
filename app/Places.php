@@ -12,7 +12,7 @@ final class Places
 {
     public const DEFAULT_ORIGIN = [
         'lat' => -23.6594, 'lon' => -46.7251,
-        'address' => 'Avenida Guido Caloi, 1987 - Jardim São Luís, São Paulo - SP, 05802-140',
+        'address' => 'Avenida Guido Caloi, 2131 - Jardim São Luís, São Paulo - SP, 05802-140',
     ];
 
     private const MIRRORS = [

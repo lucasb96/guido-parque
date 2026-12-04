@@ -769,7 +769,7 @@
         "cat": "obra",
         "status": "oficial",
         "q": "Onde fica o empreendimento e o que tem por perto?",
-        "a": "<p><strong>Endereço:</strong> Avenida Guido Caloi, 1987 – Jardim São Luís, São Paulo/SP, CEP 05802-140.</p>\n<p><strong>Próximo a</strong> (segundo o material de lançamento):</p>\n<ul>\n<li><strong>Estação de metrô Santo Amaro</strong> (Linha 5-Lilás);</li>\n<li><strong>Terminal de ônibus Guido Caloi</strong> e <strong>Terminal Santo Amaro</strong>;</li>\n<li><strong>Shopping Fiesta</strong>, <strong>Assaí Atacadista</strong> e <strong>Poupatempo</strong>;</li>\n<li><strong>Universidade Cruzeiro do Sul</strong>.</li>\n</ul>\n<p><strong>Acesso fácil</strong> à Marginal Pinheiros, às avenidas Washington Luís, Guarapiranga, Santo Amaro e João Dias e ao Complexo Viário Nelson Paulino.</p><p>Veja no <a href=\"#arredores\">mapa do que tem perto</a> as distâncias até metrô, ônibus, mercados, escolas, saúde e outros, com botão de rota.</p>",
+        "a": "<p><strong>Endereço:</strong> Avenida Guido Caloi, 2131 – Jardim São Luís, São Paulo/SP, CEP 05802-140.</p>\n<p><strong>Próximo a</strong> (segundo o material de lançamento):</p>\n<ul>\n<li><strong>Estação de metrô Santo Amaro</strong> (Linha 5-Lilás);</li>\n<li><strong>Terminal de ônibus Guido Caloi</strong> e <strong>Terminal Santo Amaro</strong>;</li>\n<li><strong>Shopping Fiesta</strong>, <strong>Assaí Atacadista</strong> e <strong>Poupatempo</strong>;</li>\n<li><strong>Universidade Cruzeiro do Sul</strong>.</li>\n</ul>\n<p><strong>Acesso fácil</strong> à Marginal Pinheiros, às avenidas Washington Luís, Guarapiranga, Santo Amaro e João Dias e ao Complexo Viário Nelson Paulino.</p><p>Veja no <a href=\"#arredores\">mapa do que tem perto</a> as distâncias até metrô, ônibus, mercados, escolas, saúde e outros, com botão de rota.</p>",
         "tags": [
             "endereço",
             "localização",
@@ -788,7 +788,7 @@
         ],
         "sort": 29,
         "published": 1,
-        "updated_at": "2026-11-15 09:57:56"
+        "updated_at": "2026-12-04 09:00:00"
     },
     {
         "id": "tamanhos",
@@ -1168,7 +1168,7 @@
         "cat": "instalacoes",
         "status": "oficial",
         "q": "O gás é individualizado? Como ligo o gás no meu nome?",
-        "a": "<p><strong>Sim.</strong> O síndico confirmou em 01/12/2026 que <strong>as unidades já estão com o gás individualizado</strong>: cada apartamento tem o seu medidor e a sua conta na Comgás.</p>\n<p><strong>Quando pedir:</strong> só <strong>depois de receber as chaves</strong>, já com o imóvel em mãos. Aí você pede o <strong>desbloqueio do medidor</strong> e a <strong>troca de titularidade</strong> para o seu nome.</p>\n<p><strong>Tenha em mãos:</strong> CPF e RG do novo titular (ou CNPJ/IE, se for empresa) e, de preferência, o contrato de compra.</p>\n<p><strong>Opção 1: telefone.</strong> Ligue para <strong>0800 011 0197</strong> e escolha a <strong>opção 3</strong>; o atendimento continua pelo WhatsApp.</p>\n<p><strong>Opção 2: site.</strong> Em <a href=\"https://virtual.comgas.com.br/\" target=\"_blank\" rel=\"noopener\">virtual.comgas.com.br</a>:</p>\n<ol>\n<li><strong>Ligar/religar o gás</strong> → <strong>Vamos lá</strong> → <strong>Quero fazer uma solicitação</strong>;</li>\n<li><strong>Sim, eu estou com os documentos</strong>;</li>\n<li>Informe o endereço do <strong>Guido Parque</strong>: CEP <strong>05802-140</strong>, Av. Guido Caloi, número <strong>1987</strong>, e escolha <strong>o seu apartamento</strong> na lista;</li>\n<li>Confira o endereço, escolha <strong>Pessoa Física</strong>, preencha nome (sem acentos), CPF, RG e e-mail, aceite o termo e toque em <strong>Continuar</strong>.</li>\n</ol>\n<p class=\"note\"><strong>Atenção:</strong> as imagens do guia da Comgás enviado pelo síndico usam um endereço de <strong>exemplo</strong> (R. Amador Bueno, 432, CEP 11013-152), que <strong>não é o do Guido Parque</strong>. Use o CEP do nosso prédio. Na Enel, o prédio está cadastrado como <strong>nº 2131</strong>; se o 1987 não trouxer o seu apartamento, tente o 2131. Se ainda assim não aparecer, toque em \"Não achei meu apto/bloco\" ou peça pelo 0800.</p>\n<p>Antes da individualização, a informação era de que o gás seria rateado pela administradora. Isso não vale mais.</p>",
+        "a": "<p><strong>Sim.</strong> O síndico confirmou em 01/12/2026 que <strong>as unidades já estão com o gás individualizado</strong>: cada apartamento tem o seu medidor e a sua conta na Comgás.</p>\n<p><strong>Quando pedir:</strong> só <strong>depois de receber as chaves</strong>, já com o imóvel em mãos. Aí você pede o <strong>desbloqueio do medidor</strong> e a <strong>troca de titularidade</strong> para o seu nome.</p>\n<p><strong>Tenha em mãos:</strong> CPF e RG do novo titular (ou CNPJ/IE, se for empresa) e, de preferência, o contrato de compra.</p>\n<p><strong>Opção 1: telefone.</strong> Ligue para <strong>0800 011 0197</strong> e escolha a <strong>opção 3</strong>; o atendimento continua pelo WhatsApp.</p>\n<p><strong>Opção 2: site.</strong> Em <a href=\"https://virtual.comgas.com.br/\" target=\"_blank\" rel=\"noopener\">virtual.comgas.com.br</a>:</p>\n<ol>\n<li><strong>Ligar/religar o gás</strong> → <strong>Vamos lá</strong> → <strong>Quero fazer uma solicitação</strong>;</li>\n<li><strong>Sim, eu estou com os documentos</strong>;</li>\n<li>Informe o endereço do <strong>Guido Parque</strong>: CEP <strong>05802-140</strong>, Av. Guido Caloi, número <strong>2131</strong>, e escolha <strong>o seu apartamento</strong> na lista;</li>\n<li>Confira o endereço, escolha <strong>Pessoa Física</strong>, preencha nome (sem acentos), CPF, RG e e-mail, aceite o termo e toque em <strong>Continuar</strong>.</li>\n</ol>\n<p class=\"note\"><strong>Atenção:</strong> as imagens do guia da Comgás enviado pelo síndico usam um endereço de <strong>exemplo</strong> (R. Amador Bueno, 432, CEP 11013-152), que <strong>não é o do Guido Parque</strong>. Use o CEP do nosso prédio. Se o seu apartamento não aparecer na lista, toque em \"Não achei meu apto/bloco\" ou peça pelo 0800.</p>\n<p>Antes da individualização, a informação era de que o gás seria rateado pela administradora. Isso não vale mais.</p>",
         "tags": [
             "0800",
             "Comgás",
@@ -1188,14 +1188,14 @@
         ],
         "sort": 47,
         "published": 1,
-        "updated_at": "2026-12-02 15:10:00"
+        "updated_at": "2026-12-04 09:00:00"
     },
     {
         "id": "energia",
         "cat": "instalacoes",
         "status": "oficial",
         "q": "Como peço a ligação de energia (Enel) do meu apartamento?",
-        "a": "<p>Os apartamentos são entregues <strong>sem energia</strong>. Cada proprietário pede à <strong>Enel</strong> a ligação individual, em seu nome (<a href=\"#doc-1o7hKqiIn2VaruNJrH25-rC0CqFgJ1KdR\">comunicado da OMA de 02/12/2026</a>).</p>\n<p><strong>Quem pode pedir:</strong> só quem <strong>já retirou as chaves</strong> e tem o <strong>termo de posse</strong> entregue pela Cury. Quem ainda espera vistoria, remarcação ou entrega das chaves deve aguardar.</p>\n<p><strong>Como pedir:</strong></p>\n<ul>\n<li><strong>Telefone:</strong> 0800 72 72 120; ou</li>\n<li><strong>Site ou app da Enel:</strong> <a href=\"https://portalhome.eneldistribuicaosp.com.br/#/area-aberta/ligacao-nova-apartamento/servicos\" target=\"_blank\" rel=\"noopener\">ligação nova de apartamento</a>.</li>\n</ul>\n<p><strong>Dados para informar:</strong></p>\n<ul>\n<li>Endereço: <strong>Av. Guido Caloi, nº 2131</strong>, CEP <strong>05802-140</strong> (é o número cadastrado na Enel);</li>\n<li><strong>Nota de liberação: 385536802</strong>;</li>\n<li>Campo <strong>\"Torre\"</strong>: o número da sua torre (1, 2, 3 ou 4);</li>\n<li>No site ou app, marque <strong>\"eu que irei receber a equipe\"</strong>. É só uma exigência do sistema.</li>\n</ul>\n<p><strong>Não precisa estar presente:</strong> o relógio é ligado na área comum e o <strong>zelador acompanha</strong> a Enel para abrir os shafts. Por isso a ligação só acontece de <strong>segunda a sexta, das 8h às 17h</strong>, e aos <strong>sábados, das 8h às 12h</strong>.</p>\n<p class=\"note\">Se for reformar, ligue a energia <strong>antes</strong> de começar: usar a energia da área comum na obra pode fazer a HFX paralisá-la (<a href=\"#faq-reforma-hfx\">regras de reforma</a>).</p>",
+        "a": "<p>Os apartamentos são entregues <strong>sem energia</strong>. Cada proprietário pede à <strong>Enel</strong> a ligação individual, em seu nome (<a href=\"#doc-1o7hKqiIn2VaruNJrH25-rC0CqFgJ1KdR\">comunicado da OMA de 02/12/2026</a>).</p>\n<p><strong>Quem pode pedir:</strong> só quem <strong>já retirou as chaves</strong> e tem o <strong>termo de posse</strong> entregue pela Cury. Quem ainda espera vistoria, remarcação ou entrega das chaves deve aguardar.</p>\n<p><strong>Como pedir:</strong></p>\n<ul>\n<li><strong>Telefone:</strong> 0800 72 72 120; ou</li>\n<li><strong>Site ou app da Enel:</strong> <a href=\"https://portalhome.eneldistribuicaosp.com.br/#/area-aberta/ligacao-nova-apartamento/servicos\" target=\"_blank\" rel=\"noopener\">ligação nova de apartamento</a>.</li>\n</ul>\n<p><strong>Dados para informar:</strong></p>\n<ul>\n<li>Endereço: <strong>Av. Guido Caloi, nº 2131</strong>, CEP <strong>05802-140</strong>;</li>\n<li><strong>Nota de liberação: 385536802</strong>;</li>\n<li>Campo <strong>\"Torre\"</strong>: o número da sua torre (1, 2, 3 ou 4);</li>\n<li>No site ou app, marque <strong>\"eu que irei receber a equipe\"</strong>. É só uma exigência do sistema.</li>\n</ul>\n<p><strong>Não precisa estar presente:</strong> o relógio é ligado na área comum e o <strong>zelador acompanha</strong> a Enel para abrir os shafts. Por isso a ligação só acontece de <strong>segunda a sexta, das 8h às 17h</strong>, e aos <strong>sábados, das 8h às 12h</strong>.</p>\n<p class=\"note\">Se for reformar, ligue a energia <strong>antes</strong> de começar: usar a energia da área comum na obra pode fazer a HFX paralisá-la (<a href=\"#faq-reforma-hfx\">regras de reforma</a>).</p>",
         "tags": [
             "Enel",
             "chaves",
@@ -1215,7 +1215,7 @@
         ],
         "sort": 48,
         "published": 1,
-        "updated_at": "2026-12-02 15:10:00"
+        "updated_at": "2026-12-04 09:00:00"
     },
     {
         "id": "agua",
