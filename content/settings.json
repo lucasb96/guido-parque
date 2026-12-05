@@ -654,7 +654,7 @@
             "lon": -46.7251,
             "address": "Avenida Guido Caloi, 2131 - Jardim São Luís, São Paulo - SP, 05802-140"
         },
-        "updated_at": "2026-11-15 10:31:42",
+        "updated_at": "2026-12-05 15:58:20",
         "categories": [
             {
                 "id": "transporte",
@@ -664,16 +664,18 @@
                     {
                         "name": "Santo Amaro",
                         "kind": "Metrô · ViaMobilidade Linhas 5 e 17",
-                        "lat": -23.655655,
-                        "lon": -46.720973,
-                        "dist": 592
+                        "lat": -23.655721,
+                        "lon": -46.721011,
+                        "dist": 584,
+                        "address": "Avenida das Nações Unidas"
                     },
                     {
                         "name": "Santo Amaro",
                         "kind": "Trem · ViaMobilidade Linhas 8 e 9",
-                        "lat": -23.65623,
-                        "lon": -46.719116,
-                        "dist": 704
+                        "lat": -23.65639,
+                        "lon": -46.718977,
+                        "dist": 708,
+                        "address": "Avenida das Nações Unidas"
                     },
                     {
                         "name": "Socorro",
@@ -692,16 +694,18 @@
                     {
                         "name": "Giovanni Gronchi",
                         "kind": "Metrô · ViaMobilidade Linhas 5 e 17",
-                        "lat": -23.64393,
-                        "lon": -46.733983,
-                        "dist": 1944
+                        "lat": -23.643917,
+                        "lon": -46.734104,
+                        "dist": 1951,
+                        "address": "Avenida João Dias"
                     },
                     {
                         "name": "João Dias",
                         "kind": "Trem · ViaMobilidade Linhas 8 e 9",
                         "lat": -23.639923,
                         "lon": -46.723509,
-                        "dist": 2172
+                        "dist": 2172,
+                        "address": "Avenida das Nações Unidas"
                     }
                 ]
             },
@@ -1633,6 +1637,92 @@
                         "lat": -23.670515,
                         "lon": -46.740111,
                         "dist": 1966
+                    }
+                ]
+            },
+            {
+                "id": "igreja",
+                "label": "Igrejas e templos",
+                "icon": "church",
+                "items": [
+                    {
+                        "name": "Paróquia São Luiz Gonzaga",
+                        "kind": "Igreja católica",
+                        "lat": -23.654923,
+                        "lon": -46.734011,
+                        "dist": 1035,
+                        "address": "Rua Antônio da Mata Júnior, 80"
+                    },
+                    {
+                        "name": "Igreja Presbiteriana Monte Sião",
+                        "kind": "Igreja evangélica",
+                        "lat": -23.653917,
+                        "lon": -46.734889,
+                        "dist": 1169,
+                        "address": "Avenida Maria Coelho de Aguiar, 1083"
+                    },
+                    {
+                        "name": "Paróquia Santa Rosa de Lima",
+                        "kind": "Igreja católica",
+                        "lat": -23.66194,
+                        "lon": -46.737717,
+                        "dist": 1316,
+                        "address": "Rua Pietro Casella, 100"
+                    },
+                    {
+                        "name": "Adbrás Jd. Ibirapuera",
+                        "kind": "Igreja evangélica",
+                        "lat": -23.666159,
+                        "lon": -46.737168,
+                        "dist": 1441,
+                        "address": "R. Vicente Decara Neto, 46"
+                    },
+                    {
+                        "name": "Paróquia Nossa Senhora do Perpétuo Socorro",
+                        "kind": "Igreja católica",
+                        "lat": -23.666445,
+                        "lon": -46.711742,
+                        "dist": 1570,
+                        "address": "Avenida Atlântica, 55"
+                    },
+                    {
+                        "name": "Cidade Mundial dos Sonhos de Deus",
+                        "kind": "Igreja evangélica",
+                        "lat": -23.661829,
+                        "lon": -46.708025,
+                        "dist": 1760,
+                        "address": "Rua Benedito Fernandes, 280"
+                    },
+                    {
+                        "name": "Paróquia Santo Antônio",
+                        "kind": "Igreja católica",
+                        "lat": -23.646636,
+                        "lon": -46.714734,
+                        "dist": 1769,
+                        "address": "Rua Vigário Taques Bittencourt, 172"
+                    },
+                    {
+                        "name": "Igreja Universal do Reino de Deus",
+                        "kind": "Igreja evangélica",
+                        "lat": -23.644232,
+                        "lon": -46.718038,
+                        "dist": 1834,
+                        "address": "Avenida João Dias"
+                    },
+                    {
+                        "name": "Sara Nossa Terra",
+                        "kind": "Igreja evangélica",
+                        "lat": -23.670153,
+                        "lon": -46.740065,
+                        "dist": 1937
+                    },
+                    {
+                        "name": "Catedral de Santo Amaro",
+                        "kind": "Igreja católica",
+                        "lat": -23.653695,
+                        "lon": -46.706441,
+                        "dist": 2003,
+                        "address": "Largo 13 de Maio"
                     }
                 ]
             },
