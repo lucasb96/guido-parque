@@ -39,6 +39,7 @@ final class Places
         'parque' => ['Parques e praças', 'trees', 8],
         'academia' => ['Academias', 'dumbbell', 5],
         'pet' => ['Pet e veterinário', 'paw-print', 6],
+        'igreja' => ['Igrejas e templos', 'church', 10],
         'servicos' => ['Segurança e serviços', 'shield', 6],
     ];
 
@@ -108,6 +109,7 @@ final class Places
             nwr[\"amenity\"~\"^(pharmacy|clinic|school|kindergarten|fuel|bank|police|fire_station|post_office|veterinary)$\"][\"name\"](around:3000,$lat,$lon);
             nwr[\"amenity\"~\"^(hospital|university|college)$\"][\"name\"](around:6000,$lat,$lon);
             nwr[\"leisure\"~\"^(park|fitness_centre)$\"][\"name\"](around:2500,$lat,$lon);
+            nwr[\"amenity\"=\"place_of_worship\"][\"name\"](around:2500,$lat,$lon);
         );out center tags;";
 
         $data = self::query($q);
@@ -169,6 +171,27 @@ final class Places
         return $result;
     }
 
+    /** Tipo exibido para igrejas e templos, pela religião/denominação do OpenStreetMap (ou pelo nome). */
+    private static function worshipKind(array $t): string
+    {
+        $rel = $t['religion'] ?? '';
+        $den = $t['denomination'] ?? '';
+        $name = $t['name'] ?? '';
+        if ($rel === 'spiritualist' || $den === 'spiritist' || preg_match('/esp[íi]rita/iu', $name)) return 'Centro espírita';
+        if ($rel === 'jewish') return 'Sinagoga';
+        if ($rel === 'muslim') return 'Mesquita';
+        if ($rel === 'buddhist') return 'Templo budista';
+        if (in_array($rel, ['umbanda', 'candomble', 'afro-brazilian'], true) || preg_match('/umbanda|candombl/iu', $name)) return 'Terreiro / casa de umbanda';
+        if ($den === 'jehovahs_witness' || preg_match('/sal[ãa]o do reino/iu', $name)) return 'Testemunhas de Jeová';
+        if ($den === 'catholic' || $den === 'roman_catholic') return 'Igreja católica';
+        if ($den === 'latter_day_saints' || preg_match('/jesus cristo dos santos/iu', $name)) return 'Igreja de Jesus Cristo (SUD)';
+        $evang = '/batista|evang|assembleia|presbiter|adventista|congrega[çc][ãa]o crist|universal|quadrangular|minist[ée]rio|pentecost|metodista|luterana|deus [ée] amor|renascer|sara nossa|bola de neve/iu';
+        if ($den !== '' || preg_match($evang, $name)) return 'Igreja evangélica';
+        if (preg_match('/\b(par[óo]quia|capela|santu[áa]rio|nossa senhora|s[ãa]o |santa |santo |cat[óo]lica)/iu', $name)) return 'Igreja católica';
+        if ($rel === 'christian' || preg_match('/igreja/iu', $name)) return 'Igreja cristã';
+        return 'Templo religioso';
+    }
+
     /** @return array{0:?string,1:string} [categoria, tipo exibido] */
     private static function classify(array $t): array
     {
@@ -203,6 +226,7 @@ final class Places
         if ($am === 'police') return ['servicos', 'Polícia'];
         if ($am === 'fire_station') return ['servicos', 'Bombeiros'];
         if ($am === 'post_office') return ['servicos', 'Correios'];
+        if ($am === 'place_of_worship') return ['igreja', self::worshipKind($t)];
         return [null, ''];
     }
 

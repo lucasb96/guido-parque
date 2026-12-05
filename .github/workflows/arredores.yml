@@ -1,0 +1,65 @@
+# Atualiza os "Locais próximos" (OpenStreetMap) e grava em content/settings.json.
+# Uso: GitHub → Actions → "Atualizar locais próximos" → Run workflow.
+# Depois, rode "Atualizar e publicar o site" para publicar (commits do robô não disparam outros workflows).
+name: Atualizar locais próximos
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  arredores:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Preparar PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          extensions: pdo_sqlite, sqlite3, intl, mbstring, curl
+          coverage: none
+
+      - name: Criar configuração
+        run: |
+          php -r '
+            $c = require "app/config.example.php";
+            $c["admin_password_hash"] = "";
+            $c["sync_token"] = "";
+            file_put_contents("app/config.php", "<?php\nreturn " . var_export($c, true) . ";\n");
+          '
+
+      - name: Consultar o OpenStreetMap
+        run: |
+          php -r '
+            require "app/bootstrap.php";
+            db();
+            $p = Places::update();
+            Store::exportContent();
+            foreach ($p["categories"] as $c) {
+              echo str_pad($c["label"], 30), count($c["items"]), "\n";
+              if ($c["id"] === "igreja") foreach ($c["items"] as $it) echo "   - {$it["name"]} ({$it["kind"]}, {$it["dist"]} m)\n";
+            }
+          '
+
+      - name: Guardar
+        run: |
+          git config user.name "robo-do-site"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/settings.json
+          git status --short
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "Locais próximos atualizados: $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M')"
+            git pull --rebase --autostash
+            git push
+          fi
