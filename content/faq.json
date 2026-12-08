@@ -1315,7 +1315,7 @@
         "cat": "instalacoes",
         "status": "oficial",
         "q": "O condomínio vem com câmeras (CFTV)?",
-        "a": "<p><strong>Não.</strong> Os equipamentos de CFTV <strong>não fazem parte da entrega</strong>. O condomínio terá que comprá-los depois.</p>\n<p><strong>Atualização:</strong> a AGI aprovou o <strong>pacote completo de segurança</strong>, com a GR Segurança. A meta é ter o <strong>reconhecimento facial e as 16 câmeras principais</strong> funcionando até o fim da 1ª quinzena de dezembro; o restante (até 85 câmeras e a cerca elétrica) será instalado por etapas (comunicado do síndico de 01/12/2026, <a href=\"#faq-implantacao-condominio\">resumo</a>).</p>",
+        "a": "<p><strong>Não.</strong> Os equipamentos de CFTV <strong>não fazem parte da entrega</strong>. O condomínio terá que comprá-los depois.</p>\n<p><strong>Atualização:</strong> a AGI aprovou o <strong>pacote completo de segurança</strong>, com a GR Segurança. A meta é ter o <strong>reconhecimento facial e as 16 câmeras principais</strong> funcionando até o fim da 1ª quinzena de dezembro; o restante (até 85 câmeras e a cerca elétrica) será instalado por etapas (comunicado do síndico de 01/12/2026, <a href=\"#faq-implantacao-condominio\">resumo</a>).</p>\n<p><strong>08/12/2026:</strong> o <strong>reconhecimento facial</strong> já foi implantado (<a href=\"#faq-acesso-facial\">como fazer o cadastro</a>).</p>",
         "tags": [
             "CFTV",
             "GR Segurança",
@@ -1330,7 +1330,7 @@
         ],
         "sort": 52,
         "published": 1,
-        "updated_at": "2026-12-01 21:00:00"
+        "updated_at": "2026-12-08 18:20:00"
     },
     {
         "id": "internet",
@@ -1896,7 +1896,7 @@
         "cat": "condominio",
         "status": "oficial",
         "q": "Como cadastro moradores, visitantes e veículos no app da OMA (Winker)?",
-        "a": "<p>A OMA publicou em 02/12/2026 quatro manuais do <a href=\"#faq-portal-oma-winker\">portal e app Winker</a>. Entre com o seu usuário e senha e siga os passos abaixo.</p>\n<p><strong>Outros moradores, veículos e animais</strong> (<a href=\"#doc-1oH_30Z1cSV545drEEBR2aO6zKQiVlX7X\">manual</a>): na página principal, toque no <strong>seu nome de usuário</strong>, escolha o que quer cadastrar (morador, veículo ou animal), preencha os dados e salve.</p>\n<p><strong>Visitantes e prestadores de serviço</strong> (<a href=\"#doc-1_eTrl1YE9MzswtK2jr8MRw80WkGnhJkf\">manual</a>). Todos precisam ser cadastrados no app, em um destes tipos:</p>\n<ul>\n<li><strong>Única:</strong> entra uma vez só. Informe nome, dia e horário previsto.</li>\n<li><strong>Temporária:</strong> serviços de curto prazo, como diarista. Informe os dias, os dias da semana e os horários.</li>\n<li><strong>Permanente:</strong> sem data de saída, como um familiar. Informe a data de início e os dias da semana.</li>\n</ul>\n<p>Na aba <strong>\"Mais informações\"</strong>, informe os documentos do visitante (para a segurança) e toque em <strong>Enviar</strong>.</p>\n<p><strong>Contas do condomínio</strong> (<a href=\"#doc-1c2b2hlAh6eZ6X52yelHjkUHfQBJQC9nu\">manual</a>): na aba <strong>\"Balancete Interativo\"</strong> você vê receitas e despesas por mês, a porcentagem de cada serviço, a conta anexada de cada despesa e relatórios filtrados por período.</p>\n<p><strong>Assembleias online</strong> (<a href=\"#doc-1cGH7lmTiZR14RlFmHTUUYwVJ6Uj6QWVi\">manual</a>): menu <strong>\"Assembleia\"</strong> → <strong>\"Participar\"</strong> → assine a lista de presença → escolha a opção de cada item e toque em <strong>\"Registrar voto\"</strong>. Se tiver dificuldade, use um computador com o Chrome atualizado e entre com antecedência.</p>\n<p class=\"note\">Vale deixar moradores, veículos e visitantes frequentes cadastrados antes da mudança: os <a href=\"#faq-implantacao-condominio\">novos procedimentos de portaria</a> começam a partir de 07/12. O suporte do app é pelo WhatsApp, pelo QR Code que está no fim de cada manual.</p>",
+        "a": "<p>A OMA publicou em 02/12/2026 quatro manuais do <a href=\"#faq-portal-oma-winker\">portal e app Winker</a>. Entre com o seu usuário e senha e siga os passos abaixo.</p>\n<p><strong>Outros moradores, veículos e animais</strong> (<a href=\"#doc-1oH_30Z1cSV545drEEBR2aO6zKQiVlX7X\">manual</a>): na página principal, toque no <strong>seu nome de usuário</strong>, escolha o que quer cadastrar (morador, veículo ou animal), preencha os dados e salve.</p>\n<p><strong>Visitantes e prestadores de serviço</strong> (<a href=\"#doc-1_eTrl1YE9MzswtK2jr8MRw80WkGnhJkf\">manual</a>). Todos precisam ser cadastrados no app, em um destes tipos:</p>\n<ul>\n<li><strong>Única:</strong> entra uma vez só. Informe nome, dia e horário previsto.</li>\n<li><strong>Temporária:</strong> serviços de curto prazo, como diarista. Informe os dias, os dias da semana e os horários.</li>\n<li><strong>Permanente:</strong> sem data de saída, como um familiar. Informe a data de início e os dias da semana.</li>\n</ul>\n<p>Na aba <strong>\"Mais informações\"</strong>, informe os documentos do visitante (para a segurança) e toque em <strong>Enviar</strong>. Na portaria, o visitante confirma os dados e recebe uma fita de identificação (<a href=\"#faq-visitantes-prestadores\">veja o procedimento</a>).</p>\n<p><strong>Contas do condomínio</strong> (<a href=\"#doc-1c2b2hlAh6eZ6X52yelHjkUHfQBJQC9nu\">manual</a>): na aba <strong>\"Balancete Interativo\"</strong> você vê receitas e despesas por mês, a porcentagem de cada serviço, a conta anexada de cada despesa e relatórios filtrados por período.</p>\n<p><strong>Assembleias online</strong> (<a href=\"#doc-1cGH7lmTiZR14RlFmHTUUYwVJ6Uj6QWVi\">manual</a>): menu <strong>\"Assembleia\"</strong> → <strong>\"Participar\"</strong> → assine a lista de presença → escolha a opção de cada item e toque em <strong>\"Registrar voto\"</strong>. Se tiver dificuldade, use um computador com o Chrome atualizado e entre com antecedência.</p>\n<p class=\"note\">Vale deixar moradores, veículos e visitantes frequentes cadastrados antes da mudança: os <a href=\"#faq-implantacao-condominio\">novos procedimentos de portaria</a> começam a partir de 07/12. O suporte do app é pelo WhatsApp, pelo QR Code que está no fim de cada manual.</p>",
         "tags": [
             "Winker",
             "OMA",
@@ -1924,7 +1924,58 @@
         ],
         "sort": 69,
         "published": 1,
-        "updated_at": "2026-12-02 09:40:00"
+        "updated_at": "2026-12-08 18:20:00"
+    },
+    {
+        "id": "acesso-facial",
+        "cat": "condominio",
+        "status": "oficial",
+        "q": "Como faço o cadastro facial para entrar no condomínio?",
+        "a": "<p>O <strong>reconhecimento facial</strong> já está funcionando na entrada do condomínio e nas áreas de lazer (comunicado da JF Security, empresa do sistema de acesso, de 08/12/2026).</p>\n<ol>\n<li>Faça o <strong>cadastro facial pelo <a href=\"#faq-portal-oma-winker\">app da OMA (Winker)</a></strong>. Está disponível para todos os proprietários.</li>\n<li>Para cadastrar o rosto de um familiar ou o seu, a JF Security tem manuais em vídeo em <a href=\"https://jfsecurity.com.br/links/oma\" target=\"_blank\" rel=\"noopener\">jfsecurity.com.br/links/oma</a> (\"Cadastro facial do proprietário\" e \"Cadastro de familiar\").</li>\n<li>O acesso só é liberado <strong>depois do recebimento oficial das chaves</strong>, para unidades que já fizeram a <a href=\"#faq-quando-vistoria\">vistoria</a> e estão liberadas.</li>\n</ol>\n<p><strong>Se o reconhecimento não funcionar</strong>, envie o <strong>Termo de Entrega de Chaves</strong> à JF Security para habilitar o cadastro.</p>\n<p><strong>Suporte JF Security:</strong> WhatsApp <a href=\"https://wa.me/551127416725\" target=\"_blank\" rel=\"noopener\">(11) 2741-6725</a>, de segunda a sexta, das 8h às 17h (dias úteis).</p>\n<p><strong>Na entrada:</strong> quem tem a face cadastrada entra direto pelo reconhecimento facial. Quem ainda não tem confirma os dados pelo <strong>interfone com a portaria</strong>. Use a entrada certa para evitar fila.</p>\n<p>Para visitantes e prestadores, veja <a href=\"#faq-visitantes-prestadores\">como liberar a entrada</a>.</p>",
+        "tags": [
+            "facial",
+            "reconhecimento facial",
+            "biometria",
+            "acesso",
+            "portaria",
+            "entrada",
+            "JF Security",
+            "cadastro",
+            "app OMA",
+            "Winker"
+        ],
+        "src": [
+            "1AZV1TB9hwV-RUNyZa1Se44U85AKTjz45",
+            "1TB_HHA0UG0u7S0P9yyw4tbIT_k6Z4hGj"
+        ],
+        "sort": 69,
+        "published": 1,
+        "updated_at": "2026-12-08 18:20:00"
+    },
+    {
+        "id": "visitantes-prestadores",
+        "cat": "condominio",
+        "status": "oficial",
+        "q": "Como libero a entrada de visitantes e prestadores de serviço?",
+        "a": "<p>Procedimento definido pelo síndico (08/12/2026):</p>\n<ol>\n<li>Se você autorizou uma obra, serviço ou visita, <strong>cadastre a pessoa no <a href=\"#faq-manuais-winker\">app da OMA</a></strong>.</li>\n<li>Informe o <strong>nome, o CPF e o período de acesso</strong> do visitante ou prestador.</li>\n<li>Na chegada, ele <strong>confirma os dados na portaria</strong> (interfone).</li>\n<li>Depois da liberação, recebe uma <strong>fita de identificação</strong>. A cor da fita muda todo dia.</li>\n<li>Na saída, a fita é retirada, para registrar a entrada e a saída.</li>\n</ol>\n<p>Os tipos de cadastro no app (única, temporária ou permanente) estão em <a href=\"#faq-manuais-winker\">como usar o app da OMA</a>. Para obras, a reforma também precisa ser <a href=\"#faq-reforma-hfx\">aprovada pela HFX</a>.</p>",
+        "tags": [
+            "visitante",
+            "prestador",
+            "obra",
+            "diarista",
+            "portaria",
+            "fita",
+            "CPF",
+            "cadastro",
+            "acesso",
+            "app OMA"
+        ],
+        "src": [
+            "1eS95hR8uDXF5NlZ0CbGJxHjioNiiZt5g"
+        ],
+        "sort": 69,
+        "published": 1,
+        "updated_at": "2026-12-08 18:20:00"
     },
     {
         "id": "requisitos-sindico-profissional",

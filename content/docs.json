@@ -183,6 +183,14 @@
         "is_public": 1,
         "review_status": "reviewed"
     },
+    "1AZV1TB9hwV-RUNyZa1Se44U85AKTjz45": {
+        "title": "Comunicado: cadastro facial (JF Security)",
+        "description": "Reconhecimento facial implantado; cadastro pelo app da OMA; suporte da JF Security.",
+        "doc_type": "Administradora",
+        "doc_date": "08/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
     "1ArRXnXKLG4aTvIAObDXb7IptPYMNTSvz": {
         "title": null,
         "description": null,
@@ -428,6 +436,14 @@
         "description": null,
         "doc_type": "",
         "doc_date": "",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1TB_HHA0UG0u7S0P9yyw4tbIT_k6Z4hGj": {
+        "title": "Orientações de acesso ao condomínio",
+        "description": "Moradores entram pelo reconhecimento facial; visitantes confirmam os dados no interfone.",
+        "doc_type": "Administradora",
+        "doc_date": "08/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
     },
@@ -711,6 +727,14 @@
         "is_public": 1,
         "review_status": "reviewed"
     },
+    "1eS95hR8uDXF5NlZ0CbGJxHjioNiiZt5g": {
+        "title": "Procedimento de entrada de prestadores e visitantes",
+        "description": "Cadastro no app da OMA com nome, CPF e período; fita de identificação na portaria.",
+        "doc_type": "Administradora",
+        "doc_date": "08/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
     "1faADToZNT0LHWzklc04PGGykvSuqwO3S": {
         "title": null,
         "description": null,
@@ -940,6 +964,14 @@
         "description": null,
         "doc_type": "",
         "doc_date": "",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1t7_ad4xlBk7LXpyL51BGYHV1yZtk4sZg": {
+        "title": "Comunicado: andamento das operadoras de internet",
+        "description": "Situação das 5 operadoras de internet do condomínio.",
+        "doc_type": "Administradora",
+        "doc_date": "08/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
     },
