@@ -646,7 +646,7 @@
             "doc_date": "11/2026"
         }
     },
-    "updated_at": "04/12/2026",
+    "updated_at": "08/12/2026",
     "vendor_sheet_id": "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I",
     "places": {
         "origin": {
@@ -1778,6 +1778,12 @@
         ]
     },
     "announcements": [
+        {
+            "date": "08/12/2026",
+            "title": "Gás: peça a ativação do medidor à Comgás",
+            "text": "O medidor já está instalado, mas só funciona depois que o morador pede a ativação e a troca de titularidade. Só com o termo de posse.",
+            "link": "#faq-gas-individual"
+        },
         {
             "date": "04/12/2026",
             "title": "Enquete: escolha até 2 operadoras de internet",
