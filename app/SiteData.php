@@ -40,14 +40,31 @@ final class SiteData
                                 AND (mime LIKE 'image/%' OR mime LIKE 'video/%')
                                 AND name NOT LIKE 'Screenshot%' AND name NOT LIKE 'Captura%'
                               ORDER BY name, modified_time, id");
+        $vcfg = (array) setting('videos', []);
+        $vfolder = (string) ($vcfg['folder_id'] ?? '');
+        $vids = [];
         foreach ($media as $m) {
             $fid = $m['folder_id'];
+            // Pasta de vídeos de orientação: vira a seção "Vídeos", não um álbum da galeria
+            if ($vfolder !== '' && $fid === $vfolder) {
+                if (str_starts_with($m['mime'], 'video/')) $vids[$m['id']] = preg_replace('/\.[a-z0-9]{2,4}$/i', '', $m['name']);
+                continue;
+            }
             $albums[$fid] ??= ['id' => $fid, 'title' => last_folder((string) $m['folder_path']), 'latest' => '', 'items' => [],
                 'folder' => "https://drive.google.com/drive/folders/$fid"];
             $albums[$fid]['items'][] = ['id' => $m['id'], 'type' => str_starts_with($m['mime'], 'video/') ? 'video' : 'image'];
             $albums[$fid]['latest'] = max($albums[$fid]['latest'], (string) $m['modified_time']);
         }
         $albums = array_values($albums);
+
+        // Vídeos: ordem, títulos e grupos vêm de settings.videos.items; os novos da pasta entram no fim
+        $videos = [];
+        foreach ((array) ($vcfg['items'] ?? []) as $it) {
+            if (!isset($vids[$it['id'] ?? ''])) continue;
+            $videos[] = ['id' => $it['id'], 'title' => $it['title'] ?: $vids[$it['id']], 'desc' => $it['desc'] ?? '', 'group' => $it['group'] ?? ''];
+            unset($vids[$it['id']]);
+        }
+        foreach ($vids as $id => $name) $videos[] = ['id' => $id, 'title' => $name, 'desc' => '', 'group' => 'Outros'];
         usort($albums, fn ($a, $b) => strcmp($b['latest'], $a['latest']));
         $pref = setting('gallery_folder_id');
         if ($pref) usort($albums, fn ($a, $b) => ($b['id'] === $pref) <=> ($a['id'] === $pref));
@@ -85,6 +102,7 @@ final class SiteData
             'obra' => setting('obra_progress'),
             'obraHistory' => array_slice(setting('obra_progress_history', []), -2),
             'gallery' => ['albums' => $albums],
+            'videos' => $videos,
             'places' => Places::withLines(setting('places')),
             'rateio' => setting('condo_rateio'),
             'highlight' => setting('highlight'),

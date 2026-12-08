@@ -1780,6 +1780,12 @@
     "announcements": [
         {
             "date": "08/12/2026",
+            "title": "Novo: vídeos de orientação",
+            "text": "14 vídeos curtos sobre manual, mudança, reformas, instalações, garantia e limpeza. Assista direto no site.",
+            "link": "#videos"
+        },
+        {
+            "date": "08/12/2026",
             "title": "Manual do Proprietário já está on-line",
             "text": "A Cury liberou o manual digital da sua unidade. Use o código que veio no e-mail da Cury.",
             "link": "#faq-manual-proprietario"
@@ -2120,5 +2126,94 @@
     "push": {
         "onesignal_app_id": "6c51f3c8-a963-4d9c-a721-4ba69971e8a8",
         "safari_web_id": "web.onesignal.auto.1560ab56-4a76-4fcb-b8cd-3f5423fe1d6c"
+    },
+    "videos": {
+        "folder_id": "1rNznk6M9huuHb6nnpGnBEO9iosuaaBGe",
+        "items": [
+            {
+                "id": "1yyBdoOwPvjoABPH1LegsG9xf-uBXYOYB",
+                "title": "Manual do Proprietário",
+                "desc": "Como usar o manual da sua unidade.",
+                "group": "Comece por aqui"
+            },
+            {
+                "id": "1Kt90xRx8xHwGygqDhhlR81aKKFaKIBoS",
+                "title": "Tópicos importantes",
+                "desc": "Os principais cuidados com o apartamento.",
+                "group": "Comece por aqui"
+            },
+            {
+                "id": "1K77FJn5iBuzQ5Ac4v6ZzTV5DvyeunR1b",
+                "title": "Mudanças",
+                "desc": "Orientações para o dia da mudança.",
+                "group": "Mudança e reforma"
+            },
+            {
+                "id": "1vi9kaS_E5v7KjPbnEllaTbIbsEG4TZ2J",
+                "title": "Reformas",
+                "desc": "O que pode e o que não pode mudar no apartamento.",
+                "group": "Mudança e reforma"
+            },
+            {
+                "id": "1cBJ_dnYQIqfbvsWqeexcRBys1_Sbek9z",
+                "title": "Alvenaria estrutural",
+                "desc": "Por que as paredes não podem ser quebradas, cortadas ou removidas.",
+                "group": "Mudança e reforma"
+            },
+            {
+                "id": "1_z1Re8yHEQ87yEYRALekIyVQe0o9OwQk",
+                "title": "Alvenaria estrutural (parte 2)",
+                "desc": "Mais orientações sobre as paredes estruturais.",
+                "group": "Mudança e reforma"
+            },
+            {
+                "id": "1GzwSBSoVYe7YtFFwhoPpOuya-wVYfs61",
+                "title": "Instalação de gás",
+                "desc": "Cuidados na instalação do aquecedor e do fogão.",
+                "group": "Instalações"
+            },
+            {
+                "id": "1RyDGMbzth6cYjcci2BPFUZjcKFlmOGVI",
+                "title": "Tubos flexíveis",
+                "desc": "Ligação de aparelhos com tubos flexíveis.",
+                "group": "Instalações"
+            },
+            {
+                "id": "1MjM6dP_O8htfU7ZVeDpzpu2IrFMAYds0",
+                "title": "Passante hidráulica",
+                "desc": "O que é o passante hidráulico e como cuidar dele.",
+                "group": "Instalações"
+            },
+            {
+                "id": "1VnoTRjcXMbOXJZHGHhbPVxSzpI64VaVr",
+                "title": "Voltagem dos aparelhos",
+                "desc": "Confira a voltagem antes de ligar os aparelhos.",
+                "group": "Instalações"
+            },
+            {
+                "id": "1sNHp-ufwGZHGIAiPxaHxOq81sN_7Rhz5",
+                "title": "Uso do benjamim",
+                "desc": "Cuidados com benjamins e adaptadores nas tomadas.",
+                "group": "Instalações"
+            },
+            {
+                "id": "1sH1bawzXt1-ffqHoinVFNKi1vId2ivJc",
+                "title": "Garantia dos lacres",
+                "desc": "Por que não romper os lacres e como isso afeta a garantia.",
+                "group": "Garantia e manutenção"
+            },
+            {
+                "id": "1zd9HK_N-jyYVRXQw8VH0k8MG8b2Wk46I",
+                "title": "Limpeza das janelas",
+                "desc": "Como limpar as janelas sem danificar.",
+                "group": "Garantia e manutenção"
+            },
+            {
+                "id": "1eapJY24kFT84tLA2ma1dQSZdxCwwgtX7",
+                "title": "Limpeza dos ralos",
+                "desc": "Como limpar os ralos e evitar entupimentos.",
+                "group": "Garantia e manutenção"
+            }
+        ]
     }
 }
