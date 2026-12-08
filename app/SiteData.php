@@ -12,11 +12,12 @@ final class SiteData
     {
         $pdo = db();
 
-        // Documentos visíveis (sem duplicados, pastas, imagens e vídeos)
+        // Documentos visíveis (sem duplicados, pastas e vídeos). Imagem só entra se tiver título
+        // dado no painel (comunicado em foto); as demais fotos ficam na galeria.
         $docs = [];
         foreach ($pdo->query("SELECT * FROM docs WHERE removed = 0 AND is_public = 1 AND duplicate_of IS NULL
                               AND review_status <> 'ignored'
-                              AND mime NOT LIKE 'image/%' AND mime NOT LIKE 'video/%'
+                              AND (mime NOT LIKE 'image/%' OR COALESCE(title, '') <> '') AND mime NOT LIKE 'video/%'
                               AND mime <> 'application/vnd.google-apps.folder'
                               ORDER BY COALESCE(modified_time, first_seen) DESC") as $d) {
             $docs[$d['id']] = [
@@ -37,7 +38,7 @@ final class SiteData
         $albums = [];
         $media = $pdo->query("SELECT id, name, mime, folder_id, folder_path, modified_time FROM docs
                               WHERE removed = 0 AND is_public = 1 AND review_status <> 'ignored' AND duplicate_of IS NULL
-                                AND (mime LIKE 'image/%' OR mime LIKE 'video/%')
+                                AND (mime LIKE 'video/%' OR (mime LIKE 'image/%' AND COALESCE(title, '') = ''))
                                 AND name NOT LIKE 'Screenshot%' AND name NOT LIKE 'Captura%'
                               ORDER BY name, modified_time, id");
         $vcfg = (array) setting('videos', []);

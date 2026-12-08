@@ -260,10 +260,10 @@
             "state": "next"
         },
         {
-            "date": "1ª quinzena de dez.",
-            "title": "Reconhecimento facial e 16 câmeras principais",
-            "text": "Primeira etapa do pacote completo de segurança (GR Segurança). As demais instalações serão feitas por etapas.",
-            "state": "next"
+            "date": "08/12/2026",
+            "title": "Reconhecimento facial implantado",
+            "text": "Cadastro pelo app da OMA, liberado depois da entrega das chaves (<a href=\"#faq-acesso-facial\">como fazer</a>). As câmeras e as demais instalações de segurança seguem por etapas.",
+            "state": "done"
         },
         {
             "date": "Dez/26 – Abr/27",
@@ -1778,6 +1778,12 @@
         ]
     },
     "announcements": [
+        {
+            "date": "08/12/2026",
+            "title": "Reconhecimento facial liberado",
+            "text": "Faça o cadastro facial pelo app da OMA. Visitantes e prestadores devem ser cadastrados com nome, CPF e período.",
+            "link": "#faq-acesso-facial"
+        },
         {
             "date": "08/12/2026",
             "title": "Resultado das enquetes",
