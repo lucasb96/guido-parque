@@ -506,8 +506,8 @@
     "1AZV1TB9hwV-RUNyZa1Se44U85AKTjz45": {
         "id": "1AZV1TB9hwV-RUNyZa1Se44U85AKTjz45",
         "name": "2483 - COMUNICADO - CADASTRO FACIAL .jpeg",
-        "title": null,
-        "description": null,
+        "title": "Comunicado: cadastro facial (JF Security)",
+        "description": "Reconhecimento facial implantado; cadastro pelo app da OMA; suporte da JF Security.",
         "mime": "image/jpeg",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -517,12 +517,12 @@
         "first_seen": "2026-12-08 16:44:06",
         "text_status": "ok",
         "char_count": 1593,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "08/12/2026"
     },
     "1ArRXnXKLG4aTvIAObDXb7IptPYMNTSvz": {
         "id": "1ArRXnXKLG4aTvIAObDXb7IptPYMNTSvz",
@@ -1283,8 +1283,8 @@
     "1TB_HHA0UG0u7S0P9yyw4tbIT_k6Z4hGj": {
         "id": "1TB_HHA0UG0u7S0P9yyw4tbIT_k6Z4hGj",
         "name": "2483 - ORIENTAÇÕES DE ACESSO .jpeg",
-        "title": null,
-        "description": null,
+        "title": "Orientações de acesso ao condomínio",
+        "description": "Moradores entram pelo reconhecimento facial; visitantes confirmam os dados no interfone.",
         "mime": "image/jpeg",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1294,12 +1294,12 @@
         "first_seen": "2026-12-08 16:44:06",
         "text_status": "ok",
         "char_count": 275,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "08/12/2026"
     },
     "1ToNBCvFHf8frvckpExlRQU7XsZ0k37-B": {
         "id": "1ToNBCvFHf8frvckpExlRQU7XsZ0k37-B",
@@ -2123,8 +2123,8 @@
     "1eS95hR8uDXF5NlZ0CbGJxHjioNiiZt5g": {
         "id": "1eS95hR8uDXF5NlZ0CbGJxHjioNiiZt5g",
         "name": "2483 - PROCEDIMENTO DE ENTRADA PRESTADORES E VISITANTES.jpeg",
-        "title": null,
-        "description": null,
+        "title": "Procedimento de entrada de prestadores e visitantes",
+        "description": "Cadastro no app da OMA com nome, CPF e período; fita de identificação na portaria.",
         "mime": "image/jpeg",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -2134,12 +2134,12 @@
         "first_seen": "2026-12-08 16:44:06",
         "text_status": "ok",
         "char_count": 1327,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "08/12/2026"
     },
     "1eapJY24kFT84tLA2ma1dQSZdxCwwgtX7": {
         "id": "1eapJY24kFT84tLA2ma1dQSZdxCwwgtX7",
@@ -2858,8 +2858,8 @@
     "1t7_ad4xlBk7LXpyL51BGYHV1yZtk4sZg": {
         "id": "1t7_ad4xlBk7LXpyL51BGYHV1yZtk4sZg",
         "name": "PHOTO-2026-12-08-16-50-28.jpg",
-        "title": null,
-        "description": null,
+        "title": "Comunicado: andamento das operadoras de internet",
+        "description": "Situação das 5 operadoras de internet do condomínio.",
         "mime": "image/jpeg",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -2869,12 +2869,12 @@
         "first_seen": "2026-12-08 17:42:04",
         "text_status": "ok",
         "char_count": 844,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "08/12/2026"
     },
     "1ttCmlRfkyFTNBXC9wPKUUHZttXP49NSy": {
         "id": "1ttCmlRfkyFTNBXC9wPKUUHZttXP49NSy",
