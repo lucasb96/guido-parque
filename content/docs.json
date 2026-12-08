@@ -487,6 +487,14 @@
         "is_public": 1,
         "review_status": "reviewed"
     },
+    "1WXgvQb49KbF_CE82XplIDoF4f23N3pS1": {
+        "title": "Manual do Proprietário (completo)",
+        "description": "Manual da Cury: uso, manutenção, garantias, reformas, instalações elétricas, hidráulicas e de gás.",
+        "doc_type": "Cury",
+        "doc_date": "08/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
     "1WwotC-6SSz-wb_GM3_S3Oa-mLChVXJyJ": {
         "title": null,
         "description": null,
@@ -501,6 +509,14 @@
         "doc_type": "Oficial",
         "doc_date": "11/2026",
         "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1Y3nTCnkIlyiPnBpU_LqIze-ObOu9ndaR": {
+        "title": "Tabela de garantias de uma unidade",
+        "description": "Prazos de garantia (NBR 15575) a partir do Auto de Conclusão. Não público: identifica a unidade de um morador; os prazos estão na pergunta sobre garantia.",
+        "doc_type": "Cury",
+        "doc_date": "08/12/2026",
+        "is_public": 0,
         "review_status": "reviewed"
     },
     "1ZEqmX5EoU63h1AhsW3dnN7x_QQC3s5CC": {
@@ -772,6 +788,14 @@
         "description": "Ficha técnica, plantas, localização e lista de lazer.",
         "doc_type": "Comercial",
         "doc_date": "10/2023",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1mcjaEW9w5_GN7-EdGdvjdFgJaBLB4Ge9": {
+        "title": "Plantas da unidade-tipo: elétrica, gás e hidráulica",
+        "description": "Plantas de elétrica, gás, prumadas e exaustão e esquemas hidráulicos (banho, cozinha e área de serviço), com as áreas onde não se deve furar.",
+        "doc_type": "Cury",
+        "doc_date": "08/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
     },

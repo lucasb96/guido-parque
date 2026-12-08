@@ -1781,8 +1781,14 @@
         {
             "date": "08/12/2026",
             "title": "Novo: vídeos de orientação",
-            "text": "14 vídeos curtos sobre manual, mudança, reformas, instalações, garantia e limpeza. Assista direto no site.",
+            "text": "17 vídeos curtos sobre manual, mudança, reformas, instalações, garantia e limpeza. Assista direto no site.",
             "link": "#videos"
+        },
+        {
+            "date": "08/12/2026",
+            "title": "Manual completo e plantas da unidade",
+            "text": "Novo: onde é seguro furar, especificações do chuveiro e do aquecedor e os prazos de garantia.",
+            "link": "#faq-onde-furar"
         },
         {
             "date": "08/12/2026",
@@ -2182,6 +2188,24 @@
                 "id": "1MjM6dP_O8htfU7ZVeDpzpu2IrFMAYds0",
                 "title": "Passante hidráulica",
                 "desc": "O que é o passante hidráulico e como cuidar dele.",
+                "group": "Instalações"
+            },
+            {
+                "id": "1ZXCzmfib74uzw2DKIo6fsL8Ebg5JuqZ5",
+                "title": "Vistas de hidráulica",
+                "desc": "Como ler as vistas hidráulicas do manual antes de furar.",
+                "group": "Instalações"
+            },
+            {
+                "id": "12NC59vziIufJGI9_uxZdvOFf6Flgx5Xq",
+                "title": "Tubulações hidráulicas",
+                "desc": "Por onde passam os canos de água e esgoto nas paredes.",
+                "group": "Instalações"
+            },
+            {
+                "id": "1hC6qjWFRbwJ1QLjD0EjfD8iSRNXbo5sA",
+                "title": "Encanamento hidráulico",
+                "desc": "Cuidados com o encanamento do apartamento.",
                 "group": "Instalações"
             },
             {
