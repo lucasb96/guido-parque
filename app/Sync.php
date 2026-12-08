@@ -86,6 +86,9 @@ final class Sync
                     $pdo->exec("UPDATE docs SET text_status = 'pending' WHERE id IN (" . implode(',', array_map([$pdo, 'quote'], array_keys($reread))) . ")");
                 }
             }
+            // Imagens que ficaram de fora antes de existir OCR de imagem: tenta ler (só as que ainda não têm texto)
+            $pdo->exec("UPDATE docs SET text_status = 'pending' WHERE removed = 0 AND text_status = 'skipped'
+                        AND mime IN ('image/jpeg', 'image/png') AND (text_error IS NULL OR text_error = '')");
             $pending = $pdo->query("SELECT * FROM docs WHERE removed = 0 AND duplicate_of IS NULL
                                     AND text_status IN ('pending', 'error') ORDER BY first_seen")->fetchAll();
             foreach ($pending as $doc) {

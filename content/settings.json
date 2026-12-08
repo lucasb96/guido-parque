@@ -249,8 +249,8 @@
         },
         {
             "date": "07/12/2026",
-            "title": "Fim das enquetes: internet e padrões (fechadura, olho mágico e rede de proteção)",
-            "text": "Vote até as 12h no app da OMA, em \"Mensagens\": <a href=\"#faq-internet\">operadoras de internet</a>, <a href=\"#faq-rede-protecao\">rede de proteção</a> e <a href=\"#faq-fechadura\">fechadura eletrônica</a>.",
+            "title": "Resultado das enquetes: internet e padrões",
+            "text": "Mais votadas para internet: Giga Sul e Futel Telecom (<a href=\"#faq-internet\">ver</a>). Aprovados: <a href=\"#faq-rede-protecao\">rede de proteção branco cristal</a> e <a href=\"#faq-fechadura\">fechadura eletrônica preta, branca ou prata</a>.",
             "state": "next"
         },
         {
@@ -1778,6 +1778,12 @@
         ]
     },
     "announcements": [
+        {
+            "date": "08/12/2026",
+            "title": "Resultado das enquetes",
+            "text": "Rede de proteção: branco cristal. Fechadura eletrônica: preta, branca ou prata, na posição da maçaneta. Internet: Giga Sul e Futel Telecom.",
+            "link": "#faq-rede-protecao"
+        },
         {
             "date": "08/12/2026",
             "title": "Novo: vídeos de orientação",
