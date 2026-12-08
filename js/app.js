@@ -34,6 +34,7 @@
   const VENDORS = D.vendors;
   const GLOSSARY = D.glossary;
   const GALLERY = D.gallery.albums || [];
+  const VIDEOS = D.videos || [];
   const UPDATED_AT = D.updatedAt;
 
   // Rolagem suave só se o usuário não pediu "reduzir movimento" no sistema
@@ -1350,6 +1351,49 @@
       .join("");
   }
 
+  /* ---------------- Vídeos de orientação ---------------- */
+  const vidState = { group: "" };
+  function renderVideos() {
+    const sec = $("#videos");
+    if (!VIDEOS.length) { sec.hidden = true; return; }
+    sec.hidden = false;
+    const groups = [...new Set(VIDEOS.map((v) => v.group).filter(Boolean))];
+    $("#video-groups").innerHTML = groups.length > 1
+      ? [["", `Todos (${VIDEOS.length})`], ...groups.map((g) => [g, `${g} (${VIDEOS.filter((v) => v.group === g).length})`])]
+          .map(([k, l]) => `<button type="button" class="mf-btn ${vidState.group === k ? "active" : ""}" aria-pressed="${vidState.group === k}" data-vgroup="${escapeHtml(k)}">${escapeHtml(l)}</button>`).join("")
+      : "";
+    $("#video-grid").innerHTML = VIDEOS.filter((v) => !vidState.group || v.group === vidState.group)
+      .map((v) => `
+      <button type="button" class="video-card" data-video="${escapeHtml(v.id)}">
+        <span class="video-thumb">
+          <img loading="lazy" src="${thumb(v.id, 480)}" alt="" onerror="this.closest('.video-thumb').classList.add('no-thumb')" />
+          <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+        </span>
+        <span class="video-info"><strong>${escapeHtml(v.title)}</strong>${v.desc ? `<span>${escapeHtml(v.desc)}</span>` : ""}</span>
+      </button>`).join("");
+  }
+  $("#video-groups").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-vgroup]");
+    if (!b) return;
+    vidState.group = b.dataset.vgroup;
+    renderVideos();
+  });
+  function openVideo(id) {
+    const v = VIDEOS.find((x) => x.id === id);
+    openViewer({
+      preview: `https://drive.google.com/file/d/${encodeURIComponent(id)}/preview`,
+      url: `https://drive.google.com/file/d/${encodeURIComponent(id)}/view`,
+      title: v ? `🎬 ${v.title}` : "Vídeo",
+    });
+  }
+  // Cartões da seção e links "▶" nas respostas abrem o vídeo no próprio site
+  document.addEventListener("click", (e) => {
+    const el = e.target.closest("[data-video]");
+    if (!el || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    openVideo(el.dataset.video);
+  });
+
   /* ---------------- Visualizador de documentos ---------------- */
   function viewerAttrs(d) {
     if (!d.preview) return "";
@@ -1703,6 +1747,7 @@
   bindChecklist();
   renderVendors();
   $("#vendor-search").addEventListener("input", (e) => renderVendors(e.target.value));
+  renderVideos();
   renderGallery();
   bindGallery();
   renderGlossary();

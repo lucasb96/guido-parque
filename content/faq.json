@@ -379,7 +379,7 @@
         "cat": "entrega",
         "status": "oficial",
         "q": "Onde acesso o Manual do Proprietário? O que tem nele?",
-        "a": "<p><strong>Já está disponível on-line</strong> (e-mail da Cury de 08/12/2026, enviado depois das vistorias das áreas comuns pelo síndico): <a href=\"https://manual1.com.br/manuais/lot3/Cury/GuidoNacoesUnidas/\" target=\"_blank\" rel=\"noopener\"><strong>acessar o Manual do Proprietário</strong></a>. Escolha os dados da sua unidade e digite o <strong>código</strong> que veio no seu e-mail da Cury (assunto \"Recebimento do Link do Manual do Proprietário\").</p>\n<p>O manual traz a estrutura da unidade, as instalações elétricas e hidráulicas, a <strong>localização das tubulações</strong>, os <strong>pontos seguros para furar</strong>, a <strong>tabela de garantias</strong>, os prazos de assistência técnica e as manutenções necessárias. Também há o Manual do Síndico, para as áreas comuns.</p>\n<p><strong>Pontos que a Cury pede para você estar ciente</strong> (termo de ciência do e-mail):</p>\n<ul>\n<li><strong>Alvenaria estrutural:</strong> nunca remova ou modifique paredes, nem abra vãos, cortes ou rasgos para tubos e fios.</li>\n<li><strong>Box do banheiro:</strong> fixe nas paredes, conforme os desenhos do manual; <strong>não fure piso nem rodapé</strong> (estraga a impermeabilização). Não jogue baldes de água no piso.</li>\n<li><strong>Trocar pisos e azulejos</strong> da cozinha, área de serviço ou banheiro faz <strong>perder a garantia da impermeabilização</strong>.</li>\n<li><strong>Elétrica:</strong> proibido criar novas tomadas, inclusive dentro do box para chuveiro elétrico.</li>\n<li><strong>Hidráulica e gás:</strong> proibido embutir tubos na parede; o gás fica aparente. O <strong>aquecedor a gás</strong> deve ser instalado por empresa qualificada, para o tipo de gás do prédio, e <strong>sempre com o duto até a chaminé</strong>.</li>\n<li>Ao <strong>vender ou alugar</strong>, entregue o manual e o termo ao novo morador.</li>\n</ul>\n<p>⚠️ Consulte o manual <strong>antes de furar paredes</strong> ou começar qualquer reforma (veja também <a href=\"#faq-reforma-hfx\">como aprovar uma reforma</a>).</p>",
+        "a": "<p><strong>Já está disponível on-line</strong> (e-mail da Cury de 08/12/2026, enviado depois das vistorias das áreas comuns pelo síndico): <a href=\"https://manual1.com.br/manuais/lot3/Cury/GuidoNacoesUnidas/\" target=\"_blank\" rel=\"noopener\"><strong>acessar o Manual do Proprietário</strong></a>. Escolha os dados da sua unidade e digite o <strong>código</strong> que veio no seu e-mail da Cury (assunto \"Recebimento do Link do Manual do Proprietário\").</p>\n<p>O <strong><a href=\"#doc-1WXgvQb49KbF_CE82XplIDoF4f23N3pS1\">manual completo em PDF</a></strong> e as <a href=\"#doc-1mcjaEW9w5_GN7-EdGdvjdFgJaBLB4Ge9\">plantas de elétrica, gás e hidráulica</a> da unidade-tipo também estão aqui no site. Pelo celular, escaneie o <strong>QR Code no quadro de luz</strong> ou na capa do manual, escolha a torre e a unidade e digite o <strong>código de 6 dígitos</strong> abaixo do QR Code. Depois, salve o atalho na tela inicial.</p>\n<p>O manual traz a estrutura da unidade, as instalações elétricas e hidráulicas, a <strong>localização das tubulações</strong>, os <strong>pontos seguros para furar</strong>, a <strong>tabela de garantias</strong>, os prazos de assistência técnica e as manutenções necessárias. Também há o Manual do Síndico, para as áreas comuns.</p>\n<p><strong>Pontos que a Cury pede para você estar ciente</strong> (termo de ciência do e-mail):</p>\n<ul>\n<li><strong>Alvenaria estrutural:</strong> nunca remova ou modifique paredes, nem abra vãos, cortes ou rasgos para tubos e fios.</li>\n<li><strong>Box do banheiro:</strong> fixe nas paredes, conforme os desenhos do manual; <strong>não fure piso nem rodapé</strong> (estraga a impermeabilização). Não jogue baldes de água no piso.</li>\n<li><strong>Trocar pisos e azulejos</strong> da cozinha, área de serviço ou banheiro faz <strong>perder a garantia da impermeabilização</strong>.</li>\n<li><strong>Elétrica:</strong> proibido criar novas tomadas, inclusive dentro do box para chuveiro elétrico.</li>\n<li><strong>Hidráulica e gás:</strong> proibido embutir tubos na parede; o gás fica aparente. O <strong>aquecedor a gás</strong> deve ser instalado por empresa qualificada, para o tipo de gás do prédio, e <strong>sempre com o duto até a chaminé</strong>.</li>\n<li>Ao <strong>vender ou alugar</strong>, entregue o manual e o termo ao novo morador.</li>\n</ul>\n<p>⚠️ Consulte o manual <strong>antes de furar paredes</strong> ou começar qualquer reforma (veja também <a href=\"#faq-reforma-hfx\">como aprovar uma reforma</a>).</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1yyBdoOwPvjoABPH1LegsG9xf-uBXYOYB\">▶ Manual do Proprietário</a> · <a href=\"#videos\" data-video=\"1Kt90xRx8xHwGygqDhhlR81aKKFaKIBoS\">▶ Tópicos importantes</a></p>",
         "tags": [
             "aquecedor",
             "box",
@@ -390,40 +390,44 @@
             "link",
             "manual",
             "manual do proprietário",
-            "tubulação"
+            "tubulação",
+            "vídeo"
         ],
         "src": [
+            "1WXgvQb49KbF_CE82XplIDoF4f23N3pS1",
             "1ZEqmX5EoU63h1AhsW3dnN7x_QQC3s5CC",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73"
         ],
         "sort": 11,
         "published": 1,
-        "updated_at": "2026-12-08 10:40:00"
+        "updated_at": "2026-12-08 12:10:00"
     },
     {
         "id": "mudanca-regras",
         "cat": "entrega",
         "status": "oficial",
         "q": "Como faço a mudança? Preciso agendar?",
-        "a": "<p><strong>Sim, é obrigatório agendar.</strong></p>\n<ul>\n<li>Depois de receber as chaves, agende a mudança com a <strong>administradora do condomínio</strong>, seguindo as regras do condomínio (resposta oficial da Cury).</li>\n<li>A Convenção <strong>proíbe mudanças sem aviso prévio</strong> à administração, com <strong>data e hora</strong> marcadas para a entrada ou saída de móveis.</li>\n<li>Móveis e volumes grandes no <strong>elevador ou na escada</strong> devem passar com o acompanhamento do zelador ou de alguém designado pela administração.</li>\n<li>Não é permitido deixar móveis nem objetos nas <strong>áreas comuns</strong>, nem temporariamente.</li>\n</ul>\n<p class=\"note\">Os horários e dias permitidos para mudança ainda serão definidos no <strong>Regulamento Interno</strong>. Como muitos moradores vão se mudar ao mesmo tempo, agende com antecedência.</p>",
+        "a": "<p><strong>Sim, é obrigatório agendar.</strong></p>\n<ul>\n<li>Depois de receber as chaves, agende a mudança com a <strong>administradora do condomínio</strong>, seguindo as regras do condomínio (resposta oficial da Cury).</li>\n<li>A Convenção <strong>proíbe mudanças sem aviso prévio</strong> à administração, com <strong>data e hora</strong> marcadas para a entrada ou saída de móveis.</li>\n<li>Móveis e volumes grandes no <strong>elevador ou na escada</strong> devem passar com o acompanhamento do zelador ou de alguém designado pela administração.</li>\n<li>Não é permitido deixar móveis nem objetos nas <strong>áreas comuns</strong>, nem temporariamente.</li>\n</ul>\n<p class=\"note\">Os horários e dias permitidos para mudança ainda serão definidos no <strong>Regulamento Interno</strong>. Como muitos moradores vão se mudar ao mesmo tempo, agende com antecedência.</p>\n<p><strong>Dicas do Manual do Proprietário:</strong> planeje o transporte pelas medidas das portas e pela capacidade do elevador; use <strong>capa de proteção na cabine</strong> do elevador; respeite o limite de carga das lajes ao posicionar móveis pesados; e comunique ao condomínio qualquer mudança ou reforma.</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1K77FJn5iBuzQ5Ac4v6ZzTV5DvyeunR1b\">▶ Mudanças</a></p>",
         "tags": [
+            "agendamento",
+            "agendar",
+            "caminhão",
+            "elevador",
+            "horário",
             "mudança",
             "mudar",
-            "caminhão",
             "móveis",
-            "agendar",
-            "agendamento",
-            "elevador",
-            "horário"
+            "vídeo"
         ],
         "src": [
+            "1WXgvQb49KbF_CE82XplIDoF4f23N3pS1",
             "1pVytJJTAJPQvAyLSw5KOB1kB4phxLp7o",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ"
         ],
         "sort": 12,
         "published": 1,
-        "updated_at": "2026-11-13 23:19:30"
+        "updated_at": "2026-12-08 12:10:00"
     },
     {
         "id": "quando-vistoria",
@@ -1109,25 +1113,27 @@
         "cat": "instalacoes",
         "status": "oficial",
         "q": "As tomadas são 110V ou 220V?",
-        "a": "<p>Todas as tomadas são <strong>110V</strong>. O <strong>único ponto 220V</strong> é o do chuveiro elétrico, nas unidades que têm chuveiro elétrico.</p>\n<ul>\n<li><strong>Não é possível converter tomadas para 220V</strong>, o que inviabiliza o fogão de indução.</li>\n<li>Não há ponto 220V específico para lava e seca.</li>\n<li>O ponto do forno embutido é 110V.</li>\n<li>Há uma tomada de <strong>circuito dedicado</strong> (tomada preta no quadro) para micro-ondas, geladeira ou airfryer.</li>\n</ul>",
+        "a": "<p>Todas as tomadas são <strong>110V</strong>. O <strong>único ponto 220V</strong> é o do chuveiro elétrico, nas unidades que têm chuveiro elétrico.</p>\n<ul>\n<li><strong>Não é possível converter tomadas para 220V</strong>, o que inviabiliza o fogão de indução.</li>\n<li>Não há ponto 220V específico para lava e seca.</li>\n<li>O ponto do forno embutido é 110V.</li>\n<li>Há uma tomada de <strong>circuito dedicado</strong> (tomada preta no quadro) para micro-ondas, geladeira ou airfryer.</li>\n</ul>\n<p><strong>Pelo Manual do Proprietário:</strong> as tomadas comuns são de <strong>127V</strong> (o que se chama de 110V). O chuveiro elétrico é 220V, com potência máxima de 6.800 W. Confira a carga de cada circuito no diagrama do quadro de luz e <strong>evite benjamins e \"tês\"</strong>, que sobrecarregam o circuito. Não troque os disjuntores por outros de capacidade diferente e teste o DR a cada 6 meses, apertando o botão de teste.</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1VnoTRjcXMbOXJZHGHhbPVxSzpI64VaVr\">▶ Voltagem dos aparelhos</a> · <a href=\"#videos\" data-video=\"1sNHp-ufwGZHGIAiPxaHxOq81sN_7Rhz5\">▶ Uso do benjamim</a></p>",
         "tags": [
             "110V",
             "220V",
-            "voltagem",
-            "tomada",
+            "disjuntor",
+            "elétrica",
             "indução",
             "lava e seca",
-            "elétrica",
-            "disjuntor"
+            "tomada",
+            "voltagem",
+            "vídeo"
         ],
         "src": [
+            "1WXgvQb49KbF_CE82XplIDoF4f23N3pS1",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73",
             "1B9U8its5hlKiCQlRrlo_yhVlIlZyBf2u"
         ],
         "sort": 44,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:05"
+        "updated_at": "2026-12-08 12:10:00"
     },
     {
         "id": "forno-eletrico",
@@ -1151,32 +1157,39 @@
     {
         "id": "chuveiro",
         "cat": "instalacoes",
-        "status": "informado",
+        "status": "oficial",
         "q": "Meu chuveiro é a gás ou elétrico?",
-        "a": "<ul>\n<li><strong>Apartamentos do meio e unidades PCD:</strong> chuveiro <strong>elétrico</strong> (único ponto 220V).</li>\n<li><strong>Apartamentos de ponta e de quina:</strong> aquecimento a <strong>gás</strong>.</li>\n</ul>\n<p>A Cury <strong>não fornece</strong> o chuveiro nem o aquecedor a gás. A indicação inicial é um aquecedor de <strong>até 15 litros</strong>, a confirmar no manual entregue com as chaves.</p>",
+        "a": "<ul>\n<li><strong>Apartamentos do meio e unidades PCD:</strong> chuveiro <strong>elétrico</strong> (único ponto 220V).</li>\n<li><strong>Apartamentos de ponta e de quina:</strong> aquecimento a <strong>gás</strong>.</li>\n</ul>\n<p>A Cury <strong>não fornece</strong> o chuveiro nem o aquecedor: a compra e a instalação são do proprietário. O Manual do Proprietário traz as especificações:</p>\n<p><strong>Chuveiro elétrico</strong> (220V):</p>\n<ul>\n<li>Potência máxima de <strong>6.800 W</strong> (circuito com disjuntor de 32 A e cabo de 6 mm²).</li>\n<li>Prefira chuveiro com <strong>resistência blindada</strong>, compatível com o disjuntor DR do quadro.</li>\n<li>Ligue sempre o <strong>fio terra</strong>.</li>\n</ul>\n<p><strong>Aquecedor a gás de passagem</strong> (fica na área de serviço):</p>\n<ul>\n<li>Capacidade mínima de <strong>13 litros/minuto</strong>, com <strong>exaustão forçada</strong>.</li>\n<li>Para <strong>gás natural</strong> (Comgás).</li>\n<li>Chaminé de <strong>80 mm</strong> de diâmetro, sempre com o duto ligado até ela.</li>\n<li>Instalação por <strong>empresa especializada e habilitada pela Comgás</strong>. Faça manutenção preventiva pelo menos uma vez por ano.</li>\n</ul>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1GzwSBSoVYe7YtFFwhoPpOuya-wVYfs61\">▶ Instalação de gás</a></p>",
         "tags": [
-            "chuveiro",
-            "gás",
+            "13 litros",
+            "15 litros",
+            "6800W",
             "aquecedor",
+            "chaminé",
+            "chuveiro",
             "elétrico",
-            "água quente",
-            "15 litros"
+            "exaustão forçada",
+            "gás",
+            "resistência blindada",
+            "vídeo",
+            "água quente"
         ],
         "src": [
+            "1WXgvQb49KbF_CE82XplIDoF4f23N3pS1",
             "1A7OVlY9phIIREcowlMLHcVJb_DPHkCFbxJhNXiY4H7o",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73"
         ],
         "sort": 46,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:05"
+        "updated_at": "2026-12-08 12:10:00"
     },
     {
         "id": "gas-individual",
         "cat": "instalacoes",
         "status": "oficial",
         "q": "O gás é individualizado? Como ativo o gás no meu nome?",
-        "a": "<p><strong>Sim.</strong> Cada apartamento tem o seu <strong>medidor inteligente</strong> da Comgás, já instalado. Mas o gás <strong>só funciona depois que você pede a ativação</strong> (<a href=\"#doc-1alBfeSYPdIfY9rEeIyO2UdcZJBf5AzMh\">comunicado da OMA de 08/12/2026</a>).</p>\n<p class=\"note\">O guia prático da Cury diz que \"basta abrir o registro\", mas a OMA confirmou depois com a Comgás que é preciso pedir a ativação. Vale o comunicado da OMA.</p>\n<p><strong>O que pedir à Comgás</strong> (obrigatório, feito pelo próprio morador ou responsável pela unidade):</p>\n<ol>\n<li><strong>ativação do medidor</strong>;</li>\n<li><strong>troca de titularidade</strong> para o seu nome.</li>\n</ol>\n<p><strong>Quem pode pedir:</strong> só quem <strong>já retirou as chaves</strong> e tem o <strong>termo de posse</strong> da Cury. Quem ainda espera vistoria, remarcação ou entrega das chaves deve aguardar. Até a ativação <strong>não há cobrança de consumo mínimo</strong>, mas também não dá para usar o gás.</p>\n<p><strong>Tenha em mãos:</strong> CPF e RG do titular (ou CNPJ/IE, se for empresa) e, de preferência, o contrato de compra.</p>\n<p><strong>Canais:</strong></p>\n<ul>\n<li><strong>Telefone:</strong> 0800 011 0197 (opção 3; o atendimento continua pelo WhatsApp);</li>\n<li><strong>Site e chat:</strong> <a href=\"https://virtual.comgas.com.br/\" target=\"_blank\" rel=\"noopener\">virtual.comgas.com.br</a> → <strong>Ligar/religar o gás</strong> → <strong>Vamos lá</strong> → <strong>Quero fazer uma solicitação</strong> → <strong>Sim, eu estou com os documentos</strong>.</li>\n</ul>\n<p><strong>Endereço para informar:</strong> Av. Guido Caloi, <strong>nº 2131</strong>, CEP <strong>05802-140</strong>; depois escolha <strong>o seu apartamento</strong> na lista, escolha <strong>Pessoa Física</strong> e preencha nome (sem acentos), CPF, RG e e-mail.</p>\n<p><strong>Não precisa estar presente:</strong> a ativação é feita na área comum e o <strong>zelador acompanha</strong> a Comgás para abrir os shafts. Por isso só acontece de <strong>segunda a sexta, das 8h às 17h</strong>, e aos <strong>sábados, das 8h às 12h</strong>.</p>\n<p class=\"note\"><strong>Atenção:</strong> as imagens do guia da Comgás enviado antes pelo síndico usam um endereço de <strong>exemplo</strong> (R. Amador Bueno, 432, CEP 11013-152), que <strong>não é o do Guido Parque</strong>. Se o seu apartamento não aparecer na lista, toque em \"Não achei meu apto/bloco\" ou peça pelo 0800. Veja também a <a href=\"#faq-energia\">ligação de energia</a>, que segue as mesmas regras.</p>",
+        "a": "<p><strong>Sim.</strong> Cada apartamento tem o seu <strong>medidor inteligente</strong> da Comgás, já instalado. Mas o gás <strong>só funciona depois que você pede a ativação</strong> (<a href=\"#doc-1alBfeSYPdIfY9rEeIyO2UdcZJBf5AzMh\">comunicado da OMA de 08/12/2026</a>).</p>\n<p class=\"note\">O guia prático da Cury diz que \"basta abrir o registro\", mas a OMA confirmou depois com a Comgás que é preciso pedir a ativação. Vale o comunicado da OMA.</p>\n<p><strong>O que pedir à Comgás</strong> (obrigatório, feito pelo próprio morador ou responsável pela unidade):</p>\n<ol>\n<li><strong>ativação do medidor</strong>;</li>\n<li><strong>troca de titularidade</strong> para o seu nome.</li>\n</ol>\n<p><strong>Quem pode pedir:</strong> só quem <strong>já retirou as chaves</strong> e tem o <strong>termo de posse</strong> da Cury. Quem ainda espera vistoria, remarcação ou entrega das chaves deve aguardar. Até a ativação <strong>não há cobrança de consumo mínimo</strong>, mas também não dá para usar o gás.</p>\n<p><strong>Tenha em mãos:</strong> CPF e RG do titular (ou CNPJ/IE, se for empresa) e, de preferência, o contrato de compra.</p>\n<p><strong>Canais:</strong></p>\n<ul>\n<li><strong>Telefone:</strong> 0800 011 0197 (opção 3; o atendimento continua pelo WhatsApp);</li>\n<li><strong>Site e chat:</strong> <a href=\"https://virtual.comgas.com.br/\" target=\"_blank\" rel=\"noopener\">virtual.comgas.com.br</a> → <strong>Ligar/religar o gás</strong> → <strong>Vamos lá</strong> → <strong>Quero fazer uma solicitação</strong> → <strong>Sim, eu estou com os documentos</strong>.</li>\n</ul>\n<p><strong>Endereço para informar:</strong> Av. Guido Caloi, <strong>nº 2131</strong>, CEP <strong>05802-140</strong>; depois escolha <strong>o seu apartamento</strong> na lista, escolha <strong>Pessoa Física</strong> e preencha nome (sem acentos), CPF, RG e e-mail.</p>\n<p><strong>Não precisa estar presente:</strong> a ativação é feita na área comum e o <strong>zelador acompanha</strong> a Comgás para abrir os shafts. Por isso só acontece de <strong>segunda a sexta, das 8h às 17h</strong>, e aos <strong>sábados, das 8h às 12h</strong>.</p>\n<p class=\"note\"><strong>Atenção:</strong> as imagens do guia da Comgás enviado antes pelo síndico usam um endereço de <strong>exemplo</strong> (R. Amador Bueno, 432, CEP 11013-152), que <strong>não é o do Guido Parque</strong>. Se o seu apartamento não aparecer na lista, toque em \"Não achei meu apto/bloco\" ou peça pelo 0800. Veja também a <a href=\"#faq-energia\">ligação de energia</a>, que segue as mesmas regras.</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1GzwSBSoVYe7YtFFwhoPpOuya-wVYfs61\">▶ Instalação de gás</a> · <a href=\"#videos\" data-video=\"1RyDGMbzth6cYjcci2BPFUZjcKFlmOGVI\">▶ Tubos flexíveis</a></p>",
         "tags": [
             "0800",
             "Comgás",
@@ -1193,6 +1206,7 @@
             "rateio",
             "termo de posse",
             "titularidade",
+            "vídeo",
             "zelador"
         ],
         "src": [
@@ -1202,7 +1216,7 @@
         ],
         "sort": 47,
         "published": 1,
-        "updated_at": "2026-12-08 10:40:00"
+        "updated_at": "2026-12-08 11:10:00"
     },
     {
         "id": "energia",
@@ -1234,9 +1248,9 @@
     {
         "id": "agua",
         "cat": "instalacoes",
-        "status": "pendente",
+        "status": "oficial",
         "q": "A água é individualizada?",
-        "a": "<p>O Memorial diz que será entregue <strong>\"previsão para medição individualizada\"</strong> de água. A individualização em si, com hidrômetros por unidade, ainda <strong>não foi confirmada</strong> e segue entre as perguntas pendentes.</p>\n<p><strong>Fornecimento:</strong> a ligação definitiva de água já foi feita (guia prático da Cury, 08/12/2026). Basta abrir o <strong>registro geral</strong> do apartamento; se não sair água, peça ao zelador ou ao síndico para abrir o registro geral da sua torre.</p>",
+        "a": "<p>O Memorial diz que será entregue <strong>\"previsão para medição individualizada\"</strong> de água. O Manual do Proprietário confirma: o prédio tem só o <strong>espaço no cavalete</strong> para o hidrômetro de cada unidade. A compra e a instalação do sistema de medição ficam <strong>por conta do condomínio</strong> e precisam ser decididas em <strong>assembleia</strong>. Nenhum morador pode instalar o medidor sozinho. Até lá, a água é cobrada no condomínio.</p>\n<p><strong>Fornecimento:</strong> a ligação definitiva de água já foi feita (guia prático da Cury, 08/12/2026). Basta abrir o <strong>registro geral</strong> do apartamento; se não sair água, peça ao zelador ou ao síndico para abrir o registro geral da sua torre.</p>",
         "tags": [
             "água",
             "hidrômetro",
@@ -1245,13 +1259,14 @@
             "conta"
         ],
         "src": [
+            "1WXgvQb49KbF_CE82XplIDoF4f23N3pS1",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
             "19KXAnXN_gXi1FUjaUOTszZs0MpOJZoEJ"
         ],
         "sort": 49,
         "published": 1,
-        "updated_at": "2026-12-08 10:40:00"
+        "updated_at": "2026-12-08 12:10:00"
     },
     {
         "id": "ar-condicionado",
@@ -1386,7 +1401,7 @@
         "cat": "reforma",
         "status": "oficial",
         "q": "Como aprovar uma reforma no apartamento? (HFX Assessoria)",
-        "a": "<p>As reformas nas unidades são analisadas e fiscalizadas pela <strong>HFX Assessoria</strong>, empresa de engenharia contratada pelo condomínio, seguindo a <strong>NBR 16280</strong>. A OMA publicou em 02/12/2026 a <a href=\"#doc-1dBEPqqbJM41eknlklb7AIZusq2Ta2dGp\">cartilha</a> de obras e o <a href=\"#doc-1Uwlukwx6qaMI7CC7NSWzy4qko2F11vFW\">Formulário de Unidade</a>.</p>\n<p><strong>1. Qualquer obra, mesmo pequena, exige o Formulário de Unidade</strong>, preenchido e assinado e enviado para o e-mail abaixo (<a href=\"https://hfxassessoria.sharepoint.com/:f:/s/ARQUIVOS/EtIcq6B0Mz1Dr3xylSBd-ysBqFlUuunGlo8bhJuzxVaYhA?e=jdn1RX\" target=\"_blank\" rel=\"noopener\">acessar o formulário</a>).</p>\n<p><strong>2. Só o formulário</strong> (sem responsável técnico): pintura, forro de gesso, revestimento em área entregue sem, marcenaria, espelho, box e ar-condicionado <strong>nos pontos previstos pela Cury</strong>.</p>\n<p><strong>3. Com engenheiro, arquiteto ou técnico</strong> (ART, RRT ou TRT): troca de revestimento, impermeabilização, demolição ou construção de paredes, remoção de portas e janelas, mudanças elétricas, hidráulicas ou de gás, nivelamento de sacada, piso sobre piso e içamento de materiais. Envie: formulário, projeto marcando os elementos estruturais, memorial descritivo por cômodo, ART/RRT/TRT de <strong>projeto</strong> e de <strong>execução</strong> (até 70 m², uma RRT pode cobrir as duas) e cronograma. O campo \"Observações\" da ART/RRT precisa descrever tudo o que será feito, ou o pedido é reprovado.</p>\n<p><strong>Prazo:</strong> 3 dias úteis para a análise. Se for reprovado, mais 2 dias úteis após o reenvio. <strong>Tudo é feito por e-mail</strong>, no endereço exclusivo do Guido Parque: <a href=\"mailto:guidonacoesunidas.obras@hfxassessoria.com.br\"><strong>guidonacoesunidas.obras@hfxassessoria.com.br</strong></a>. Documentos mandados por outros canais, como WhatsApp, não são aceitos nem contam prazo.</p>\n<p><strong>Proibido</strong> (o prédio tem elementos estruturais que não podem ser tocados):</p>\n<ul>\n<li>cortes, rasgos, furos com perfuratriz e nichos em paredes estruturais, lajes, vigas e pilares;</li>\n<li><strong>novos pontos de tomada ou interruptor</strong>, mesmo na mesma linha, e trocar caixinhas <strong>4x2 por 4x4</strong>;</li>\n<li>derivar água ou esgoto das prumadas (shafts) ou misturar os ramais de esgoto;</li>\n<li>mexer na fiação entre o medidor da Enel e o quadro do apartamento;</li>\n<li>nichos na parede da fachada ou na parede de divisa com o vizinho;</li>\n<li>abrir ou usar \"caixão perdido\" (espaço fechado fora da área útil);</li>\n<li>mover ou cobrir sprinklers; detectores só podem ser remanejados no mesmo eixo, com agendamento;</li>\n<li>sobrecarga na laje (banheira, aquário, mezanino) sem aval do projetista estrutural.</li>\n</ul>\n<p><strong>Gás:</strong> mudança no ponto de gás precisa constar na ART/RRT e, no fim, de um <strong>laudo de estanqueidade</strong> de empresa credenciada pela Comgás. O registro by-pass e as grelhas de ventilação não podem ser alterados.</p>\n<p><strong>Durante a obra:</strong> peça antes a <strong>ligação de energia à Enel</strong> (usar a energia da área comum para a obra pode paralisá-la); instale <strong>tela fachadeira</strong>, proteja <strong>ralos</strong> e <strong>corredores</strong> (piso, quinas e paredes até meia altura). A HFX pode entrar na unidade em dias aleatórios para fiscalizar e paralisar a obra se houver irregularidade.</p>\n<p><strong>Dúvidas:</strong> a HFX disponibiliza o WhatsApp do responsável técnico pelo Guido Parque, Junior Bessa (com a assistente de engenharia Caren Silva). O número está no <a href=\"#doc-1OuN2OvUMzCv_qU_Fyc_dEBzkkZecWGO1\">comunicado de obras</a>. O WhatsApp serve só para tirar dúvidas: documentos vão sempre pelo e-mail.</p>\n<p class=\"note\">Atendimento da HFX: segunda a sexta, das 9h às 17h. Ao mandar mensagem, informe condomínio, torre e unidade. A HFX não cuida de ligações de água, luz e gás, chaves, portaria ou garantia da Cury. A cartilha é genérica, para vários prédios; aqui, além dela, valem a Convenção e as regras próprias, como a <a href=\"#faq-fechar-varanda\">proibição de fechar a varanda com vidro</a>. Veja também <a href=\"#faq-o-que-pode-mudar\">o que posso mudar no apartamento</a> e o <a href=\"#faq-horario-obra\">horário de obras</a>.</p>",
+        "a": "<p>As reformas nas unidades são analisadas e fiscalizadas pela <strong>HFX Assessoria</strong>, empresa de engenharia contratada pelo condomínio, seguindo a <strong>NBR 16280</strong>. A OMA publicou em 02/12/2026 a <a href=\"#doc-1dBEPqqbJM41eknlklb7AIZusq2Ta2dGp\">cartilha</a> de obras e o <a href=\"#doc-1Uwlukwx6qaMI7CC7NSWzy4qko2F11vFW\">Formulário de Unidade</a>.</p>\n<p><strong>1. Qualquer obra, mesmo pequena, exige o Formulário de Unidade</strong>, preenchido e assinado e enviado para o e-mail abaixo (<a href=\"https://hfxassessoria.sharepoint.com/:f:/s/ARQUIVOS/EtIcq6B0Mz1Dr3xylSBd-ysBqFlUuunGlo8bhJuzxVaYhA?e=jdn1RX\" target=\"_blank\" rel=\"noopener\">acessar o formulário</a>).</p>\n<p><strong>2. Só o formulário</strong> (sem responsável técnico): pintura, forro de gesso, revestimento em área entregue sem, marcenaria, espelho, box e ar-condicionado <strong>nos pontos previstos pela Cury</strong>.</p>\n<p><strong>3. Com engenheiro, arquiteto ou técnico</strong> (ART, RRT ou TRT): troca de revestimento, impermeabilização, demolição ou construção de paredes, remoção de portas e janelas, mudanças elétricas, hidráulicas ou de gás, nivelamento de sacada, piso sobre piso e içamento de materiais. Envie: formulário, projeto marcando os elementos estruturais, memorial descritivo por cômodo, ART/RRT/TRT de <strong>projeto</strong> e de <strong>execução</strong> (até 70 m², uma RRT pode cobrir as duas) e cronograma. O campo \"Observações\" da ART/RRT precisa descrever tudo o que será feito, ou o pedido é reprovado.</p>\n<p><strong>Prazo:</strong> 3 dias úteis para a análise. Se for reprovado, mais 2 dias úteis após o reenvio. <strong>Tudo é feito por e-mail</strong>, no endereço exclusivo do Guido Parque: <a href=\"mailto:guidonacoesunidas.obras@hfxassessoria.com.br\"><strong>guidonacoesunidas.obras@hfxassessoria.com.br</strong></a>. Documentos mandados por outros canais, como WhatsApp, não são aceitos nem contam prazo.</p>\n<p><strong>Proibido</strong> (o prédio tem elementos estruturais que não podem ser tocados):</p>\n<ul>\n<li>cortes, rasgos, furos com perfuratriz e nichos em paredes estruturais, lajes, vigas e pilares;</li>\n<li><strong>novos pontos de tomada ou interruptor</strong>, mesmo na mesma linha, e trocar caixinhas <strong>4x2 por 4x4</strong>;</li>\n<li>derivar água ou esgoto das prumadas (shafts) ou misturar os ramais de esgoto;</li>\n<li>mexer na fiação entre o medidor da Enel e o quadro do apartamento;</li>\n<li>nichos na parede da fachada ou na parede de divisa com o vizinho;</li>\n<li>abrir ou usar \"caixão perdido\" (espaço fechado fora da área útil);</li>\n<li>mover ou cobrir sprinklers; detectores só podem ser remanejados no mesmo eixo, com agendamento;</li>\n<li>sobrecarga na laje (banheira, aquário, mezanino) sem aval do projetista estrutural.</li>\n</ul>\n<p><strong>Gás:</strong> mudança no ponto de gás precisa constar na ART/RRT e, no fim, de um <strong>laudo de estanqueidade</strong> de empresa credenciada pela Comgás. O registro by-pass e as grelhas de ventilação não podem ser alterados.</p>\n<p><strong>Durante a obra:</strong> peça antes a <strong>ligação de energia à Enel</strong> (usar a energia da área comum para a obra pode paralisá-la); instale <strong>tela fachadeira</strong>, proteja <strong>ralos</strong> e <strong>corredores</strong> (piso, quinas e paredes até meia altura). A HFX pode entrar na unidade em dias aleatórios para fiscalizar e paralisar a obra se houver irregularidade.</p>\n<p><strong>Dúvidas:</strong> a HFX disponibiliza o WhatsApp do responsável técnico pelo Guido Parque, Junior Bessa (com a assistente de engenharia Caren Silva). O número está no <a href=\"#doc-1OuN2OvUMzCv_qU_Fyc_dEBzkkZecWGO1\">comunicado de obras</a>. O WhatsApp serve só para tirar dúvidas: documentos vão sempre pelo e-mail.</p>\n<p class=\"note\">Atendimento da HFX: segunda a sexta, das 9h às 17h. Ao mandar mensagem, informe condomínio, torre e unidade. A HFX não cuida de ligações de água, luz e gás, chaves, portaria ou garantia da Cury. A cartilha é genérica, para vários prédios; aqui, além dela, valem a Convenção e as regras próprias, como a <a href=\"#faq-fechar-varanda\">proibição de fechar a varanda com vidro</a>. Veja também <a href=\"#faq-o-que-pode-mudar\">o que posso mudar no apartamento</a> e o <a href=\"#faq-horario-obra\">horário de obras</a>.</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1vi9kaS_E5v7KjPbnEllaTbIbsEG4TZ2J\">▶ Reformas</a> · <a href=\"#videos\" data-video=\"1cBJ_dnYQIqfbvsWqeexcRBys1_Sbek9z\">▶ Alvenaria estrutural</a></p>",
         "tags": [
             "ART",
             "HFX",
@@ -1410,7 +1425,8 @@
             "piso",
             "reforma",
             "tela fachadeira",
-            "tomada"
+            "tomada",
+            "vídeo"
         ],
         "src": [
             "1OuN2OvUMzCv_qU_Fyc_dEBzkkZecWGO1",
@@ -1419,7 +1435,7 @@
         ],
         "sort": 55,
         "published": 1,
-        "updated_at": "2026-12-02 12:10:00"
+        "updated_at": "2026-12-08 11:10:00"
     },
     {
         "id": "o-que-pode-mudar",
@@ -1507,14 +1523,23 @@
         "cat": "reforma",
         "status": "oficial",
         "q": "Como funciona a garantia? Perco a garantia se reformar?",
-        "a": "<p>Depois de receber as chaves, a <strong>assistência técnica</strong> da sua unidade é pedida pelo <a href=\"https://cliente.cury.net\" target=\"_blank\" rel=\"noopener\">Portal do Cliente Cury</a> (veja os <a href=\"#faq-canais-atendimento-cury\">canais de atendimento</a>). Problemas nas <strong>áreas comuns</strong> são abertos <strong>só pelo síndico</strong>, pelo mesmo portal. Prazos e condições estão na tabela de garantias do <a href=\"#faq-manual-proprietario\">Manual do Proprietário</a>.</p>\n<p>A Cury não se responsabiliza por danos de uso inadequado, desuso prolongado, desgaste natural ou <strong>reformas e alterações no projeto original</strong>, mesmo dentro do prazo. Trocar pisos e azulejos das áreas molhadas, por exemplo, faz perder a garantia da impermeabilização.</p>",
+        "a": "<p>Depois de receber as chaves, a <strong>assistência técnica</strong> da sua unidade é pedida pelo <a href=\"https://cliente.cury.net\" target=\"_blank\" rel=\"noopener\">Portal do Cliente Cury</a> (veja os <a href=\"#faq-canais-atendimento-cury\">canais de atendimento</a>). Problemas nas <strong>áreas comuns</strong> são abertos <strong>só pelo síndico</strong>, pelo mesmo portal. Prazos e condições estão na tabela de garantias do <a href=\"#faq-manual-proprietario\">Manual do Proprietário</a>.</p>\n<p>A Cury não se responsabiliza por danos de uso inadequado, desuso prolongado, desgaste natural ou <strong>reformas e alterações no projeto original</strong>, mesmo dentro do prazo. Trocar pisos e azulejos das áreas molhadas, por exemplo, faz perder a garantia da impermeabilização.</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1sH1bawzXt1-ffqHoinVFNKi1vId2ivJc\">▶ Garantia dos lacres</a> · <a href=\"#videos\" data-video=\"1vi9kaS_E5v7KjPbnEllaTbIbsEG4TZ2J\">▶ Reformas</a></p>\n<p><strong>Principais prazos</strong> (contados do Auto de Conclusão, <strong>22/10/2026</strong>, conforme a norma NBR 15575):</p>\n<table class=\"mini-table\">\n<thead><tr><th>Item</th><th>Prazo</th><th>Até</th></tr></thead>\n<tbody>\n<tr><td>Equipamentos (interfone, elevadores, motobombas), elétrica e hidráulica: equipamentos, fechaduras, forro de gesso, rejuntes, vidros</td><td>1 ano</td><td>22/10/2027</td></tr>\n<tr><td>Esquadrias de alumínio (borrachas, fechos, roldanas), pintura, cerâmica solta ou trincada, contrapiso</td><td>2 anos</td><td>22/10/2028</td></tr>\n<tr><td>Instalação elétrica e hidráulica, estanqueidade de pisos em áreas molhadas e fachadas</td><td>3 anos</td><td>22/10/2029</td></tr>\n<tr><td>Estrutura, paredes, impermeabilização, colunas de água, esgoto e gás, perfis das esquadrias</td><td>5 anos</td><td>22/10/2031</td></tr>\n</tbody>\n</table>\n<p>A tabela completa está no Manual do Proprietário. Se vender o apartamento, os prazos continuam os mesmos para o novo dono.</p>\n<p class=\"note\"><strong>Não remova os lacres</strong> dos flexíveis, sifões e do quadro de luz: tirar os lacres faz perder a garantia. <a href=\"#videos\" data-video=\"1sH1bawzXt1-ffqHoinVFNKi1vId2ivJc\">▶ Garantia dos lacres</a></p>",
         "tags": [
-            "garantia",
+            "1 ano",
+            "5 anos",
+            "NBR 15575",
             "assistência técnica",
+            "auto de conclusão",
             "defeito",
-            "reparo"
+            "garantia",
+            "lacre",
+            "prazo",
+            "prazos",
+            "reparo",
+            "vídeo"
         ],
         "src": [
+            "1WXgvQb49KbF_CE82XplIDoF4f23N3pS1",
             "19KXAnXN_gXi1FUjaUOTszZs0MpOJZoEJ",
             "1ZEqmX5EoU63h1AhsW3dnN7x_QQC3s5CC",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
@@ -1522,14 +1547,44 @@
         ],
         "sort": 58,
         "published": 1,
-        "updated_at": "2026-12-08 10:40:00"
+        "updated_at": "2026-12-08 12:10:00"
+    },
+    {
+        "id": "onde-furar",
+        "cat": "reforma",
+        "status": "oficial",
+        "q": "Onde posso furar as paredes? Como não acertar um cano ou fio?",
+        "a": "<p>Antes de furar, consulte as <a href=\"#doc-1mcjaEW9w5_GN7-EdGdvjdFgJaBLB4Ge9\">plantas de elétrica, gás e hidráulica</a> e o Manual do Proprietário. As regras da Cury:</p>\n<ul>\n<li>Use <strong>limitador de broca</strong> e <strong>não passe de 2 cm</strong> de profundidade.</li>\n<li>Mantenha uma faixa de <strong>20 cm em volta de tomadas e interruptores</strong>, em toda a altura da parede, do piso ao teto.</li>\n<li><strong>Não fure</strong> perto do quadro de luz, nas <strong>prumadas</strong> nem nas áreas em cinza dos esquemas hidráulicos.</li>\n<li><strong>Não fure sancas nem forros de gesso</strong>: eles escondem canos e a exaustão.</li>\n<li>Os canos de uma parede hidráulica (banheiro, cozinha) <strong>também passam pelo outro lado</strong> da mesma parede, no cômodo vizinho. Atenção ao instalar armários.</li>\n<li>Use as medidas das vistas a partir dos pontos aparentes de água, gás, esgoto e registros.</li>\n</ul>\n<p class=\"note\">As paredes são de <strong>alvenaria estrutural</strong>: é proibido abrir vãos, cortes ou rasgos para embutir canos ou fios. Na dúvida, chame um profissional.</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1ZXCzmfib74uzw2DKIo6fsL8Ebg5JuqZ5\">▶ Vistas de hidráulica</a> · <a href=\"#videos\" data-video=\"12NC59vziIufJGI9_uxZdvOFf6Flgx5Xq\">▶ Tubulações hidráulicas</a> · <a href=\"#videos\" data-video=\"1hC6qjWFRbwJ1QLjD0EjfD8iSRNXbo5sA\">▶ Encanamento hidráulico</a> · <a href=\"#videos\" data-video=\"1cBJ_dnYQIqfbvsWqeexcRBys1_Sbek9z\">▶ Alvenaria estrutural</a></p>",
+        "tags": [
+            "furar",
+            "furo",
+            "broca",
+            "parede",
+            "cano",
+            "fio",
+            "tomada",
+            "quadro de luz",
+            "prumada",
+            "planta",
+            "armário",
+            "TV",
+            "suporte",
+            "vídeo"
+        ],
+        "src": [
+            "1mcjaEW9w5_GN7-EdGdvjdFgJaBLB4Ge9",
+            "1WXgvQb49KbF_CE82XplIDoF4f23N3pS1"
+        ],
+        "sort": 59,
+        "published": 1,
+        "updated_at": "2026-12-08 12:10:00"
     },
     {
         "id": "armarios",
         "cat": "reforma",
         "status": "oficial",
         "q": "Tem algum cuidado na instalação de armários planejados?",
-        "a": "<ul>\n<li>Em paredes que dividem com o banheiro ou em paredes externas, coloque uma <strong>placa de isopor de pelo menos 1 cm</strong> atrás do armário, para evitar mofo e umidade.</li>\n<li>Não deixe o marceneiro danificar ou retirar os <strong>sifões e flexíveis</strong> das pias.</li>\n<li>Consulte o Manual do Proprietário para saber onde é seguro furar.</li>\n</ul>",
+        "a": "<ul>\n<li>Em paredes que dividem com o banheiro ou em paredes externas, coloque uma <strong>placa de isopor de pelo menos 1 cm</strong> atrás do armário, para evitar mofo e umidade.</li>\n<li>Não deixe o marceneiro danificar ou retirar os <strong>sifões e flexíveis</strong> das pias.</li>\n<li>Veja <a href=\"#faq-onde-furar\">onde é seguro furar</a> antes de fixar o armário.</li>\n</ul>",
         "tags": [
             "armário",
             "planejado",
@@ -1543,7 +1598,7 @@
         ],
         "sort": 59,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:07"
+        "updated_at": "2026-12-08 12:10:00"
     },
     {
         "id": "isolamento-acustico-piso",
@@ -1607,7 +1662,7 @@
         "cat": "reforma",
         "status": "analise",
         "q": "Posso colocar rede de proteção nas janelas e na varanda?",
-        "a": "<p><strong>Em votação até 07/12, às 12h</strong> (<a href=\"#doc-1_1ST1xe6oOnybIUDOeq_8XPTqMgfvlLy\">enquete da OMA</a>). Com o início das mudanças, a sindicatura propõe um <strong>padrão único</strong> para as redes de proteção nas <strong>janelas e varandas</strong> de todos os apartamentos. A enquete pergunta só a <strong>cor</strong>:</p>\n<ul>\n<li><strong>Branco cristal</strong>; ou</li>\n<li><strong>Preto</strong>.</li>\n</ul>\n<p><strong>Como votar</strong> (até <strong>segunda, 07/12, às 12h</strong>): entre no <a href=\"#faq-portal-oma-winker\">app ou site da OMA (Winker)</a> → <strong>\"Mensagens\"</strong> → abra a enquete → escolha a opção e <strong>registre o voto em cada pergunta</strong>. Vale <strong>um voto por unidade</strong>. O resultado sai em comunicado.</p>\n<p>Outras regras da fachada continuam valendo: é <strong>proibido fechar a varanda com vidro</strong> (norma do Corpo de Bombeiros) e alterar a forma externa da fachada.</p>\n<p class=\"note\">Espere o resultado antes de contratar a instalação, para não ter que trocar a rede depois.</p>",
+        "a": "<p><strong>Em votação até 07/12, às 12h</strong> (<a href=\"#doc-1_1ST1xe6oOnybIUDOeq_8XPTqMgfvlLy\">enquete da OMA</a>). Com o início das mudanças, a sindicatura propõe um <strong>padrão único</strong> para as redes de proteção nas <strong>janelas e varandas</strong> de todos os apartamentos. A enquete pergunta só a <strong>cor</strong>:</p>\n<ul>\n<li><strong>Branco cristal</strong>; ou</li>\n<li><strong>Preto</strong>.</li>\n</ul>\n<p><strong>Como votar</strong> (até <strong>segunda, 07/12, às 12h</strong>): entre no <a href=\"#faq-portal-oma-winker\">app ou site da OMA (Winker)</a> → <strong>\"Mensagens\"</strong> → abra a enquete → escolha a opção e <strong>registre o voto em cada pergunta</strong>. Vale <strong>um voto por unidade</strong>. O resultado sai em comunicado.</p>\n<p>Outras regras da fachada continuam valendo: é <strong>proibido fechar a varanda com vidro</strong> (norma do Corpo de Bombeiros) e alterar a forma externa da fachada.</p>\n<p>O Manual do Proprietário pede o mesmo: telas, grades e fechamentos de <strong>ar-condicionado</strong> devem seguir o padrão aprovado em assembleia e ser instalados por <strong>empresa especializada</strong>, como uma reforma.</p>\n<p class=\"note\">Espere o resultado antes de contratar a instalação, para não ter que trocar a rede depois.</p>",
         "tags": [
             "cor",
             "criança",
@@ -1623,6 +1678,7 @@
             "varanda"
         ],
         "src": [
+            "1WXgvQb49KbF_CE82XplIDoF4f23N3pS1",
             "1_1ST1xe6oOnybIUDOeq_8XPTqMgfvlLy",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73",
@@ -1630,7 +1686,7 @@
         ],
         "sort": 62,
         "published": 1,
-        "updated_at": "2026-12-03 17:40:00"
+        "updated_at": "2026-12-08 12:10:00"
     },
     {
         "id": "administradora",
@@ -2144,39 +2200,41 @@
         "cat": "condominio",
         "status": "oficial",
         "q": "Há cuidados de limpeza e manutenção obrigatórios na unidade?",
-        "a": "<ul>\n<li>Limpe os <strong>ralos pelo menos a cada 6 meses</strong>.</li>\n<li><strong>Não use WAP nem Vaporetto</strong> em pisos e azulejos, porque danificam o rejunte.</li>\n<li>Lave as áreas frias com água e sabão neutro, usando pano úmido, nunca balde ou mangueira.</li>\n<li>Lubrifique as esquadrias de alumínio uma vez por ano.</li>\n<li>Troque os vedantes das torneiras quando necessário.</li>\n</ul>",
+        "a": "<ul>\n<li>Limpe os <strong>ralos pelo menos a cada 6 meses</strong>.</li>\n<li><strong>Não use WAP nem Vaporetto</strong> em pisos e azulejos, porque danificam o rejunte.</li>\n<li>Lave as áreas frias com água e sabão neutro, usando pano úmido, nunca balde ou mangueira.</li>\n<li>Lubrifique as esquadrias de alumínio uma vez por ano.</li>\n<li>Troque os vedantes das torneiras quando necessário.</li>\n</ul>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1zd9HK_N-jyYVRXQw8VH0k8MG8b2Wk46I\">▶ Limpeza das janelas</a> · <a href=\"#videos\" data-video=\"1eapJY24kFT84tLA2ma1dQSZdxCwwgtX7\">▶ Limpeza dos ralos</a> · <a href=\"#videos\" data-video=\"1MjM6dP_O8htfU7ZVeDpzpu2IrFMAYds0\">▶ Passante hidráulica</a></p>",
         "tags": [
+            "WAP",
             "limpeza",
             "manutenção",
             "ralo",
-            "WAP",
+            "rejunte",
             "vaporetto",
-            "rejunte"
+            "vídeo"
         ],
         "src": [
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ"
         ],
         "sort": 80,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:09"
+        "updated_at": "2026-12-08 11:10:00"
     },
     {
         "id": "vazamento-quem-paga",
         "cat": "condominio",
         "status": "oficial",
         "q": "Se houver vazamento ou infiltração, quem paga o conserto?",
-        "a": "<p>Depende de onde está o problema (Convenção, art. 14):</p>\n<ul>\n<li><strong>Dentro da sua unidade:</strong> as instalações internas de água, esgoto, gás, eletricidade e telefone são consertadas <strong>por conta do proprietário</strong>. O mesmo vale para piso, portas, janelas, louças e demais itens do apartamento.</li>\n<li><strong>Nas linhas tronco</strong> (tubulações gerais do prédio): se o estrago <strong>não</strong> foi causado por nenhum morador, o conserto é pago por <strong>todos os condôminos</strong>.</li>\n<li>Se ficar provado que um morador causou o estrago na linha tronco, ainda que indiretamente, <strong>ele paga</strong>.</li>\n</ul>\n<p>Pela Convenção (art. 7º), quem tiver defeito na própria unidade também deve <strong>reparar ou indenizar os danos causados aos vizinhos</strong>.</p>\n<p class=\"note\">Enquanto o imóvel estiver na <strong>garantia</strong>, defeitos de construção devem ser comunicados à <strong>assistência técnica da Cury</strong>. Os prazos estão no Manual do Proprietário.</p>",
+        "a": "<p>Depende de onde está o problema (Convenção, art. 14):</p>\n<ul>\n<li><strong>Dentro da sua unidade:</strong> as instalações internas de água, esgoto, gás, eletricidade e telefone são consertadas <strong>por conta do proprietário</strong>. O mesmo vale para piso, portas, janelas, louças e demais itens do apartamento.</li>\n<li><strong>Nas linhas tronco</strong> (tubulações gerais do prédio): se o estrago <strong>não</strong> foi causado por nenhum morador, o conserto é pago por <strong>todos os condôminos</strong>.</li>\n<li>Se ficar provado que um morador causou o estrago na linha tronco, ainda que indiretamente, <strong>ele paga</strong>.</li>\n</ul>\n<p>Pela Convenção (art. 7º), quem tiver defeito na própria unidade também deve <strong>reparar ou indenizar os danos causados aos vizinhos</strong>.</p>\n<p class=\"note\">Enquanto o imóvel estiver na <strong>garantia</strong>, defeitos de construção devem ser comunicados à <strong>assistência técnica da Cury</strong>. Os prazos estão no Manual do Proprietário.</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1MjM6dP_O8htfU7ZVeDpzpu2IrFMAYds0\">▶ Passante hidráulica</a> · <a href=\"#videos\" data-video=\"1eapJY24kFT84tLA2ma1dQSZdxCwwgtX7\">▶ Limpeza dos ralos</a></p>",
         "tags": [
-            "vazamento",
-            "infiltração",
             "cano",
-            "tubulação",
-            "vizinho",
-            "prumada",
-            "linha tronco",
             "conserto",
+            "infiltração",
+            "linha tronco",
+            "prumada",
             "quem paga",
-            "umidade"
+            "tubulação",
+            "umidade",
+            "vazamento",
+            "vizinho",
+            "vídeo"
         ],
         "src": [
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
@@ -2184,7 +2242,7 @@
         ],
         "sort": 81,
         "published": 1,
-        "updated_at": "2026-11-13 23:17:59"
+        "updated_at": "2026-12-08 11:10:00"
     },
     {
         "id": "repintura-fachada",
