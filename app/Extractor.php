@@ -14,6 +14,9 @@ final class Extractor
         'application/vnd.google-apps.spreadsheet',
         'text/plain',
         'text/csv',
+        // Imagens: comunicados enviados como foto/print (OCR com Tesseract)
+        'image/jpeg',
+        'image/png',
     ];
 
     public function __construct(private Drive $drive, private int $maxMb = 40)
@@ -45,6 +48,10 @@ final class Extractor
 
                 case 'application/pdf':
                     return $this->withDownload($file, fn ($path) => $this->pdf($path));
+
+                case 'image/jpeg':
+                case 'image/png':
+                    return $this->withDownload($file, fn ($path) => $this->image($path));
             }
             return ['status' => 'skipped', 'text' => '', 'error' => null];
         } catch (Throwable $e) {
@@ -208,6 +215,16 @@ final class Extractor
             . ($ocrAll ? ' --ocr-pagina-inteira' : '') . ' 2>/dev/null';
         $md = Text::clean((string) @shell_exec($cmd));
         return preg_match_all('/\p{L}/u', $md) >= 200 ? $md : null;
+    }
+
+    /** Imagem: OCR direto com o Tesseract. Sem Tesseract (servidor local), fica como "não lido". */
+    private function image(string $path): array
+    {
+        if (!function_exists('shell_exec') || PHP_OS_FAMILY === 'Windows' || trim((string) @shell_exec('command -v tesseract')) === '') {
+            return ['status' => 'skipped', 'text' => '', 'error' => 'Tesseract indisponível'];
+        }
+        $text = (string) @shell_exec('tesseract ' . escapeshellarg($path) . ' - -l por 2>/dev/null');
+        return ['status' => 'ok', 'text' => Text::clean($text), 'error' => null];
     }
 
     /** OCR com pdftoppm + tesseract (instalados no GitHub Actions). Null se indisponível. */

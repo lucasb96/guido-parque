@@ -82,6 +82,11 @@ final class Store
         }
         self::writeJson("$dir/docs.json", $docs);
 
+        // O repositório é público: o texto de documento marcado como NÃO público não fica no Git
+        foreach ($docs as $id => $d) {
+            if ($d['is_public'] === 0) @unlink("$dir/texts/" . basename((string) $id) . '.txt');
+        }
+
         $settings = [];
         foreach (self::STATE_SETTINGS as $k) {
             $v = setting($k);

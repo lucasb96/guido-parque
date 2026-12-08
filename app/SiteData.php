@@ -120,7 +120,8 @@ final class SiteData
         $pdo = db();
         $docs = [];
         $pos = [];
-        foreach ($pdo->query("SELECT * FROM docs WHERE removed = 0 AND is_public = 1 AND duplicate_of IS NULL
+        // Fotos ficam fora da busca: o texto lido nelas pode ter dados pessoais e não há página para abrir
+        foreach ($pdo->query("SELECT * FROM docs WHERE removed = 0 AND is_public = 1 AND duplicate_of IS NULL AND mime NOT LIKE 'image/%'
                               AND review_status <> 'ignored' AND text_status IN ('ok', 'manual') ORDER BY title, name") as $d) {
             $pos[$d['id']] = count($docs);
             $docs[] = [
