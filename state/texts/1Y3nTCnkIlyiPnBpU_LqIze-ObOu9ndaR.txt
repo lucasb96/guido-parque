@@ -1,0 +1,51 @@
+## Tabela de Garantias - Guido Parque Nações Unidas (Cury)
+
+Unidade: Torre 1 · Apto Final 08 Data inicial (Auto de Conclusão): 22/10/2026
+
+Prazos de garantia contratual recomendados pela norma ABNT NBR 15575, com validade a partir da data do Auto de Conclusão do Imóvel. A tabela contém os principais itens das unidades autônomas e das áreas comuns e pode conter itens que não fazem parte deste empreendimento.
+
+| Sistema / componente | Garantia | Prazo | Vigente até |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|---------|---------------|
+| Fundações, estrutura principal, estruturas periféricas, contenções e arrimos | Segurança e estabilidade global. Estanqueidade de fundações e contenções | 5 anos | 22/10/2031 |
+| Paredes de vedação, estruturas auxiliares, de cobertura, das escadarias internas/externas, guarda-corpos, muros de divisa e telhados | Segurança e integridade | 5 anos | 22/10/2031 |
+| Equipamentos industrializados (aquecedores de passagem ou acumulação, motobombas, filtros, interfone, automação de portões, elevadores e outros), sistemas de dados e voz, telefonia, vídeo e televisão | Instalação e equipamentos | 1 ano | 22/10/2027 |
+| Sistema de proteção contra descargas atmosféricas, sistema de combate a incêndio, pressurização das escadas, iluminação de emergência, sistema de segurança patrimonial | Instalação e equipamentos | 1 ano | 22/10/2027 |
+| Porta corta-fogo | Dobradiças e molas | 1 ano | 22/10/2027 |
+| Porta corta-fogo | Integridade de portas e batentes | 5 anos | 22/10/2031 |
+| Instalações elétricas: tomadas, interruptores, disjuntores, fios, cabos, eletrodutos, caixas e quadros | Equipamentos | 1 ano | 22/10/2027 |
+| Instalações elétricas: tomadas, interruptores, disjuntores, fios, cabos, eletrodutos, caixas e quadros | Instalação | 3 anos | 22/10/2029 |
+| Instalações hidráulicas e gás: colunas de água fria e quente, tubos de queda de esgoto, colunas de gás | Integridade e estanqueidade | 5 anos | 22/10/2031 |
+| Instalações hidráulicas e gás: coletores, ramais, louças, caixas de descarga, | Equipamentos | 1 ano | 22/10/2027 |
+| bancadas, metais sanitários, sifões, ligações flexíveis, válvulas, registros, ralos, tanques | Instalação | 3 anos | 22/10/2029 |
+| Impermeabilização | Estanqueidade | 5 anos | 22/10/2031 |
+| Esquadrias de madeira | Empenamento, descolamento, fixação | 1 ano | 22/10/2027 |
+| Esquadrias de aço | Fixação, oxidação | 1 ano | 22/10/2027 |
+| | Partes móveis (inclusive recolhedores de palhetas, motores e conjuntos elétricos de acionamento) | 1 ano | 22/10/2027 |
+| Esquadrias de alumínio e de PVC | Borrachas, escovas, articulações, fechos e roldanas | 2 anos | 22/10/2028 |
+| Esquadrias de alumínio e de PVC | Perfis de alumínio, fixadores e revestimentos em painel de alumínio | 5 anos | 22/10/2031 |
+| Fechaduras e ferragens em geral | Funcionamento e acabamento | 1 ano | 22/10/2027 |
+| Fechaduras e ferragens em geral | Fissuras | 2 anos | 22/10/2028 |
+| Revestimentos de paredes, pisos e tetos internos e externos em argamassa/gesso liso/componentes de gesso para drywall | Estanqueidade de fachadas e pisos em áreas molhadas | 3 anos | 22/10/2029 |
+| Revestimentos de paredes, pisos e tetos internos e externos em argamassa/gesso liso/componentes de gesso para drywall | Má aderência do revestimento e dos componentes do sistema | 5 anos | 22/10/2031 |
+| Revestimentos de paredes, pisos e tetos em | Revestimentos soltos, gretados, desgaste excessivo | 2 anos | 22/10/2028 |
+| azulejo/cerâmica/pastilhas | Estanqueidade de fachadas e pisos em áreas molhadas | 3 anos | 22/10/2029 |
+
+| Sistema / componente | Garantia | Prazo | Vigente até |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|---------|---------------|
+| Revestimentos de paredes, pisos e teto em pedras naturais (mármore, granito e outros) | Revestimentos soltos, gretados, desgaste excessivo | 2 anos | 22/10/2028 |
+| Revestimentos de paredes, pisos e teto em pedras naturais (mármore, granito e outros) | Estanqueidade de fachadas e pisos em áreas molhadas | 3 anos | 22/10/2029 |
+| Pisos de madeira - tacos, assoalhos e decks | Empenamento, trincas na madeira e destacamento | 1 ano | 22/10/2027 |
+| Piso cimentado, piso acabado em concreto, contrapiso | Destacamentos, fissuras, desgaste excessivo | 2 anos | 22/10/2028 |
+| Piso cimentado, piso acabado em concreto, contrapiso | Estanqueidade de pisos em áreas molhadas | 3 anos | 22/10/2029 |
+| Revestimentos especiais (fórmica, plásticos, têxteis, pisos elevados, materiais compostos de alumínio) | Aderência | 2 anos | 22/10/2028 |
+| Forros de gesso | Fissuras por acomodação dos elementos estruturais e de vedação | 1 ano | 22/10/2027 |
+| Forros de madeira | Empenamento, trincas na madeira e destacamento | 1 ano | 22/10/2027 |
+| Pintura/verniz (interna/externa) | Empolamento, descascamento, esfarelamento, alteração de cor ou deterioração de acabamento | 2 anos | 22/10/2028 |
+| Selantes, componentes de juntas e rejuntamentos | Aderência | 1 ano | 22/10/2027 |
+| Vidros | Fixação | 1 ano | 22/10/2027 |
+
+Nota 1: Recomenda-se que quaisquer falhas perceptíveis visualmente, como riscos, lascas, trincas em vidros etc., sejam explicitadas no momento da vistoria de entrega.
+
+Nota 2: No caso de cessão ou transferência da unidade, os prazos de garantia aqui estipulados permanecerão os mesmos.
+
+Fonte: Manual do Proprietário (manual1.com.br) - Prazos de Garantias. Extraído em 08/12/2026; todas as garantias estavam vigentes nesta data.
