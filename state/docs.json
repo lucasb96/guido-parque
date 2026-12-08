@@ -422,8 +422,8 @@
     "19KXAnXN_gXi1FUjaUOTszZs0MpOJZoEJ": {
         "id": "19KXAnXN_gXi1FUjaUOTszZs0MpOJZoEJ",
         "name": "Guia Prático Cury.pdf",
-        "title": null,
-        "description": null,
+        "title": "Guia prático da Cury (pós-chaves)",
+        "description": "Orientações da Cury para depois das chaves: água, luz, gás, assistência técnica, síndico e administradora. Não público: contém o telefone pessoal do síndico.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -433,12 +433,12 @@
         "first_seen": "2026-12-08 10:26:22",
         "text_status": "ok",
         "char_count": 3449,
-        "review_status": "new",
-        "is_public": 1,
+        "review_status": "reviewed",
+        "is_public": 0,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Cury",
+        "doc_date": "08/12/2026"
     },
     "19rzQ7OIBZNEWXQFXNT26-ZAF4lDAJ34W": {
         "id": "19rzQ7OIBZNEWXQFXNT26-ZAF4lDAJ34W",
@@ -1325,8 +1325,8 @@
     "1ZEqmX5EoU63h1AhsW3dnN7x_QQC3s5CC": {
         "id": "1ZEqmX5EoU63h1AhsW3dnN7x_QQC3s5CC",
         "name": "Recebimento do Link do Manual do Proprietário - Guido Parque Nações Unidas_Redacted.pdf",
-        "title": null,
-        "description": null,
+        "title": "E-mail da Cury: link do Manual do Proprietário",
+        "description": "Link do manual digital e termo de ciência (estrutura, impermeabilização, instalações, garantia). Não público: contém links de rastreamento pessoais do e-mail.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1336,12 +1336,12 @@
         "first_seen": "2026-12-08 10:26:22",
         "text_status": "ok",
         "char_count": 5211,
-        "review_status": "new",
-        "is_public": 1,
+        "review_status": "reviewed",
+        "is_public": 0,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Cury",
+        "doc_date": "08/12/2026"
     },
     "1ZVPoQ8Ycf6vuPCwARdNz9E_v_mn49OpY": {
         "id": "1ZVPoQ8Ycf6vuPCwARdNz9E_v_mn49OpY",
