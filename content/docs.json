@@ -159,6 +159,14 @@
         "is_public": 1,
         "review_status": "reviewed"
     },
+    "19KXAnXN_gXi1FUjaUOTszZs0MpOJZoEJ": {
+        "title": "Guia prático da Cury (pós-chaves)",
+        "description": "Orientações da Cury para depois das chaves: água, luz, gás, assistência técnica, síndico e administradora. Não público: contém o telefone pessoal do síndico.",
+        "doc_type": "Cury",
+        "doc_date": "08/12/2026",
+        "is_public": 0,
+        "review_status": "reviewed"
+    },
     "19rzQ7OIBZNEWXQFXNT26-ZAF4lDAJ34W": {
         "title": "Comunicado: início da AGI e candidaturas",
         "description": "Como se candidatar a subsíndico ou Conselho até 26/11, às 17h.",
@@ -493,6 +501,14 @@
         "doc_type": "Oficial",
         "doc_date": "11/2026",
         "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1ZEqmX5EoU63h1AhsW3dnN7x_QQC3s5CC": {
+        "title": "E-mail da Cury: link do Manual do Proprietário",
+        "description": "Link do manual digital e termo de ciência (estrutura, impermeabilização, instalações, garantia). Não público: contém links de rastreamento pessoais do e-mail.",
+        "doc_type": "Cury",
+        "doc_date": "08/12/2026",
+        "is_public": 0,
         "review_status": "reviewed"
     },
     "1ZVPoQ8Ycf6vuPCwARdNz9E_v_mn49OpY": {

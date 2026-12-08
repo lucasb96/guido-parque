@@ -1780,6 +1780,12 @@
     "announcements": [
         {
             "date": "08/12/2026",
+            "title": "Manual do Proprietário já está on-line",
+            "text": "A Cury liberou o manual digital da sua unidade. Use o código que veio no e-mail da Cury.",
+            "link": "#faq-manual-proprietario"
+        },
+        {
+            "date": "08/12/2026",
             "title": "Gás: peça a ativação do medidor à Comgás",
             "text": "O medidor já está instalado, mas só funciona depois que o morador pede a ativação e a troca de titularidade. Só com o termo de posse.",
             "link": "#faq-gas-individual"

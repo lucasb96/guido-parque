@@ -334,7 +334,7 @@
         "cat": "entrega",
         "status": "oficial",
         "q": "Recebi as chaves. O que preciso fazer antes de me mudar?",
-        "a": "<ol>\n<li><strong>Agendar a mudança</strong> com a administradora do condomínio. A Convenção proíbe mudanças sem aviso prévio com data e hora.</li>\n<li><strong>Pedir a ligação de energia</strong> à Enel, com o termo de posse em mãos (<a href=\"#faq-energia\">passo a passo e nota de liberação</a>).</li>\n<li><strong>Pedir a ligação do gás</strong> à Comgás (<a href=\"#faq-gas-individual\">veja como</a>).</li>\n<li>Se for reformar, mesmo que só pintura ou marcenaria, enviar o <strong>Formulário de Unidade</strong> à HFX Assessoria e aguardar a aprovação (<a href=\"#faq-reforma-hfx\">veja como</a>).</li>\n<li>Ler o <strong>Manual do Proprietário</strong>, entregue junto com as chaves, antes de furar paredes.</li>\n</ol>",
+        "a": "<ol>\n<li><strong>Agendar a mudança</strong> com a administradora do condomínio. A Convenção proíbe mudanças sem aviso prévio com data e hora.</li>\n<li><strong>Pedir a ligação de energia</strong> à Enel, com o termo de posse em mãos (<a href=\"#faq-energia\">passo a passo e nota de liberação</a>).</li>\n<li><strong>Pedir a ligação do gás</strong> à Comgás (<a href=\"#faq-gas-individual\">veja como</a>).</li>\n<li>Se for reformar, mesmo que só pintura ou marcenaria, enviar o <strong>Formulário de Unidade</strong> à HFX Assessoria e aguardar a aprovação (<a href=\"#faq-reforma-hfx\">veja como</a>).</li>\n<li><strong>Água:</strong> já está ligada; basta abrir o registro geral do apartamento. Se não sair água, peça ao zelador ou ao síndico para abrir o registro geral da torre.</li>\n<li>Ler o <a href=\"#faq-manual-proprietario\"><strong>Manual do Proprietário</strong></a> (já disponível on-line) antes de furar paredes.</li>\n</ol>",
         "tags": [
             "mudança",
             "mudar",
@@ -347,11 +347,12 @@
         "src": [
             "1pVytJJTAJPQvAyLSw5KOB1kB4phxLp7o",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
-            "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ"
+            "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
+            "19KXAnXN_gXi1FUjaUOTszZs0MpOJZoEJ"
         ],
         "sort": 9,
         "published": 1,
-        "updated_at": "2026-12-02 15:10:00"
+        "updated_at": "2026-12-08 10:40:00"
     },
     {
         "id": "kit-proprietario",
@@ -377,21 +378,28 @@
         "id": "manual-proprietario",
         "cat": "entrega",
         "status": "oficial",
-        "q": "O que tem no Manual do Proprietário?",
-        "a": "<p>O manual é entregue com as chaves. Ele traz a estrutura da unidade, as instalações elétricas e hidráulicas, a <strong>localização das tubulações</strong>, os <strong>pontos seguros para furar</strong>, as garantias, os prazos de assistência técnica e as manutenções necessárias. Também será entregue o Manual do Síndico.</p>\n<p>⚠️ Consulte o manual <strong>antes de furar paredes</strong> ou começar qualquer reforma.</p>",
+        "q": "Onde acesso o Manual do Proprietário? O que tem nele?",
+        "a": "<p><strong>Já está disponível on-line</strong> (e-mail da Cury de 08/12/2026, enviado depois das vistorias das áreas comuns pelo síndico): <a href=\"https://manual1.com.br/manuais/lot3/Cury/GuidoNacoesUnidas/\" target=\"_blank\" rel=\"noopener\"><strong>acessar o Manual do Proprietário</strong></a>. Escolha os dados da sua unidade e digite o <strong>código</strong> que veio no seu e-mail da Cury (assunto \"Recebimento do Link do Manual do Proprietário\").</p>\n<p>O manual traz a estrutura da unidade, as instalações elétricas e hidráulicas, a <strong>localização das tubulações</strong>, os <strong>pontos seguros para furar</strong>, a <strong>tabela de garantias</strong>, os prazos de assistência técnica e as manutenções necessárias. Também há o Manual do Síndico, para as áreas comuns.</p>\n<p><strong>Pontos que a Cury pede para você estar ciente</strong> (termo de ciência do e-mail):</p>\n<ul>\n<li><strong>Alvenaria estrutural:</strong> nunca remova ou modifique paredes, nem abra vãos, cortes ou rasgos para tubos e fios.</li>\n<li><strong>Box do banheiro:</strong> fixe nas paredes, conforme os desenhos do manual; <strong>não fure piso nem rodapé</strong> (estraga a impermeabilização). Não jogue baldes de água no piso.</li>\n<li><strong>Trocar pisos e azulejos</strong> da cozinha, área de serviço ou banheiro faz <strong>perder a garantia da impermeabilização</strong>.</li>\n<li><strong>Elétrica:</strong> proibido criar novas tomadas, inclusive dentro do box para chuveiro elétrico.</li>\n<li><strong>Hidráulica e gás:</strong> proibido embutir tubos na parede; o gás fica aparente. O <strong>aquecedor a gás</strong> deve ser instalado por empresa qualificada, para o tipo de gás do prédio, e <strong>sempre com o duto até a chaminé</strong>.</li>\n<li>Ao <strong>vender ou alugar</strong>, entregue o manual e o termo ao novo morador.</li>\n</ul>\n<p>⚠️ Consulte o manual <strong>antes de furar paredes</strong> ou começar qualquer reforma (veja também <a href=\"#faq-reforma-hfx\">como aprovar uma reforma</a>).</p>",
         "tags": [
-            "manual",
-            "garantia",
+            "aquecedor",
+            "box",
+            "código",
             "furar",
+            "garantia",
+            "impermeabilização",
+            "link",
+            "manual",
+            "manual do proprietário",
             "tubulação"
         ],
         "src": [
+            "1ZEqmX5EoU63h1AhsW3dnN7x_QQC3s5CC",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73"
         ],
         "sort": 11,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:02"
+        "updated_at": "2026-12-08 10:40:00"
     },
     {
         "id": "mudanca-regras",
@@ -1168,7 +1176,7 @@
         "cat": "instalacoes",
         "status": "oficial",
         "q": "O gás é individualizado? Como ativo o gás no meu nome?",
-        "a": "<p><strong>Sim.</strong> Cada apartamento tem o seu <strong>medidor inteligente</strong> da Comgás, já instalado. Mas o gás <strong>só funciona depois que você pede a ativação</strong> (<a href=\"#doc-1alBfeSYPdIfY9rEeIyO2UdcZJBf5AzMh\">comunicado da OMA de 08/12/2026</a>).</p>\n<p><strong>O que pedir à Comgás</strong> (obrigatório, feito pelo próprio morador ou responsável pela unidade):</p>\n<ol>\n<li><strong>ativação do medidor</strong>;</li>\n<li><strong>troca de titularidade</strong> para o seu nome.</li>\n</ol>\n<p><strong>Quem pode pedir:</strong> só quem <strong>já retirou as chaves</strong> e tem o <strong>termo de posse</strong> da Cury. Quem ainda espera vistoria, remarcação ou entrega das chaves deve aguardar. Até a ativação <strong>não há cobrança de consumo mínimo</strong>, mas também não dá para usar o gás.</p>\n<p><strong>Tenha em mãos:</strong> CPF e RG do titular (ou CNPJ/IE, se for empresa) e, de preferência, o contrato de compra.</p>\n<p><strong>Canais:</strong></p>\n<ul>\n<li><strong>Telefone:</strong> 0800 011 0197 (opção 3; o atendimento continua pelo WhatsApp);</li>\n<li><strong>Site e chat:</strong> <a href=\"https://virtual.comgas.com.br/\" target=\"_blank\" rel=\"noopener\">virtual.comgas.com.br</a> → <strong>Ligar/religar o gás</strong> → <strong>Vamos lá</strong> → <strong>Quero fazer uma solicitação</strong> → <strong>Sim, eu estou com os documentos</strong>.</li>\n</ul>\n<p><strong>Endereço para informar:</strong> Av. Guido Caloi, <strong>nº 2131</strong>, CEP <strong>05802-140</strong>; depois escolha <strong>o seu apartamento</strong> na lista, escolha <strong>Pessoa Física</strong> e preencha nome (sem acentos), CPF, RG e e-mail.</p>\n<p><strong>Não precisa estar presente:</strong> a ativação é feita na área comum e o <strong>zelador acompanha</strong> a Comgás para abrir os shafts. Por isso só acontece de <strong>segunda a sexta, das 8h às 17h</strong>, e aos <strong>sábados, das 8h às 12h</strong>.</p>\n<p class=\"note\"><strong>Atenção:</strong> as imagens do guia da Comgás enviado antes pelo síndico usam um endereço de <strong>exemplo</strong> (R. Amador Bueno, 432, CEP 11013-152), que <strong>não é o do Guido Parque</strong>. Se o seu apartamento não aparecer na lista, toque em \"Não achei meu apto/bloco\" ou peça pelo 0800. Veja também a <a href=\"#faq-energia\">ligação de energia</a>, que segue as mesmas regras.</p>",
+        "a": "<p><strong>Sim.</strong> Cada apartamento tem o seu <strong>medidor inteligente</strong> da Comgás, já instalado. Mas o gás <strong>só funciona depois que você pede a ativação</strong> (<a href=\"#doc-1alBfeSYPdIfY9rEeIyO2UdcZJBf5AzMh\">comunicado da OMA de 08/12/2026</a>).</p>\n<p class=\"note\">O guia prático da Cury diz que \"basta abrir o registro\", mas a OMA confirmou depois com a Comgás que é preciso pedir a ativação. Vale o comunicado da OMA.</p>\n<p><strong>O que pedir à Comgás</strong> (obrigatório, feito pelo próprio morador ou responsável pela unidade):</p>\n<ol>\n<li><strong>ativação do medidor</strong>;</li>\n<li><strong>troca de titularidade</strong> para o seu nome.</li>\n</ol>\n<p><strong>Quem pode pedir:</strong> só quem <strong>já retirou as chaves</strong> e tem o <strong>termo de posse</strong> da Cury. Quem ainda espera vistoria, remarcação ou entrega das chaves deve aguardar. Até a ativação <strong>não há cobrança de consumo mínimo</strong>, mas também não dá para usar o gás.</p>\n<p><strong>Tenha em mãos:</strong> CPF e RG do titular (ou CNPJ/IE, se for empresa) e, de preferência, o contrato de compra.</p>\n<p><strong>Canais:</strong></p>\n<ul>\n<li><strong>Telefone:</strong> 0800 011 0197 (opção 3; o atendimento continua pelo WhatsApp);</li>\n<li><strong>Site e chat:</strong> <a href=\"https://virtual.comgas.com.br/\" target=\"_blank\" rel=\"noopener\">virtual.comgas.com.br</a> → <strong>Ligar/religar o gás</strong> → <strong>Vamos lá</strong> → <strong>Quero fazer uma solicitação</strong> → <strong>Sim, eu estou com os documentos</strong>.</li>\n</ul>\n<p><strong>Endereço para informar:</strong> Av. Guido Caloi, <strong>nº 2131</strong>, CEP <strong>05802-140</strong>; depois escolha <strong>o seu apartamento</strong> na lista, escolha <strong>Pessoa Física</strong> e preencha nome (sem acentos), CPF, RG e e-mail.</p>\n<p><strong>Não precisa estar presente:</strong> a ativação é feita na área comum e o <strong>zelador acompanha</strong> a Comgás para abrir os shafts. Por isso só acontece de <strong>segunda a sexta, das 8h às 17h</strong>, e aos <strong>sábados, das 8h às 12h</strong>.</p>\n<p class=\"note\"><strong>Atenção:</strong> as imagens do guia da Comgás enviado antes pelo síndico usam um endereço de <strong>exemplo</strong> (R. Amador Bueno, 432, CEP 11013-152), que <strong>não é o do Guido Parque</strong>. Se o seu apartamento não aparecer na lista, toque em \"Não achei meu apto/bloco\" ou peça pelo 0800. Veja também a <a href=\"#faq-energia\">ligação de energia</a>, que segue as mesmas regras.</p>",
         "tags": [
             "0800",
             "Comgás",
@@ -1194,7 +1202,7 @@
         ],
         "sort": 47,
         "published": 1,
-        "updated_at": "2026-12-08 09:30:00"
+        "updated_at": "2026-12-08 10:40:00"
     },
     {
         "id": "energia",
@@ -1228,7 +1236,7 @@
         "cat": "instalacoes",
         "status": "pendente",
         "q": "A água é individualizada?",
-        "a": "<p>O Memorial diz que será entregue <strong>\"previsão para medição individualizada\"</strong> de água. A individualização em si, com hidrômetros por unidade, ainda <strong>não foi confirmada</strong> e segue entre as perguntas pendentes.</p>",
+        "a": "<p>O Memorial diz que será entregue <strong>\"previsão para medição individualizada\"</strong> de água. A individualização em si, com hidrômetros por unidade, ainda <strong>não foi confirmada</strong> e segue entre as perguntas pendentes.</p>\n<p><strong>Fornecimento:</strong> a ligação definitiva de água já foi feita (guia prático da Cury, 08/12/2026). Basta abrir o <strong>registro geral</strong> do apartamento; se não sair água, peça ao zelador ou ao síndico para abrir o registro geral da sua torre.</p>",
         "tags": [
             "água",
             "hidrômetro",
@@ -1238,11 +1246,12 @@
         ],
         "src": [
             "1haD54wduRBM79dAGbeU9NN4ueh524H73",
-            "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa"
+            "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
+            "19KXAnXN_gXi1FUjaUOTszZs0MpOJZoEJ"
         ],
         "sort": 49,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:06"
+        "updated_at": "2026-12-08 10:40:00"
     },
     {
         "id": "ar-condicionado",
@@ -1498,7 +1507,7 @@
         "cat": "reforma",
         "status": "oficial",
         "q": "Como funciona a garantia? Perco a garantia se reformar?",
-        "a": "<p>A assistência técnica é pedida pelos <strong>canais de atendimento da Cury</strong>. Prazos e condições estão no Manual do Proprietário.</p>\n<p>Mudanças feitas pelo proprietário podem fazer <strong>perder a garantia</strong> do sistema ou do local modificado, principalmente quando a intervenção tem relação com o problema.</p>",
+        "a": "<p>Depois de receber as chaves, a <strong>assistência técnica</strong> da sua unidade é pedida pelo <a href=\"https://cliente.cury.net\" target=\"_blank\" rel=\"noopener\">Portal do Cliente Cury</a> (veja os <a href=\"#faq-canais-atendimento-cury\">canais de atendimento</a>). Problemas nas <strong>áreas comuns</strong> são abertos <strong>só pelo síndico</strong>, pelo mesmo portal. Prazos e condições estão na tabela de garantias do <a href=\"#faq-manual-proprietario\">Manual do Proprietário</a>.</p>\n<p>A Cury não se responsabiliza por danos de uso inadequado, desuso prolongado, desgaste natural ou <strong>reformas e alterações no projeto original</strong>, mesmo dentro do prazo. Trocar pisos e azulejos das áreas molhadas, por exemplo, faz perder a garantia da impermeabilização.</p>",
         "tags": [
             "garantia",
             "assistência técnica",
@@ -1506,12 +1515,14 @@
             "reparo"
         ],
         "src": [
+            "19KXAnXN_gXi1FUjaUOTszZs0MpOJZoEJ",
+            "1ZEqmX5EoU63h1AhsW3dnN7x_QQC3s5CC",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
             "1B9U8its5hlKiCQlRrlo_yhVlIlZyBf2u"
         ],
         "sort": 58,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:07"
+        "updated_at": "2026-12-08 10:40:00"
     },
     {
         "id": "armarios",
