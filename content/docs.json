@@ -791,6 +791,14 @@
         "is_public": 1,
         "review_status": "reviewed"
     },
+    "1lqQQttArEKgGQpYoRU4YjJW4FWEDsykG": {
+        "title": "Resultado da enquete: operadoras de internet",
+        "description": "Giga Sul (37,42%) e Futel Telecom (19,21%) foram as mais votadas, entre 302 votos.",
+        "doc_type": "Administradora",
+        "doc_date": "08/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
     "1mcjaEW9w5_GN7-EdGdvjdFgJaBLB4Ge9": {
         "title": "Plantas da unidade-tipo: elétrica, gás e hidráulica",
         "description": "Plantas de elétrica, gás, prumadas e exaustão e esquemas hidráulicos (banho, cozinha e área de serviço), com as áreas onde não se deve furar.",
@@ -908,6 +916,14 @@
         "description": null,
         "doc_type": "",
         "doc_date": "",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1rlHhf7_U-yNj5AFEPDlmfid9ogOBB0xb": {
+        "title": "Resultado da enquete: fechaduras, olho mágico, chave tetra e redes de proteção",
+        "description": "Aprovados: fechadura eletrônica preta, branca ou prata na posição da maçaneta; olho mágico e chave tetra sem câmera; rede de proteção branco cristal.",
+        "doc_type": "Administradora",
+        "doc_date": "08/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
     },
