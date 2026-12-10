@@ -408,7 +408,7 @@
         "cat": "entrega",
         "status": "oficial",
         "q": "Como faço a mudança? Preciso agendar?",
-        "a": "<p><strong>Sim, é obrigatório agendar.</strong></p>\n<ul>\n<li>Depois de receber as chaves, agende a mudança com a <strong>administradora do condomínio</strong>, seguindo as regras do condomínio (resposta oficial da Cury).</li>\n<li>A Convenção <strong>proíbe mudanças sem aviso prévio</strong> à administração, com <strong>data e hora</strong> marcadas para a entrada ou saída de móveis.</li>\n<li>Móveis e volumes grandes no <strong>elevador ou na escada</strong> devem passar com o acompanhamento do zelador ou de alguém designado pela administração.</li>\n<li>Não é permitido deixar móveis nem objetos nas <strong>áreas comuns</strong>, nem temporariamente.</li>\n</ul>\n<p class=\"note\">Os horários e dias permitidos para mudança ainda serão definidos no <strong>Regulamento Interno</strong>. Como muitos moradores vão se mudar ao mesmo tempo, agende com antecedência.</p>\n<p><strong>Dicas do Manual do Proprietário:</strong> planeje o transporte pelas medidas das portas e pela capacidade do elevador; use <strong>capa de proteção na cabine</strong> do elevador; respeite o limite de carga das lajes ao posicionar móveis pesados; e comunique ao condomínio qualquer mudança ou reforma.</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1K77FJn5iBuzQ5Ac4v6ZzTV5DvyeunR1b\">▶ Mudanças</a></p>",
+        "a": "<p><strong>Sim, é obrigatório agendar.</strong></p>\n<ul>\n<li>Depois de receber as chaves, agende a mudança com a <strong>administradora do condomínio</strong>, seguindo as regras do condomínio (resposta oficial da Cury).</li>\n<li>A Convenção <strong>proíbe mudanças sem aviso prévio</strong> à administração, com <strong>data e hora</strong> marcadas para a entrada ou saída de móveis.</li>\n<li>Móveis e volumes grandes no <strong>elevador ou na escada</strong> devem passar com o acompanhamento do zelador ou de alguém designado pela administração.</li>\n<li>Não é permitido deixar móveis nem objetos nas <strong>áreas comuns</strong>, nem temporariamente.</li>\n</ul>\n<p class=\"note\">Os horários e dias permitidos para mudança ainda serão definidos no <strong>Regulamento Interno</strong>. Como muitos moradores vão se mudar ao mesmo tempo, agende com antecedência.</p>\n<p><strong>Dicas do Manual do Proprietário:</strong> planeje o transporte pelas medidas das portas e pela capacidade do elevador; use <strong>capa de proteção na cabine</strong> do elevador; respeite o limite de carga das lajes ao posicionar móveis pesados; e comunique ao condomínio qualquer mudança ou reforma.</p>\n<p>A portaria <strong>não recebe</strong> móveis, eletrodomésticos nem material de obra: esteja no apartamento na hora da entrega (<a href=\"#faq-entregas-encomendas\">veja as regras</a>).</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1K77FJn5iBuzQ5Ac4v6ZzTV5DvyeunR1b\">▶ Mudanças</a></p>",
         "tags": [
             "agendamento",
             "agendar",
@@ -427,7 +427,7 @@
         ],
         "sort": 12,
         "published": 1,
-        "updated_at": "2026-12-08 12:10:00"
+        "updated_at": "2026-12-10 14:00:00"
     },
     {
         "id": "quando-vistoria",
@@ -1337,13 +1337,14 @@
         "cat": "instalacoes",
         "status": "oficial",
         "q": "Como vai funcionar a internet? Quais operadoras atendem?",
-        "a": "<p>O Memorial não fala de internet especificamente. O que está previsto é:</p>\n<ul>\n<li><strong>Tubulação seca</strong> (sem fios) para futura instalação de <strong>TV a cabo</strong>, com contratação <strong>por conta do morador ou do condomínio</strong>.</li>\n<li><strong>Pontos de TV:</strong> 1 na sala e 1 em um dormitório.</li>\n</ul>\n<p>As operadoras de internet costumam passar o cabo pelo mesmo caminho. Confirme com a operadora na hora de contratar.</p>\n<p><strong>Claro e Vivo</strong> já estão negociando o cabeamento do prédio.</p>\n<p><strong>Resultado da enquete</strong> (<a href=\"#doc-1lqQQttArEKgGQpYoRU4YjJW4FWEDsykG\">comunicado da OMA de 08/12/2026</a>): as 2 operadoras mais votadas foram <strong>Giga Sul</strong> e <strong>Futel Telecom</strong>. Elas seguem para as próximas etapas de avaliação e negociação, para fazer o <strong>cabeamento</strong> do prédio e depois oferecer planos aos moradores.</p>\n<table class=\"mini-table\">\n<thead><tr><th>Operadora</th><th>Votos</th><th>%</th></tr></thead>\n<tbody>\n<tr><td><strong>Giga Sul</strong> ✅</td><td>113</td><td>37,42%</td></tr>\n<tr><td><strong>Futel Telecom</strong> ✅</td><td>58</td><td>19,21%</td></tr>\n<tr><td>Express Network</td><td>46</td><td>15,23%</td></tr>\n<tr><td>Nova Network</td><td>43</td><td>14,24%</td></tr>\n<tr><td>Premium Telecom</td><td>42</td><td>13,91%</td></tr>\n</tbody>\n</table>\n<p>Ainda não há data para o cabeamento nem preços dos planos. Novidades sairão em comunicado.</p>\n<p>Na lista de <a href=\"#fornecedores\">fornecedores</a>, há a indicação de uma moradora que tem um provedor de internet: <strong>Giga Sul Telecom</strong>.</p>\n<p class=\"note\">Pela Convenção, é proibido instalar <strong>antenas individuais</strong> em locais visíveis (inclusive parabólica). Antenas <strong>coletivas</strong> são permitidas.</p>",
+        "a": "<p>O Memorial não fala de internet especificamente. O que está previsto é:</p>\n<ul>\n<li><strong>Tubulação seca</strong> (sem fios) para futura instalação de <strong>TV a cabo</strong>, com contratação <strong>por conta do morador ou do condomínio</strong>.</li>\n<li><strong>Pontos de TV:</strong> 1 na sala e 1 em um dormitório.</li>\n</ul>\n<p>As operadoras de internet costumam passar o cabo pelo mesmo caminho. Confirme com a operadora na hora de contratar.</p>\n<p><strong>Situação das operadoras</strong> (<a href=\"#doc-1t7_ad4xlBk7LXpyL51BGYHV1yZtk4sZg\">comunicado do síndico</a>):</p>\n<table class=\"mini-table\">\n<thead><tr><th>Operadora</th><th>Situação</th></tr></thead>\n<tbody>\n<tr><td><strong>IPSCAPE</strong></td><td>✅ <strong>Disponível no condomínio</strong>: já pode ser contratada para o seu apartamento</td></tr>\n<tr><td><strong>Claro</strong></td><td>⚙️ Vistoria técnica feita ou em andamento, para começar a instalação</td></tr>\n<tr><td><strong>Giga Sul</strong></td><td>☑️ Escolhida na enquete</td></tr>\n<tr><td><strong>Futel Telecom</strong></td><td>☑️ Escolhida na enquete</td></tr>\n<tr><td><strong>Vivo</strong></td><td>⏳ Aguardando retorno da empresa</td></tr>\n</tbody>\n</table>\n<p>👉 <strong>Precisa de internet já na mudança?</strong> Hoje só a <strong>IPSCAPE</strong> está pronta para instalar. As outras ainda dependem do cabeamento do prédio.</p>\n<p><strong>Resultado da enquete</strong> (<a href=\"#doc-1lqQQttArEKgGQpYoRU4YjJW4FWEDsykG\">comunicado da OMA de 08/12/2026</a>): as 2 operadoras mais votadas foram <strong>Giga Sul</strong> e <strong>Futel Telecom</strong>. Elas seguem para as próximas etapas de avaliação e negociação, para fazer o <strong>cabeamento</strong> do prédio e depois oferecer planos aos moradores.</p>\n<table class=\"mini-table\">\n<thead><tr><th>Operadora</th><th>Votos</th><th>%</th></tr></thead>\n<tbody>\n<tr><td><strong>Giga Sul</strong> ✅</td><td>113</td><td>37,42%</td></tr>\n<tr><td><strong>Futel Telecom</strong> ✅</td><td>58</td><td>19,21%</td></tr>\n<tr><td>Express Network</td><td>46</td><td>15,23%</td></tr>\n<tr><td>Nova Network</td><td>43</td><td>14,24%</td></tr>\n<tr><td>Premium Telecom</td><td>42</td><td>13,91%</td></tr>\n</tbody>\n</table>\n<p>Ainda não há data para o cabeamento nem preços dos planos. Novidades sairão em comunicado.</p>\n<p>Na lista de <a href=\"#fornecedores\">fornecedores</a>, há a indicação de uma moradora que tem um provedor de internet: <strong>Giga Sul Telecom</strong>.</p>\n<p class=\"note\">Pela Convenção, é proibido instalar <strong>antenas individuais</strong> em locais visíveis (inclusive parabólica). Antenas <strong>coletivas</strong> são permitidas.</p>",
         "tags": [
             "Claro",
             "Express Network",
             "Futel",
             "Futel Telecom",
             "Giga Sul",
+            "IPSCAPE",
             "Nova Network",
             "Premium Telecom",
             "TIM",
@@ -1352,6 +1353,8 @@
             "antena",
             "banda larga",
             "cabeamento",
+            "contratar",
+            "disponível",
             "enquete",
             "fibra",
             "indicação",
@@ -1363,6 +1366,7 @@
             "wifi"
         ],
         "src": [
+            "1t7_ad4xlBk7LXpyL51BGYHV1yZtk4sZg",
             "1lqQQttArEKgGQpYoRU4YjJW4FWEDsykG",
             "1V-5kI3cIzmWtXcnQCuDbwp6_V_Ct9PYU",
             "1p_KDaqWu-9ryxrOD1VWqnVB9Nkn5ElDp",
@@ -1372,7 +1376,7 @@
         ],
         "sort": 53,
         "published": 1,
-        "updated_at": "2026-12-08 17:00:00"
+        "updated_at": "2026-12-10 14:20:00"
     },
     {
         "id": "derrubar-parede",
@@ -2475,27 +2479,38 @@
         "id": "entregas-encomendas",
         "cat": "condominio",
         "status": "oficial",
-        "q": "Entregador pode subir até o apartamento? Como recebo encomendas?",
-        "a": "<ul>\n<li><strong>Entregadores não sobem.</strong> A Convenção proíbe autorizar os porteiros a liberar entregadores de qualquer tipo até a unidade. <strong>Todas as encomendas são recebidas na portaria.</strong></li>\n<li>Os porteiros recebem as correspondências e encomendas e as entregam aos moradores assim que possível.</li>\n<li>O condomínio tem um espaço de <strong>Delivery</strong> com <strong>armário locker</strong>, <strong>geladeira expositora</strong> (para pedidos de comida e bebida), estante e carrinho.</li>\n</ul>\n<p class=\"note\">As regras de uso do locker e da geladeira do Delivery serão definidas pela administração ou no Regulamento Interno.</p>",
+        "q": "Entregador pode subir até o apartamento? Como recebo encomendas, móveis e eletrodomésticos?",
+        "a": "<ul>\n<li><strong>Entregadores não sobem.</strong> A Convenção proíbe autorizar os porteiros a liberar entregadores de qualquer tipo até a unidade. <strong>Todas as encomendas são recebidas na portaria.</strong></li>\n<li>Os porteiros recebem as correspondências e encomendas e as entregam aos moradores assim que possível.</li>\n<li>O condomínio tem um espaço de <strong>Delivery</strong> com <strong>armário locker</strong>, <strong>geladeira expositora</strong> (para pedidos de comida e bebida), estante e carrinho.</li>\n</ul>\n<p><strong>Móveis, eletrodomésticos e material de obra</strong> (<a href=\"#doc-1gy1ceiCMfVTuzgQqnEeScxOwuLkks-j_\">comunicado da OMA de 10/12/2026</a>): a portaria <strong>não recebe nem guarda</strong> itens de médio e grande porte, como máquina de lavar, geladeira, fogão, sofá, colchão e móveis. Vale também para <strong>qualquer material de obra ou reforma</strong>. O condomínio não tem espaço para guardar esses itens.</p>\n<p>👉 <strong>Você, ou alguém de sua confiança, precisa estar no apartamento na hora da entrega</strong> para receber direto da transportadora ou do fornecedor. Combine o dia e o horário com a loja e cadastre o entregador como <a href=\"#faq-visitantes-prestadores\">prestador no app da OMA</a>.</p>\n<p class=\"note\">As regras de uso do locker e da geladeira do Delivery serão definidas pela administração ou no Regulamento Interno.</p>",
         "tags": [
-            "entregador",
-            "delivery",
-            "encomenda",
-            "correio",
-            "pacote",
-            "iFood",
-            "portaria",
-            "locker",
+            "Amazon",
             "Mercado Livre",
-            "Amazon"
+            "colchão",
+            "correio",
+            "delivery",
+            "eletrodoméstico",
+            "encomenda",
+            "entrega",
+            "entregador",
+            "fogão",
+            "geladeira",
+            "iFood",
+            "locker",
+            "material de obra",
+            "máquina de lavar",
+            "móveis",
+            "pacote",
+            "portaria",
+            "sofá",
+            "transportadora"
         ],
         "src": [
+            "1gy1ceiCMfVTuzgQqnEeScxOwuLkks-j_",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73"
         ],
         "sort": 89,
         "published": 1,
-        "updated_at": "2026-11-13 23:19:30"
+        "updated_at": "2026-12-10 14:00:00"
     },
     {
         "id": "alugar-vender",
