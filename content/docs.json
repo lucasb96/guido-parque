@@ -1015,6 +1015,14 @@
         "is_public": 1,
         "review_status": "reviewed"
     },
+    "1vLvaQoN4f29L9hwVKH5s_J99TOSDOiVf": {
+        "title": "Manual: reservas de espaços no app da OMA (Winker)",
+        "description": "Passo a passo para reservar espaços e a mudança pelo portal ou pelo app.",
+        "doc_type": "Administradora",
+        "doc_date": "10/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
     "1vcEpH996mGYcFWoDrOWixgHJMCz-1KE3": {
         "title": null,
         "description": null,
@@ -1028,6 +1036,14 @@
         "description": null,
         "doc_type": "",
         "doc_date": "",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1w5u0iMCyZWdjZkpSCEDQ2ajyD62teh04": {
+        "title": "Comunicado: agendamento de mudanças",
+        "description": "Agendamento obrigatório pelo app da OMA a partir de 11/12/2026: elevador de serviço, horários, 2 horas por reserva.",
+        "doc_type": "Administradora",
+        "doc_date": "10/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
     },
