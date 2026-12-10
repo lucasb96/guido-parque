@@ -2249,8 +2249,8 @@
     "1gy1ceiCMfVTuzgQqnEeScxOwuLkks-j_": {
         "id": "1gy1ceiCMfVTuzgQqnEeScxOwuLkks-j_",
         "name": "2483- RECEBIMENTO DE MERCADORIAS E MATERIAIS.pdf",
-        "title": null,
-        "description": null,
+        "title": "Comunicado: recebimento de mercadorias e materiais",
+        "description": "A portaria não recebe nem guarda itens de médio e grande porte nem material de obra; o morador precisa estar na unidade na entrega.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -2260,12 +2260,12 @@
         "first_seen": "2026-12-10 13:50:31",
         "text_status": "ok",
         "char_count": 1137,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "10/12/2026"
     },
     "1hC6qjWFRbwJ1QLjD0EjfD8iSRNXbo5sA": {
         "id": "1hC6qjWFRbwJ1QLjD0EjfD8iSRNXbo5sA",
@@ -2880,7 +2880,7 @@
         "id": "1t7_ad4xlBk7LXpyL51BGYHV1yZtk4sZg",
         "name": "PHOTO-2026-12-08-16-50-28.jpg",
         "title": "Comunicado: andamento das operadoras de internet",
-        "description": "Situação das 5 operadoras de internet do condomínio.",
+        "description": "IPSCAPE já disponível; Claro em vistoria técnica; Giga Sul e Futel escolhidas na enquete; Vivo aguardando retorno.",
         "mime": "image/jpeg",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
