@@ -646,7 +646,7 @@
             "doc_date": "11/2026"
         }
     },
-    "updated_at": "08/12/2026",
+    "updated_at": "10/12/2026",
     "vendor_sheet_id": "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I",
     "places": {
         "origin": {
@@ -1778,6 +1778,12 @@
         ]
     },
     "announcements": [
+        {
+            "date": "10/12/2026",
+            "title": "Portaria não recebe móveis nem eletrodomésticos",
+            "text": "Móveis, eletrodomésticos e material de obra: esteja no apartamento na hora da entrega.",
+            "link": "#faq-entregas-encomendas"
+        },
         {
             "date": "08/12/2026",
             "title": "Reconhecimento facial liberado",

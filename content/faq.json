@@ -408,7 +408,7 @@
         "cat": "entrega",
         "status": "oficial",
         "q": "Como faço a mudança? Preciso agendar?",
-        "a": "<p><strong>Sim, é obrigatório agendar.</strong></p>\n<ul>\n<li>Depois de receber as chaves, agende a mudança com a <strong>administradora do condomínio</strong>, seguindo as regras do condomínio (resposta oficial da Cury).</li>\n<li>A Convenção <strong>proíbe mudanças sem aviso prévio</strong> à administração, com <strong>data e hora</strong> marcadas para a entrada ou saída de móveis.</li>\n<li>Móveis e volumes grandes no <strong>elevador ou na escada</strong> devem passar com o acompanhamento do zelador ou de alguém designado pela administração.</li>\n<li>Não é permitido deixar móveis nem objetos nas <strong>áreas comuns</strong>, nem temporariamente.</li>\n</ul>\n<p class=\"note\">Os horários e dias permitidos para mudança ainda serão definidos no <strong>Regulamento Interno</strong>. Como muitos moradores vão se mudar ao mesmo tempo, agende com antecedência.</p>\n<p><strong>Dicas do Manual do Proprietário:</strong> planeje o transporte pelas medidas das portas e pela capacidade do elevador; use <strong>capa de proteção na cabine</strong> do elevador; respeite o limite de carga das lajes ao posicionar móveis pesados; e comunique ao condomínio qualquer mudança ou reforma.</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1K77FJn5iBuzQ5Ac4v6ZzTV5DvyeunR1b\">▶ Mudanças</a></p>",
+        "a": "<p><strong>Sim, é obrigatório agendar.</strong></p>\n<ul>\n<li>Depois de receber as chaves, agende a mudança com a <strong>administradora do condomínio</strong>, seguindo as regras do condomínio (resposta oficial da Cury).</li>\n<li>A Convenção <strong>proíbe mudanças sem aviso prévio</strong> à administração, com <strong>data e hora</strong> marcadas para a entrada ou saída de móveis.</li>\n<li>Móveis e volumes grandes no <strong>elevador ou na escada</strong> devem passar com o acompanhamento do zelador ou de alguém designado pela administração.</li>\n<li>Não é permitido deixar móveis nem objetos nas <strong>áreas comuns</strong>, nem temporariamente.</li>\n</ul>\n<p class=\"note\">Os horários e dias permitidos para mudança ainda serão definidos no <strong>Regulamento Interno</strong>. Como muitos moradores vão se mudar ao mesmo tempo, agende com antecedência.</p>\n<p><strong>Dicas do Manual do Proprietário:</strong> planeje o transporte pelas medidas das portas e pela capacidade do elevador; use <strong>capa de proteção na cabine</strong> do elevador; respeite o limite de carga das lajes ao posicionar móveis pesados; e comunique ao condomínio qualquer mudança ou reforma.</p>\n<p>A portaria <strong>não recebe</strong> móveis, eletrodomésticos nem material de obra: esteja no apartamento na hora da entrega (<a href=\"#faq-entregas-encomendas\">veja as regras</a>).</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1K77FJn5iBuzQ5Ac4v6ZzTV5DvyeunR1b\">▶ Mudanças</a></p>",
         "tags": [
             "agendamento",
             "agendar",
@@ -427,7 +427,7 @@
         ],
         "sort": 12,
         "published": 1,
-        "updated_at": "2026-12-08 12:10:00"
+        "updated_at": "2026-12-10 14:00:00"
     },
     {
         "id": "quando-vistoria",
@@ -2475,27 +2475,38 @@
         "id": "entregas-encomendas",
         "cat": "condominio",
         "status": "oficial",
-        "q": "Entregador pode subir até o apartamento? Como recebo encomendas?",
-        "a": "<ul>\n<li><strong>Entregadores não sobem.</strong> A Convenção proíbe autorizar os porteiros a liberar entregadores de qualquer tipo até a unidade. <strong>Todas as encomendas são recebidas na portaria.</strong></li>\n<li>Os porteiros recebem as correspondências e encomendas e as entregam aos moradores assim que possível.</li>\n<li>O condomínio tem um espaço de <strong>Delivery</strong> com <strong>armário locker</strong>, <strong>geladeira expositora</strong> (para pedidos de comida e bebida), estante e carrinho.</li>\n</ul>\n<p class=\"note\">As regras de uso do locker e da geladeira do Delivery serão definidas pela administração ou no Regulamento Interno.</p>",
+        "q": "Entregador pode subir até o apartamento? Como recebo encomendas, móveis e eletrodomésticos?",
+        "a": "<ul>\n<li><strong>Entregadores não sobem.</strong> A Convenção proíbe autorizar os porteiros a liberar entregadores de qualquer tipo até a unidade. <strong>Todas as encomendas são recebidas na portaria.</strong></li>\n<li>Os porteiros recebem as correspondências e encomendas e as entregam aos moradores assim que possível.</li>\n<li>O condomínio tem um espaço de <strong>Delivery</strong> com <strong>armário locker</strong>, <strong>geladeira expositora</strong> (para pedidos de comida e bebida), estante e carrinho.</li>\n</ul>\n<p><strong>Móveis, eletrodomésticos e material de obra</strong> (<a href=\"#doc-1gy1ceiCMfVTuzgQqnEeScxOwuLkks-j_\">comunicado da OMA de 10/12/2026</a>): a portaria <strong>não recebe nem guarda</strong> itens de médio e grande porte, como máquina de lavar, geladeira, fogão, sofá, colchão e móveis. Vale também para <strong>qualquer material de obra ou reforma</strong>. O condomínio não tem espaço para guardar esses itens.</p>\n<p>👉 <strong>Você, ou alguém de sua confiança, precisa estar no apartamento na hora da entrega</strong> para receber direto da transportadora ou do fornecedor. Combine o dia e o horário com a loja e cadastre o entregador como <a href=\"#faq-visitantes-prestadores\">prestador no app da OMA</a>.</p>\n<p class=\"note\">As regras de uso do locker e da geladeira do Delivery serão definidas pela administração ou no Regulamento Interno.</p>",
         "tags": [
-            "entregador",
-            "delivery",
-            "encomenda",
-            "correio",
-            "pacote",
-            "iFood",
-            "portaria",
-            "locker",
+            "Amazon",
             "Mercado Livre",
-            "Amazon"
+            "colchão",
+            "correio",
+            "delivery",
+            "eletrodoméstico",
+            "encomenda",
+            "entrega",
+            "entregador",
+            "fogão",
+            "geladeira",
+            "iFood",
+            "locker",
+            "material de obra",
+            "máquina de lavar",
+            "móveis",
+            "pacote",
+            "portaria",
+            "sofá",
+            "transportadora"
         ],
         "src": [
+            "1gy1ceiCMfVTuzgQqnEeScxOwuLkks-j_",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73"
         ],
         "sort": 89,
         "published": 1,
-        "updated_at": "2026-11-13 23:19:30"
+        "updated_at": "2026-12-10 14:00:00"
     },
     {
         "id": "alugar-vender",
