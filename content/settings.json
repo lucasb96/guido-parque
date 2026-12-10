@@ -266,6 +266,12 @@
             "state": "done"
         },
         {
+            "date": "11/12/2026",
+            "title": "Agendamento de mudanças liberado",
+            "text": "Pelo app da OMA, aba \"Reservas\", só para quem já recebeu as chaves (<a href=\"#faq-mudanca-regras\">horários e regras</a>).",
+            "state": "next"
+        },
+        {
             "date": "Dez/26 – Abr/27",
             "title": "Vistorias e entregas de todas as unidades",
             "text": "Previsão da obra: a maior parte das entregas entre dezembro e fevereiro, e todas até abril de 2027.",
@@ -1778,6 +1784,12 @@
         ]
     },
     "announcements": [
+        {
+            "date": "10/12/2026",
+            "title": "Agende sua mudança a partir de 11/12",
+            "text": "Pelo app da OMA, aba Reservas. Seg. a sex.: 4 horários das 8h às 17h; sáb.: 2 horários das 8h às 12h; domingo e feriado não pode.",
+            "link": "#faq-mudanca-regras"
+        },
         {
             "date": "10/12/2026",
             "title": "Internet: IPSCAPE já disponível",

@@ -408,26 +408,34 @@
         "cat": "entrega",
         "status": "oficial",
         "q": "Como faço a mudança? Preciso agendar?",
-        "a": "<p><strong>Sim, é obrigatório agendar.</strong></p>\n<ul>\n<li>Depois de receber as chaves, agende a mudança com a <strong>administradora do condomínio</strong>, seguindo as regras do condomínio (resposta oficial da Cury).</li>\n<li>A Convenção <strong>proíbe mudanças sem aviso prévio</strong> à administração, com <strong>data e hora</strong> marcadas para a entrada ou saída de móveis.</li>\n<li>Móveis e volumes grandes no <strong>elevador ou na escada</strong> devem passar com o acompanhamento do zelador ou de alguém designado pela administração.</li>\n<li>Não é permitido deixar móveis nem objetos nas <strong>áreas comuns</strong>, nem temporariamente.</li>\n</ul>\n<p class=\"note\">Os horários e dias permitidos para mudança ainda serão definidos no <strong>Regulamento Interno</strong>. Como muitos moradores vão se mudar ao mesmo tempo, agende com antecedência.</p>\n<p><strong>Dicas do Manual do Proprietário:</strong> planeje o transporte pelas medidas das portas e pela capacidade do elevador; use <strong>capa de proteção na cabine</strong> do elevador; respeite o limite de carga das lajes ao posicionar móveis pesados; e comunique ao condomínio qualquer mudança ou reforma.</p>\n<p>A portaria <strong>não recebe</strong> móveis, eletrodomésticos nem material de obra: esteja no apartamento na hora da entrega (<a href=\"#faq-entregas-encomendas\">veja as regras</a>).</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1K77FJn5iBuzQ5Ac4v6ZzTV5DvyeunR1b\">▶ Mudanças</a></p>",
+        "a": "<p><strong>Sim, é obrigatório agendar</strong>, pelo <a href=\"#faq-portal-oma-winker\">app ou site da OMA</a>, a partir de <strong>11/12/2026</strong> (<a href=\"#doc-1w5u0iMCyZWdjZkpSCEDQ2ajyD62teh04\">comunicado da OMA</a>). Só podem agendar as unidades que <strong>já receberam as chaves</strong>.</p>\n<table class=\"mini-table\">\n<tbody>\n<tr><td><strong>Segunda a sexta</strong></td><td>4 horários entre 8h e 17h</td></tr>\n<tr><td><strong>Sábado</strong></td><td>2 horários entre 8h e 12h</td></tr>\n<tr><td><strong>Domingo e feriado</strong></td><td>❌ Proibido</td></tr>\n<tr><td><strong>Duração</strong></td><td>2 horas por reserva</td></tr>\n</tbody>\n</table>\n<p><strong>Como agendar:</strong> entre no app ou site da OMA → aba <strong>\"Reservas\"</strong> → <strong>\"Agendamento de mudanças\"</strong> → escolha a data e o horário livres. Ainda sem acesso? Cadastre-se com o endereço do condomínio e envie um documento que comprove o vínculo com a unidade. Veja o <a href=\"#doc-1vLvaQoN4f29L9hwVKH5s_J99TOSDOiVf\">manual de reservas</a>.</p>\n<ul>\n<li>Cada unidade tem <strong>1 agendamento por vez</strong>. Quando o horário termina, você pode agendar outro.</li>\n<li>O agendamento é para o <strong>elevador de serviço</strong>, o único que pode ser usado na mudança. Antes de começar, confira se ele está com a <strong>capa de proteção</strong>; se não estiver, avise o gerente predial ou o zelador.</li>\n<li>A unidade paga por <strong>danos nas áreas comuns</strong> (elevadores, halls, corredores, portas, paredes, pisos) e responde pelas pessoas que ajudam na mudança.</li>\n<li>Não é permitido deixar móveis nem objetos nas <strong>áreas comuns</strong>, nem temporariamente.</li>\n</ul>\n<p class=\"note\">Muitos moradores vão se mudar ao mesmo tempo. Agende assim que receber as chaves e combine a transportadora com o horário reservado.</p>\n<p><strong>Dicas do Manual do Proprietário:</strong> planeje o transporte pelas medidas das portas e pela capacidade do elevador; use <strong>capa de proteção na cabine</strong> do elevador; respeite o limite de carga das lajes ao posicionar móveis pesados; e comunique ao condomínio qualquer mudança ou reforma.</p>\n<p>A portaria <strong>não recebe</strong> móveis, eletrodomésticos nem material de obra: esteja no apartamento na hora da entrega (<a href=\"#faq-entregas-encomendas\">veja as regras</a>).</p>\n<p class=\"faq-videos\">🎬 <strong>Vídeos:</strong> <a href=\"#videos\" data-video=\"1K77FJn5iBuzQ5Ac4v6ZzTV5DvyeunR1b\">▶ Mudanças</a></p>",
         "tags": [
             "agendamento",
             "agendar",
+            "app OMA",
             "caminhão",
+            "domingo",
             "elevador",
+            "elevador de serviço",
+            "feriado",
             "horário",
             "mudança",
             "mudar",
             "móveis",
+            "reservas",
+            "sábado",
             "vídeo"
         ],
         "src": [
+            "1w5u0iMCyZWdjZkpSCEDQ2ajyD62teh04",
+            "1vLvaQoN4f29L9hwVKH5s_J99TOSDOiVf",
             "1WXgvQb49KbF_CE82XplIDoF4f23N3pS1",
             "1pVytJJTAJPQvAyLSw5KOB1kB4phxLp7o",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ"
         ],
         "sort": 12,
         "published": 1,
-        "updated_at": "2026-12-10 14:00:00"
+        "updated_at": "2026-12-10 15:10:00"
     },
     {
         "id": "quando-vistoria",
@@ -2697,30 +2705,35 @@
     {
         "id": "reserva-areas-comuns",
         "cat": "lazer",
-        "status": "pendente",
+        "status": "informado",
         "q": "Como reservar o salão de festas, a churrasqueira, o coworking ou o espaço beleza?",
-        "a": "<p>As regras de reserva <strong>ainda não existem</strong>. Pela Convenção, a forma e as condições de uso das áreas comuns serão definidas no <strong>Regulamento Interno</strong>, que pode ser aprovado ou alterado por <strong>maioria simples</strong> já na <strong>primeira assembleia</strong>.</p>\n<p>O Regulamento deve definir, por exemplo:</p>\n<ul>\n<li><strong>Como reservar:</strong> aplicativo, portaria ou administradora;</li>\n<li><strong>Antecedência</strong>, <strong>horários</strong> e <strong>limite de reservas</strong> por unidade;</li>\n<li>Se haverá <strong>taxa de uso ou de limpeza</strong>;</li>\n<li><strong>Número de convidados</strong> e as regras de barulho;</li>\n<li>Os <strong>espaços que exigem reserva</strong> (salão de festas, churrasqueiras) e os de <strong>uso livre</strong> (fitness, coworking, playground).</li>\n</ul>\n<p>A <strong>lavanderia</strong> e o <strong>easy market</strong> funcionam no sistema <strong>pay-per-use</strong>, com autoatendimento por QR code.</p>\n<p>Veja <a href=\"#lazer\">o que vem em cada espaço</a>: o salão de festas tem 9 mesas com 4 cadeiras e copa com fogão e geladeira, e cada churrasqueira tem forno de pizza e 5 mesas.</p>\n<p class=\"note\">Quer opinar sobre as regras? Participe da <strong>AGI</strong> e da primeira assembleia: é nelas que o Regulamento Interno é votado.</p><p>A plataforma da administradora (<a href=\"#faq-portal-oma-winker\">portal/app OMA Winker</a>) já tem a função de <strong>reservas online</strong>, que deve ser a forma usada assim que as regras forem aprovadas.</p>",
+        "a": "<p><strong>Como reservar:</strong> pelo <a href=\"#faq-portal-oma-winker\">app ou site da OMA (Winker)</a> (<a href=\"#doc-1vLvaQoN4f29L9hwVKH5s_J99TOSDOiVf\">manual de reservas</a>):</p>\n<ol>\n<li>Na página principal, abra a aba <strong>\"Reservas\"</strong>.</li>\n<li>Escolha o espaço e toque em <strong>\"Reservar\"</strong>.</li>\n<li>No calendário, escolha a data.</li>\n<li>Selecione a sua unidade e confirme.</li>\n<li>Dê um título ou descrição à reserva e toque em <strong>\"Enviar\"</strong> (no site, \"Criar reserva\").</li>\n</ol>\n<p>Para dúvidas com o app, há suporte por WhatsApp pelo QR Code do manual.</p>\n<p><strong>O que ainda falta definir:</strong> as regras de cada espaço, que vêm no <strong>Regulamento Interno</strong> (aprovado por maioria simples em assembleia). Por exemplo: antecedência, horários, limite de reservas por unidade, taxa de uso ou de limpeza, número de convidados e quais espaços exigem reserva (salão de festas, churrasqueiras) ou são de uso livre (fitness, coworking, playground). Até lá, a reserva fica disponível no app conforme o que a administração liberar.</p>\n<p>A <strong>lavanderia</strong> e o <strong>easy market</strong> funcionam no sistema <strong>pay-per-use</strong>, com autoatendimento por QR code.</p>\n<p>Veja <a href=\"#lazer\">o que vem em cada espaço</a>: o salão de festas tem 9 mesas com 4 cadeiras e copa com fogão e geladeira, e cada churrasqueira tem forno de pizza e 5 mesas.</p>",
         "tags": [
-            "reserva",
-            "reservar",
+            "Winker",
             "agendamento",
             "agendar",
-            "salão de festas",
+            "aniversário",
+            "app OMA",
             "churrasqueira",
             "coworking",
             "espaço beleza",
             "festa",
-            "aniversário",
+            "manual",
             "regulamento interno",
+            "reserva",
+            "reservar",
+            "reservas",
+            "salão de festas",
             "taxa"
         ],
         "src": [
+            "1vLvaQoN4f29L9hwVKH5s_J99TOSDOiVf",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73"
         ],
         "sort": 98,
         "published": 1,
-        "updated_at": "2026-11-17 22:11:10"
+        "updated_at": "2026-12-10 15:10:00"
     },
     {
         "id": "areas-comuns-convidados-trabalho",
