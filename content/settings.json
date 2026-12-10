@@ -1780,6 +1780,12 @@
     "announcements": [
         {
             "date": "10/12/2026",
+            "title": "Internet: IPSCAPE já disponível",
+            "text": "A IPSCAPE já atende o condomínio. Claro em vistoria técnica; Giga Sul e Futel escolhidas na enquete; Vivo aguardando retorno.",
+            "link": "#faq-internet"
+        },
+        {
+            "date": "10/12/2026",
             "title": "Portaria não recebe móveis nem eletrodomésticos",
             "text": "Móveis, eletrodomésticos e material de obra: esteja no apartamento na hora da entrega.",
             "link": "#faq-entregas-encomendas"
