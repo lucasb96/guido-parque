@@ -147,11 +147,11 @@
             },
             {
                 "label": "Acabamento interno",
-                "pct": 96
+                "pct": 99
             },
             {
                 "label": "Acabamento externo",
-                "pct": 99
+                "pct": 100
             },
             {
                 "label": "Inst. Elétricas",
@@ -159,20 +159,20 @@
             },
             {
                 "label": "Inst. Hidráulicas",
-                "pct": 99
+                "pct": 100
             },
             {
                 "label": "Pintura",
-                "pct": 83
+                "pct": 93
             },
             {
                 "label": "Serv. Complementares",
-                "pct": 94
+                "pct": 100
             }
         ],
-        "average": 97.1,
-        "checked_at": "2026-12-08 17:30:05",
-        "changed_at": "2026-11-13 23:21:15",
+        "average": 99.2,
+        "checked_at": "2026-12-12 21:11:00",
+        "changed_at": "2026-12-12 21:11:00",
         "source": "https://cury.net/imovel/SP/zona-sul/guido-parque-nacoes-unidas"
     },
     "obra_progress_history": [
@@ -191,10 +191,26 @@
                 "Serv. Complementares": 94
             },
             "average": 97.1
+        },
+        {
+            "date": "2026-12-12 21:11:00",
+            "items": {
+                "Mobiliz. Canteiro": 100,
+                "Fundação": 100,
+                "Estrutura": 100,
+                "Alvenaria": 100,
+                "Acabamento interno": 99,
+                "Acabamento externo": 100,
+                "Inst. Elétricas": 100,
+                "Inst. Hidráulicas": 100,
+                "Pintura": 93,
+                "Serv. Complementares": 100
+            },
+            "average": 99.2
         }
     ],
     "initialized": true,
     "initialized_at": "2026-11-13 22:13:55",
-    "last_sync": "2026-12-11 22:32:51",
+    "last_sync": "2026-12-12 21:11:00",
     "extractor_version": 4
 }
