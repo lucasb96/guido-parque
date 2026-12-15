@@ -884,8 +884,8 @@
     "1JDF42Rj13rSNlH4SLw9CpJL4CNPe-Cub": {
         "id": "1JDF42Rj13rSNlH4SLw9CpJL4CNPe-Cub",
         "name": "1 - AGI 25.11.2026 A 27.112026 registrada_organized.pdf",
-        "title": null,
-        "description": null,
+        "title": "Ata da AGI (25 a 27/11/2026), registrada em cartório",
+        "description": "Ata registrada no 7º Oficial de Registro de Títulos e Documentos em 11/12/2026, com previsão orçamentária e quadro de rateio. Não pública: traz o apartamento dos eleitos e o endereço do síndico; está no app da OMA.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -895,12 +895,12 @@
         "first_seen": "2026-12-15 13:37:53",
         "text_status": "ok",
         "char_count": 46536,
-        "review_status": "new",
-        "is_public": 1,
+        "review_status": "reviewed",
+        "is_public": 0,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "11/12/2026"
     },
     "1JreV7hBNZvgVdKmNxMfUAUmbcMG6o3k7": {
         "id": "1JreV7hBNZvgVdKmNxMfUAUmbcMG6o3k7",
