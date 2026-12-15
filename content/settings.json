@@ -652,7 +652,7 @@
             "doc_date": "11/2026"
         }
     },
-    "updated_at": "10/12/2026",
+    "updated_at": "15/12/2026",
     "vendor_sheet_id": "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I",
     "places": {
         "origin": {
@@ -1784,6 +1784,12 @@
         ]
     },
     "announcements": [
+        {
+            "date": "15/12/2026",
+            "title": "Ata da AGI registrada",
+            "text": "Confirmados: segurança completa (JF Security), boleto todo dia 10, mandato até 24/11/2028 e como fica o IPTU.",
+            "link": "#faq-resultado-agi"
+        },
         {
             "date": "10/12/2026",
             "title": "Agende sua mudança a partir de 11/12",
