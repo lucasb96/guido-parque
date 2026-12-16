@@ -311,6 +311,14 @@
         "is_public": 1,
         "review_status": "reviewed"
     },
+    "1Hx916nO_4izfdS2FGayvWj-kgKkamuT0": {
+        "title": "Comunicado do síndico: ligação de gás nas unidades",
+        "description": "A ligação do gás só é feita com o morador presente no apartamento.",
+        "doc_type": "Síndico",
+        "doc_date": "16/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
     "1IxL5tLsf9q0mbGzaXlTsQy12L3qGVpMk": {
         "title": null,
         "description": null,
@@ -1052,6 +1060,14 @@
         "description": "Agendamento obrigatório pelo app da OMA a partir de 11/12/2026: elevador de serviço, horários, 2 horas por reserva.",
         "doc_type": "Administradora",
         "doc_date": "10/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1wEe8nckRQbgFejdWv8Dw81KUNPWuHpZO": {
+        "title": "Comunicado do síndico: sistema de câmeras de segurança",
+        "description": "Torres 1 e 2 gravando; tela da portaria instalada; mais de 50 câmeras previstas.",
+        "doc_type": "Síndico",
+        "doc_date": "16/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
     },
