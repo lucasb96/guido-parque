@@ -272,6 +272,12 @@
             "state": "next"
         },
         {
+            "date": "21/12/2026",
+            "title": "AGE: varandas, remuneração do síndico e Regulamento Interno",
+            "text": "Virtual, às 19h (2ª convocação às 19h30), pelo portal da OMA e Zoom (<a href=\"#faq-age-21-12\">pauta e como votar</a>).",
+            "state": "next"
+        },
+        {
             "date": "Dez/26 – Abr/27",
             "title": "Vistorias e entregas de todas as unidades",
             "text": "Previsão da obra: a maior parte das entregas entre dezembro e fevereiro, e todas até abril de 2027.",
@@ -1784,6 +1790,12 @@
         ]
     },
     "announcements": [
+        {
+            "date": "16/12/2026",
+            "title": "AGE em 21/12, às 19h",
+            "text": "Pauta: envidraçamento das varandas, remuneração do síndico e Regulamento Interno provisório. Vote pelo portal da OMA.",
+            "link": "#faq-age-21-12"
+        },
         {
             "date": "16/12/2026",
             "title": "Gás: o morador precisa estar presente",
