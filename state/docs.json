@@ -842,8 +842,8 @@
     "1HdJIBYyujMT_jqZKGLFryOd7u9vmgNon": {
         "id": "1HdJIBYyujMT_jqZKGLFryOd7u9vmgNon",
         "name": "2483 - EDITAL AGE 21.12.2026.pdf",
-        "title": null,
-        "description": null,
+        "title": "Edital da AGE de 21/12/2026",
+        "description": "Assembleia Geral Extraordinária virtual: envidraçamento das varandas e itens correlatos, remuneração do síndico e Regulamento Interno provisório.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -853,12 +853,12 @@
         "first_seen": "2026-12-16 17:47:54",
         "text_status": "ok",
         "char_count": 2666,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Síndico",
+        "doc_date": "16/12/2026"
     },
     "1HpWCChUL4ov4yEbyrlyXN1ZSOrN-wgKD": {
         "id": "1HpWCChUL4ov4yEbyrlyXN1ZSOrN-wgKD",
