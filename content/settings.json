@@ -652,7 +652,7 @@
             "doc_date": "11/2026"
         }
     },
-    "updated_at": "15/12/2026",
+    "updated_at": "16/12/2026",
     "vendor_sheet_id": "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I",
     "places": {
         "origin": {
@@ -1784,6 +1784,18 @@
         ]
     },
     "announcements": [
+        {
+            "date": "16/12/2026",
+            "title": "Gás: o morador precisa estar presente",
+            "text": "A Comgás só liga o gás com o morador no apartamento. Agende num horário em que você possa estar lá.",
+            "link": "#faq-gas-individual"
+        },
+        {
+            "date": "16/12/2026",
+            "title": "Câmeras das Torres 1 e 2 já gravando",
+            "text": "Tela da portaria instalada; mais de 50 câmeras previstas para a próxima semana.",
+            "link": "#faq-cftv"
+        },
         {
             "date": "15/12/2026",
             "title": "Ata da AGI registrada",
