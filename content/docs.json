@@ -1158,5 +1158,45 @@
         "doc_date": "27/11/2026",
         "is_public": 1,
         "review_status": "reviewed"
+    },
+    "1E410MMAgejYjAJtt3R7GthnjIgh8vhSt": {
+        "title": "Compra: notebook Samsung Galaxy Book4 (Magazine Luiza)",
+        "description": "Boleto e comprovante de pagamento de R$ 3.335,00, pago pela OMA em 23/11/2026.",
+        "doc_type": "Administradora",
+        "doc_date": "19/11/2026",
+        "is_public": 0,
+        "review_status": "reviewed"
+    },
+    "1Rggf0D4m-kmNXcV6dGxfD-G-j7z3cRF4": {
+        "title": "Compra: geladeira, purificador e micro-ondas (Magazine Luiza)",
+        "description": "Boleto e comprovante de pagamento de R$ 3.472,00, pago pela OMA em 26/11/2026.",
+        "doc_type": "Administradora",
+        "doc_date": "25/11/2026",
+        "is_public": 0,
+        "review_status": "reviewed"
+    },
+    "1s53CICGo7ufNACuLq3VwANf6y0eMHPTY": {
+        "title": "Compra: webcam e mouse (Kalunga)",
+        "description": "Pedido e boleto de R$ 238,78 (webcam Logitech C270 e mouse Multilaser).",
+        "doc_type": "Administradora",
+        "doc_date": "19/11/2026",
+        "is_public": 0,
+        "review_status": "reviewed"
+    },
+    "1vImi-a-RxUjbmVZYW99JSijz7H-66f_o": {
+        "title": "Compra: Microsoft 365 Family (KaBuM!)",
+        "description": "Pedido e comprovante de pagamento de R$ 439,99, pago pela OMA em 23/11/2026.",
+        "doc_type": "Administradora",
+        "doc_date": "19/11/2026",
+        "is_public": 0,
+        "review_status": "reviewed"
+    },
+    "19F1OyHb9lzFu9NOHR5-Onj1qioNUuUx2": {
+        "title": "Pagamento: Operador Nacional do Registro (ONR)",
+        "description": "Boleto e comprovante de R$ 76,99 (R$ 76,54 + tarifa de R$ 0,45), pago pela OMA em 04/12/2026.",
+        "doc_type": "Administradora",
+        "doc_date": "04/12/2026",
+        "is_public": 0,
+        "review_status": "reviewed"
     }
 }
