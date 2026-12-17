@@ -443,8 +443,8 @@
     "19F1OyHb9lzFu9NOHR5-Onj1qioNUuUx2": {
         "id": "19F1OyHb9lzFu9NOHR5-Onj1qioNUuUx2",
         "name": "OPERADOR NACIONAL DO SISTEMA DE REGISTRO",
-        "title": null,
-        "description": null,
+        "title": "Pagamento: Operador Nacional do Registro (ONR)",
+        "description": "Boleto e comprovante de R$ 76,99 (R$ 76,54 + tarifa de R$ 0,45), pago pela OMA em 04/12/2026.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -454,12 +454,12 @@
         "first_seen": "2026-12-16 21:59:43",
         "text_status": "ok",
         "char_count": 3513,
-        "review_status": "new",
-        "is_public": 1,
+        "review_status": "reviewed",
+        "is_public": 0,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "04/12/2026"
     },
     "19KXAnXN_gXi1FUjaUOTszZs0MpOJZoEJ": {
         "id": "19KXAnXN_gXi1FUjaUOTszZs0MpOJZoEJ",
@@ -695,8 +695,8 @@
     "1E410MMAgejYjAJtt3R7GthnjIgh8vhSt": {
         "id": "1E410MMAgejYjAJtt3R7GthnjIgh8vhSt",
         "name": "MAGAZINE LUIZA - NOTEBOOK",
-        "title": null,
-        "description": null,
+        "title": "Compra: notebook Samsung Galaxy Book4 (Magazine Luiza)",
+        "description": "Boleto e comprovante de pagamento de R$ 3.335,00, pago pela OMA em 23/11/2026.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -706,12 +706,12 @@
         "first_seen": "2026-12-16 21:48:38",
         "text_status": "ok",
         "char_count": 2632,
-        "review_status": "new",
-        "is_public": 1,
+        "review_status": "reviewed",
+        "is_public": 0,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "19/11/2026"
     },
     "1ES_Jy5B3VgaWZqOv3dgCuMCVQXxeYiax": {
         "id": "1ES_Jy5B3VgaWZqOv3dgCuMCVQXxeYiax",
@@ -1346,8 +1346,8 @@
     "1Rggf0D4m-kmNXcV6dGxfD-G-j7z3cRF4": {
         "id": "1Rggf0D4m-kmNXcV6dGxfD-G-j7z3cRF4",
         "name": "MAGAZINE LUIZA S.A - COMPRA DE GELADEIRA, PURIFICADOR E MICROONDAS",
-        "title": null,
-        "description": null,
+        "title": "Compra: geladeira, purificador e micro-ondas (Magazine Luiza)",
+        "description": "Boleto e comprovante de pagamento de R$ 3.472,00, pago pela OMA em 26/11/2026.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1357,12 +1357,12 @@
         "first_seen": "2026-12-16 21:48:38",
         "text_status": "ok",
         "char_count": 2481,
-        "review_status": "new",
-        "is_public": 1,
+        "review_status": "reviewed",
+        "is_public": 0,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "25/11/2026"
     },
     "1RyDGMbzth6cYjcci2BPFUZjcKFlmOGVI": {
         "id": "1RyDGMbzth6cYjcci2BPFUZjcKFlmOGVI",
@@ -2942,8 +2942,8 @@
     "1s53CICGo7ufNACuLq3VwANf6y0eMHPTY": {
         "id": "1s53CICGo7ufNACuLq3VwANf6y0eMHPTY",
         "name": "KALUNGA S.A - MOUSE E WEBCAM.pdf",
-        "title": null,
-        "description": null,
+        "title": "Compra: webcam e mouse (Kalunga)",
+        "description": "Pedido e boleto de R$ 238,78 (webcam Logitech C270 e mouse Multilaser).",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -2953,12 +2953,12 @@
         "first_seen": "2026-12-16 21:48:38",
         "text_status": "ok",
         "char_count": 4122,
-        "review_status": "new",
-        "is_public": 1,
+        "review_status": "reviewed",
+        "is_public": 0,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "19/11/2026"
     },
     "1sDsPy0aB9Yod5IMm5rMc_CyWMS3fhR7G": {
         "id": "1sDsPy0aB9Yod5IMm5rMc_CyWMS3fhR7G",
@@ -3152,8 +3152,8 @@
     "1vImi-a-RxUjbmVZYW99JSijz7H-66f_o": {
         "id": "1vImi-a-RxUjbmVZYW99JSijz7H-66f_o",
         "name": "MAGALUPAY - MICROSOFT OFFICE 365",
-        "title": null,
-        "description": null,
+        "title": "Compra: Microsoft 365 Family (KaBuM!)",
+        "description": "Pedido e comprovante de pagamento de R$ 439,99, pago pela OMA em 23/11/2026.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -3163,12 +3163,12 @@
         "first_seen": "2026-12-16 21:48:38",
         "text_status": "ok",
         "char_count": 2488,
-        "review_status": "new",
-        "is_public": 1,
+        "review_status": "reviewed",
+        "is_public": 0,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "19/11/2026"
     },
     "1vLvaQoN4f29L9hwVKH5s_J99TOSDOiVf": {
         "id": "1vLvaQoN4f29L9hwVKH5s_J99TOSDOiVf",
