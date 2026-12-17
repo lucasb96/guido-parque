@@ -1168,8 +1168,8 @@
         "review_status": "reviewed"
     },
     "1Rggf0D4m-kmNXcV6dGxfD-G-j7z3cRF4": {
-        "title": "Compra: pedido Magazine Luiza de R$ 3.472,00",
-        "description": "Boleto e comprovante de pagamento de R$ 3.472,00, pago pela OMA em 26/11/2026. O item não aparece no comprovante.",
+        "title": "Compra: geladeira, purificador e micro-ondas (Magazine Luiza)",
+        "description": "Boleto e comprovante de pagamento de R$ 3.472,00, pago pela OMA em 26/11/2026.",
         "doc_type": "Administradora",
         "doc_date": "25/11/2026",
         "is_public": 0,
@@ -1188,6 +1188,14 @@
         "description": "Pedido e comprovante de pagamento de R$ 439,99, pago pela OMA em 23/11/2026.",
         "doc_type": "Administradora",
         "doc_date": "19/11/2026",
+        "is_public": 0,
+        "review_status": "reviewed"
+    },
+    "19F1OyHb9lzFu9NOHR5-Onj1qioNUuUx2": {
+        "title": "Pagamento: Operador Nacional do Registro (ONR)",
+        "description": "Boleto e comprovante de R$ 76,99 (R$ 76,54 + tarifa de R$ 0,45), pago pela OMA em 04/12/2026.",
+        "doc_type": "Administradora",
+        "doc_date": "04/12/2026",
         "is_public": 0,
         "review_status": "reviewed"
     }

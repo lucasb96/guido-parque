@@ -2115,8 +2115,8 @@
         "id": "compras-condominio",
         "cat": "condominio",
         "status": "oficial",
-        "q": "O que o condomínio já comprou?",
-        "a": "<p>A administradora <strong>OMA</strong> enviou os comprovantes de <strong>4 compras de informática</strong> feitas para o condomínio em novembro de 2026, no total de <strong>R$ 7.485,77</strong>:</p>\n<table class=\"mini-table\">\n<thead><tr><th>Item</th><th>Loja</th><th>Valor</th><th>Pago em</th></tr></thead>\n<tbody>\n<tr><td>Notebook Samsung Galaxy Book4</td><td>Magazine Luiza</td><td>R$ 3.335,00</td><td>23/11/2026</td></tr>\n<tr><td>Pedido não identificado no comprovante</td><td>Magazine Luiza</td><td>R$ 3.472,00</td><td>26/11/2026</td></tr>\n<tr><td>Microsoft 365 Family (licença digital)</td><td>KaBuM!</td><td>R$ 439,99</td><td>23/11/2026</td></tr>\n<tr><td>Webcam Logitech C270 e mouse Multilaser</td><td>Kalunga</td><td>R$ 238,78</td><td>boleto com vencimento em 20/11/2026</td></tr>\n</tbody>\n</table>\n<p>Os pagamentos foram feitos por boleto, pela conta da OMA. Os comprovantes <strong>não dizem onde os equipamentos serão usados</strong> (administração, portaria ou zeladoria), nem o que foi comprado no segundo pedido da Magazine Luiza.</p>\n<p class=\"note\">Os comprovantes ficam guardados, mas não são publicados no site porque trazem dados bancários. Essas despesas devem aparecer no <strong>balancete</strong> do mês, que pode ser consultado no <a href=\"#faq-portal-oma-winker\">portal da OMA</a>. Dúvidas sobre as compras podem ser levadas ao síndico ou ao Conselho.</p>",
+        "q": "O que o condomínio já comprou e pagou?",
+        "a": "<p>A administradora <strong>OMA</strong> enviou os comprovantes de <strong>5 pagamentos</strong> feitos para o condomínio entre novembro e dezembro de 2026, no total de <strong>R$ 7.562,76</strong>:</p>\n<table class=\"mini-table\">\n<thead><tr><th>Item</th><th>Fornecedor</th><th>Valor</th><th>Pago em</th></tr></thead>\n<tbody>\n<tr><td>Notebook Samsung Galaxy Book4</td><td>Magazine Luiza</td><td>R$ 3.335,00</td><td>23/11/2026</td></tr>\n<tr><td>Geladeira, purificador de água e micro-ondas</td><td>Magazine Luiza</td><td>R$ 3.472,00</td><td>26/11/2026</td></tr>\n<tr><td>Microsoft 365 Family (licença digital)</td><td>KaBuM!</td><td>R$ 439,99</td><td>23/11/2026</td></tr>\n<tr><td>Webcam Logitech C270 e mouse Multilaser</td><td>Kalunga</td><td>R$ 238,78</td><td>boleto com vencimento em 20/11/2026</td></tr>\n<tr><td>Taxa do Operador Nacional do Registro (ONR)</td><td>Registro eletrônico de imóveis</td><td>R$ 76,99</td><td>04/12/2026</td></tr>\n</tbody>\n</table>\n<p>Os pagamentos foram feitos por boleto, pela conta da OMA. Os comprovantes <strong>não dizem onde os itens serão usados</strong> (por exemplo, administração, portaria ou copa dos funcionários). O ONR é o órgão do registro eletrônico de imóveis. O comprovante não diz qual serviço foi pago. A data é próxima do registro da <a href=\"#faq-resultado-agi\">ata da AGI</a> (11/12/2026), mas isso não está confirmado.</p>\n<p class=\"note\">Os comprovantes ficam guardados, mas não são publicados no site porque trazem dados bancários. Essas despesas devem aparecer no <strong>balancete</strong> do mês, que pode ser consultado no <a href=\"#faq-portal-oma-winker\">portal da OMA</a>. Dúvidas sobre as compras podem ser levadas ao síndico ou ao Conselho.</p>",
         "tags": [
             "compras",
             "notebook",
@@ -2125,13 +2125,19 @@
             "despesas",
             "prestação de contas",
             "OMA",
-            "balancete"
+            "balancete",
+            "geladeira",
+            "micro-ondas",
+            "purificador",
+            "ONR",
+            "registro"
         ],
         "src": [
             "1E410MMAgejYjAJtt3R7GthnjIgh8vhSt",
             "1Rggf0D4m-kmNXcV6dGxfD-G-j7z3cRF4",
             "1s53CICGo7ufNACuLq3VwANf6y0eMHPTY",
-            "1vImi-a-RxUjbmVZYW99JSijz7H-66f_o"
+            "1vImi-a-RxUjbmVZYW99JSijz7H-66f_o",
+            "19F1OyHb9lzFu9NOHR5-Onj1qioNUuUx2"
         ],
         "sort": 73,
         "published": 1,
