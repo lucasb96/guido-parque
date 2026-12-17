@@ -1334,7 +1334,7 @@
         "cat": "instalacoes",
         "status": "oficial",
         "q": "O condomínio vem com câmeras (CFTV)?",
-        "a": "<p><strong>Não.</strong> Os equipamentos de CFTV <strong>não fazem parte da entrega</strong>. O condomínio terá que comprá-los depois.</p>\n<p><strong>Atualização:</strong> a AGI aprovou o <strong>pacote completo de segurança</strong>, com a <strong>JF Security</strong> (R$ 324.000 em 12 parcelas, segundo a ata da AGI). A meta é ter o <strong>reconhecimento facial e as 16 câmeras principais</strong> funcionando até o fim da 1ª quinzena de dezembro; o restante (até 85 câmeras e a cerca elétrica) será instalado por etapas (comunicado do síndico de 01/12/2026, <a href=\"#faq-implantacao-condominio\">resumo</a>).</p>\n<p><strong>08/12/2026:</strong> o <strong>reconhecimento facial</strong> já foi implantado (<a href=\"#faq-acesso-facial\">como fazer o cadastro</a>).</p>\n<p><strong>Câmeras</strong> (<a href=\"#doc-1wEe8nckRQbgFejdWv8Dw81KUNPWuHpZO\">comunicado do síndico de 16/12/2026</a>): as câmeras das <strong>Torres 1 e 2</strong> já estão prontas e <strong>gravando</strong>, e a tela de 32\" da portaria já foi instalada. A expectativa é ter <strong>mais de 50 câmeras</strong> funcionando e na tela da portaria até a sexta-feira da semana seguinte ao comunicado.</p>",
+        "a": "<p><strong>Não.</strong> Os equipamentos de CFTV <strong>não fazem parte da entrega</strong>. O condomínio terá que comprá-los depois.</p>\n<p><strong>Atualização:</strong> a AGI aprovou o <strong>pacote completo de segurança</strong>, com a <strong>JF Security</strong> (R$ 324.000 em 12 parcelas, segundo a ata da AGI). A meta é ter o <strong>reconhecimento facial e as 16 câmeras principais</strong> funcionando até o fim da 1ª quinzena de dezembro; o restante (até 85 câmeras e a cerca elétrica) será instalado por etapas (comunicado do síndico de 01/12/2026, <a href=\"#faq-implantacao-condominio\">resumo</a>).</p>\n<p><strong>08/12/2026:</strong> o <strong>reconhecimento facial</strong> já foi implantado (<a href=\"#faq-acesso-facial\">como fazer o cadastro</a>).</p>\n<p><strong>Câmeras</strong> (<a href=\"#doc-1wEe8nckRQbgFejdWv8Dw81KUNPWuHpZO\">comunicado do síndico de 16/12/2026</a>): as câmeras das <strong>Torres 1 e 2</strong> já estão prontas e <strong>gravando</strong>, e a tela de 32\" da portaria já foi instalada. A expectativa é ter <strong>mais de 50 câmeras</strong> funcionando e na tela da portaria até a sexta-feira da semana seguinte ao comunicado.</p>\n<p><strong>17/12/2026</strong> (<a href=\"#doc-1pd4oB5-6Ea87hvZOM7UF5Pr6no9rtCAm\">comunicado do síndico</a>): o monitoramento das <strong>Torres 1, 2 e 3 está concluído</strong> e em pleno funcionamento. As imagens aparecem <strong>em tempo real</strong> na central de monitoramento da portaria. A instalação continua para ampliar a cobertura.</p>",
         "tags": [
             "CFTV",
             "JF Security",
@@ -1344,16 +1344,18 @@
             "monitoramento",
             "portaria",
             "reconhecimento facial",
-            "segurança"
+            "segurança",
+            "Torre 3"
         ],
         "src": [
+            "1pd4oB5-6Ea87hvZOM7UF5Pr6no9rtCAm",
             "1wEe8nckRQbgFejdWv8Dw81KUNPWuHpZO",
             "1pVytJJTAJPQvAyLSw5KOB1kB4phxLp7o",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73"
         ],
         "sort": 52,
         "published": 1,
-        "updated_at": "2026-12-16 10:00:00"
+        "updated_at": "2026-12-17 17:30:00"
     },
     {
         "id": "internet",
@@ -2181,7 +2183,7 @@
         "cat": "condominio",
         "status": "analise",
         "q": "Os valores das propostas da AGI estão de acordo com o mercado?",
-        "a": "<p>Comparamos os principais itens da previsão da AGI com referências de mercado. A maioria está perto do mercado. <strong>Três itens aparecem acima: elevadores, portaria e limpeza</strong>, que juntos são 62% das despesas.</p>\n<table class=\"mini-table\">\n<thead><tr><th>Item</th><th>Na proposta</th><th>Referência de mercado</th></tr></thead>\n<tbody>\n<tr><td>Manutenção dos elevadores</td><td>R$ 2.037 por elevador</td><td><a href=\"https://base.ohub.com.br/facilities/manutencao-e-sistemas-prediais/elevadores/artigos/quanto-custa-manutencao-mensal-de-elevador-no-brasil\" target=\"_blank\" rel=\"noopener\">R$ 800 a R$ 1.800</a>, com peças</td></tr>\n<tr><td>Portaria 24h (por posto)</td><td>R$ 26.590,63</td><td><a href=\"https://primebid.com.br/blog/custos-portaria-24h-sp\" target=\"_blank\" rel=\"noopener\">R$ 23.500 a R$ 25.000</a></td></tr>\n<tr><td>Auxiliar de limpeza (por pessoa)</td><td>R$ 6.357,95</td><td><a href=\"https://www.ohub.com.br/precos/limpeza-terceirizada\" target=\"_blank\" rel=\"noopener\">R$ 5.200 a R$ 6.200</a></td></tr>\n<tr><td>Taxa da administradora</td><td>R$ 17,20 por unidade</td><td><a href=\"https://condominizando.com.br/blog/noticias-3/quanto-custa-uma-administradora-de-condominio-em-2026-27\" target=\"_blank\" rel=\"noopener\">R$ 15 a R$ 40</a> por unidade</td></tr>\n<tr><td>Segurança completa (compra)</td><td>R$ 324.000</td><td>R$ 95 a 260 mil (estimativa nossa, por componente)</td></tr>\n<tr><td>Lavanderia (preço ao morador)</td><td>R$ 9,00 por lavagem ou secagem</td><td><a href=\"https://www.band.com.br/nacional/brasil/lavanderias-de-autoatendimento-crescem-e-viram-alternativa-no-brasil\" target=\"_blank\" rel=\"noopener\">R$ 13 a R$ 22</a> por lavagem + secagem</td></tr>\n<tr><td>Minimercado (repasse ao condomínio)</td><td>5% do faturamento bruto + R$ 10 mil de bônus</td><td><a href=\"https://beabadalojaautonoma.com.br/qual-o-lucro-de-um-mini-mercado-em-um-condominio/\" target=\"_blank\" rel=\"noopener\">3% a 6%</a> do faturamento</td></tr>\n</tbody>\n</table>\n<p><strong>Segurança:</strong> a AGI aprovou a <strong>completa</strong> (JF Security). As duas opções eram compra parcelada (veja <a href=\"#faq-valor-condominio\">quanto vai custar</a>). A completa inclui 85 câmeras, 2 terminais faciais e cerca elétrica em todo o perímetro. A estimativa depende do tamanho do perímetro, que não está na <a href=\"#doc-1rN1LmiRp9jc21evHb7UEYWsmQ5KBmOth\">proposta</a>.</p>\n<p><strong>Lavanderia e minimercado:</strong> não custam nada ao condomínio; quem usa paga. Na <a href=\"#doc-1wSYdhMIt-KVbAUDilX5c0i2ngilAvWTw\">proposta da lavanderia</a> cada lavagem ou secagem custa <strong>R$ 9,00</strong> (R$ 18 as duas), dentro da faixa de mercado; o percentual de repasse ao condomínio não está legível. Ela prevê 3 conjuntos de lavadora com secadora empilhada (as \"3 torres\" da proposta), de 10 kg cada, para os 744 apartamentos. O contrato da lavanderia é de 48 meses; o do <a href=\"#doc-1Qa1tSkrd51Ed0jC3HjAV6QSzlH6LfyqU\">minimercado</a>, de 24.</p>\n<p><strong>Onde dá para economizar sem cortar serviço:</strong> cotar portaria, limpeza e elevadores com outras empresas, com o mesmo escopo, pode reduzir algo como <strong>R$ 12 a R$ 27 por apartamento por mês</strong>. Nos elevadores, convém esperar o fim da garantia do fabricante. Mudanças maiores, como a portaria híbrida (remota em parte do dia), exigem assembleia e avaliação de segurança.</p>\n<p class=\"note\">As referências vêm de sites de empresas do setor, consultados em 25/11/2026. Elas indicam onde vale pedir orçamento, não são preço fechado. Esta comparação é informativa e não é uma recomendação de voto.</p>",
+        "a": "<p>Comparamos os principais itens da previsão da AGI com referências de mercado. A maioria está perto do mercado. <strong>Três itens aparecem acima: elevadores, portaria e limpeza</strong>, que juntos são 62% das despesas.</p>\n<table class=\"mini-table\">\n<thead><tr><th>Item</th><th>Na proposta</th><th>Referência de mercado</th></tr></thead>\n<tbody>\n<tr><td>Manutenção dos elevadores</td><td>R$ 2.037 por elevador</td><td><a href=\"https://base.ohub.com.br/facilities/manutencao-e-sistemas-prediais/elevadores/artigos/quanto-custa-manutencao-mensal-de-elevador-no-brasil\" target=\"_blank\" rel=\"noopener\">R$ 800 a R$ 1.800</a>, com peças</td></tr>\n<tr><td>Portaria 24h (por posto)</td><td>R$ 26.590,63</td><td><a href=\"https://primebid.com.br/blog/custos-portaria-24h-sp\" target=\"_blank\" rel=\"noopener\">R$ 23.500 a R$ 25.000</a></td></tr>\n<tr><td>Auxiliar de limpeza (por pessoa)</td><td>R$ 6.357,95</td><td><a href=\"https://www.ohub.com.br/precos/limpeza-terceirizada\" target=\"_blank\" rel=\"noopener\">R$ 5.200 a R$ 6.200</a></td></tr>\n<tr><td>Taxa da administradora</td><td>R$ 17,20 por unidade</td><td><a href=\"https://condominizando.com.br/blog/noticias-3/quanto-custa-uma-administradora-de-condominio-em-2026-27\" target=\"_blank\" rel=\"noopener\">R$ 15 a R$ 40</a> por unidade</td></tr>\n<tr><td>Segurança completa (compra)</td><td>R$ 324.000</td><td>R$ 95 a 260 mil (estimativa nossa, por componente)</td></tr>\n<tr><td>Lavanderia (preço ao morador)</td><td>R$ 9,00 por lavagem ou secagem</td><td><a href=\"https://www.band.com.br/nacional/brasil/lavanderias-de-autoatendimento-crescem-e-viram-alternativa-no-brasil\" target=\"_blank\" rel=\"noopener\">R$ 13 a R$ 22</a> por lavagem + secagem</td></tr>\n<tr><td>Minimercado (repasse ao condomínio)</td><td>5% do faturamento bruto + R$ 10 mil de bônus</td><td><a href=\"https://beabadalojaautonoma.com.br/qual-o-lucro-de-um-mini-mercado-em-um-condominio/\" target=\"_blank\" rel=\"noopener\">3% a 6%</a> do faturamento</td></tr>\n</tbody>\n</table>\n<p><strong>Segurança:</strong> a AGI aprovou a <strong>completa</strong> (JF Security). As duas opções eram compra parcelada (veja <a href=\"#faq-valor-condominio\">quanto vai custar</a>). A completa inclui 85 câmeras, 2 terminais faciais e cerca elétrica em todo o perímetro. A estimativa depende do tamanho do perímetro, que não está na <a href=\"#doc-1rN1LmiRp9jc21evHb7UEYWsmQ5KBmOth\">proposta</a>.</p>\n<p><strong>Lavanderia e minimercado:</strong> não custam nada ao condomínio; quem usa paga. Na <a href=\"#doc-1wSYdhMIt-KVbAUDilX5c0i2ngilAvWTw\">proposta da lavanderia</a> cada lavagem ou secagem custa <strong>R$ 9,00</strong> (R$ 18 as duas), dentro da faixa de mercado; o repasse ao condomínio é de <strong>10%</strong> do valor bruto dos ciclos, e a água e a energia são reembolsadas (<a href=\"#doc-1JqbnL1fCW2Y7vZwwCSIRiE5vkXS8iwtg\">comunicado de 17/12/2026</a>). Serão 3 lavadoras e 3 secadoras para os 744 apartamentos (comunicado de 17/12/2026). O contrato da lavanderia é de 48 meses; o do <a href=\"#doc-1Qa1tSkrd51Ed0jC3HjAV6QSzlH6LfyqU\">minimercado</a>, de 24.</p>\n<p><strong>Onde dá para economizar sem cortar serviço:</strong> cotar portaria, limpeza e elevadores com outras empresas, com o mesmo escopo, pode reduzir algo como <strong>R$ 12 a R$ 27 por apartamento por mês</strong>. Nos elevadores, convém esperar o fim da garantia do fabricante. Mudanças maiores, como a portaria híbrida (remota em parte do dia), exigem assembleia e avaliação de segurança.</p>\n<p class=\"note\">As referências vêm de sites de empresas do setor, consultados em 25/11/2026. Elas indicam onde vale pedir orçamento, não são preço fechado. Esta comparação é informativa e não é uma recomendação de voto.</p>",
         "tags": [
             "mercado",
             "comparativo",
@@ -2208,7 +2210,7 @@
         ],
         "sort": 73,
         "published": 1,
-        "updated_at": "2026-12-01 21:00:00"
+        "updated_at": "2026-12-17 17:30:00"
     },
     {
         "id": "vagas",
@@ -2781,7 +2783,7 @@
         "cat": "lazer",
         "status": "oficial",
         "q": "Como funcionam a lavanderia e o easy market?",
-        "a": "<p>Os dois são <strong>pay-per-use</strong>: cada morador paga pelo que usar, com autoatendimento via QR code. A AGI <strong>aprovou a Market4U</strong> para operar os dois (ata registrada em 11/12/2026). Não há custo para o condomínio, e a empresa repassa parte do faturamento ao condomínio depois que começar a funcionar.</p>\n<ul><li><strong>Lavanderia:</strong> 2 lavadoras e 3 secadoras.</li><li><strong>Easy market:</strong> entregue decorado. Geladeiras, prateleiras e produtos ficam por conta do operador.</li></ul>",
+        "a": "<p>Os dois são <strong>pay-per-use</strong>: cada morador paga pelo que usar, com autoatendimento via QR code. A AGI <strong>aprovou a Market4U</strong> para operar os dois (ata registrada em 11/12/2026). Não há custo para o condomínio.</p>\n<p><strong>Lavanderia</strong> (<a href=\"#doc-1JqbnL1fCW2Y7vZwwCSIRiE5vkXS8iwtg\">comunicado do síndico de 17/12/2026</a>):</p>\n<ul>\n<li><strong>Preço:</strong> lavagem <strong>R$ 9,00</strong> por ciclo, secagem <strong>R$ 9,00</strong> por ciclo, lavar + secar <strong>R$ 18,00</strong>.</li>\n<li><strong>Sem mensalidade:</strong> o morador paga só quando usar.</li>\n<li><strong>Estrutura:</strong> <strong>3 lavadoras e 3 secadoras</strong>.</li>\n<li><strong>Previsão de liberação:</strong> <strong>fim de janeiro de 2027</strong>.</li>\n</ul>\n<p><strong>O que o condomínio ganha:</strong> repasse de <strong>10% do valor bruto</strong> dos ciclos pagos, <strong>reembolso integral</strong> da água e da energia gastas pela lavanderia, e insumos e manutenção das máquinas por conta da operadora (conforme a proposta comercial).</p>\n<p><strong>Easy market:</strong> entregue decorado. Geladeiras, prateleiras e produtos ficam por conta do operador, que repassa parte do faturamento ao condomínio.</p>",
         "tags": [
             "Market4U",
             "easy market",
@@ -2789,9 +2791,14 @@
             "lavanderia",
             "mercado",
             "pay per use",
-            "secadora"
+            "secadora",
+            "preço",
+            "R$ 9",
+            "repasse",
+            "janeiro"
         ],
         "src": [
+            "1JqbnL1fCW2Y7vZwwCSIRiE5vkXS8iwtg",
             "1JDF42Rj13rSNlH4SLw9CpJL4CNPe-Cub",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73",
@@ -2799,7 +2806,7 @@
         ],
         "sort": 97,
         "published": 1,
-        "updated_at": "2026-12-15 14:30:00"
+        "updated_at": "2026-12-17 17:30:00"
     },
     {
         "id": "reserva-areas-comuns",
