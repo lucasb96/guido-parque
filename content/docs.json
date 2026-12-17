@@ -1198,5 +1198,29 @@
         "doc_date": "04/12/2026",
         "is_public": 0,
         "review_status": "reviewed"
+    },
+    "1JqbnL1fCW2Y7vZwwCSIRiE5vkXS8iwtg": {
+        "title": "Comunicado: lavanderia, condições negociadas",
+        "description": "Lavagem ou secagem por R$ 9,00 o ciclo, sem mensalidade, repasse de 10% ao condomínio, 3 lavadoras e 3 secadoras, liberação prevista para o fim de janeiro de 2027.",
+        "doc_type": "Síndico",
+        "doc_date": "17/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1IHMxk3pTo41q8iq6Gk6dAu3W9fRodam9": {
+        "title": "Comunicado: Sala Game pronta",
+        "description": "O síndico informa que a Sala Game do condomínio está pronta.",
+        "doc_type": "Síndico",
+        "doc_date": "17/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1pd4oB5-6Ea87hvZOM7UF5Pr6no9rtCAm": {
+        "title": "Comunicado: câmeras das Torres 1, 2 e 3 concluídas",
+        "description": "Monitoramento das Torres 1, 2 e 3 concluído, com imagens em tempo real na central da portaria.",
+        "doc_type": "Síndico",
+        "doc_date": "17/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
     }
 }

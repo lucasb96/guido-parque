@@ -284,6 +284,12 @@
             "state": "next"
         },
         {
+            "date": "Fim de jan/27",
+            "title": "Lavanderia liberada (previsão)",
+            "text": "3 lavadoras e 3 secadoras, R$ 9,00 por ciclo (<a href=\"#faq-pay-per-use\">detalhes</a>).",
+            "state": "next"
+        },
+        {
             "date": "29/04/2027",
             "title": "Fim da carência",
             "text": "Data-limite com os 180 dias de tolerância.",
@@ -319,7 +325,7 @@
         {
             "name": "Salão de games",
             "icon": "gamepad-2",
-            "items": "TV · pufes · banco e mesa de apoio"
+            "items": "TV · pufes · banco e mesa de apoio · pronto (comunicado de 17/12/2026)"
         },
         {
             "name": "Coworking (4)",
@@ -369,7 +375,7 @@
         {
             "name": "Lavanderia (pay-per-use)",
             "icon": "washing-machine",
-            "items": "2 lavadoras · 3 secadoras · tanque · bancada"
+            "items": "3 lavadoras · 3 secadoras · tanque · bancada"
         },
         {
             "name": "Easy market (pay-per-use)",
@@ -1790,6 +1796,18 @@
         ]
     },
     "announcements": [
+        {
+            "date": "17/12/2026",
+            "title": "Lavanderia: R$ 9,00 por ciclo",
+            "text": "3 lavadoras e 3 secadoras, sem mensalidade. Liberação prevista para o fim de janeiro de 2027.",
+            "link": "#faq-pay-per-use"
+        },
+        {
+            "date": "17/12/2026",
+            "title": "Câmeras das Torres 1, 2 e 3 concluídas",
+            "text": "Imagens em tempo real na central da portaria. A Sala Game também está pronta.",
+            "link": "#faq-cftv"
+        },
         {
             "date": "16/12/2026",
             "title": "AGE em 21/12, às 19h",
