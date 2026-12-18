@@ -318,7 +318,7 @@
         "cat": "entrega",
         "status": "oficial",
         "q": "A partir de quando começo a pagar condomínio, luz e gás?",
-        "a": "<p>A cobrança do condomínio <strong>não começa durante a obra</strong>. Ela só começa <strong>depois da AGI</strong>. No cenário previsto pela Cury, condomínio, energia e demais encargos passam a ser do proprietário <strong>a partir do recebimento das chaves</strong>.</p>",
+        "a": "<p>A cobrança do condomínio <strong>não começa durante a obra</strong>. Ela só começa <strong>depois da AGI</strong>. No cenário previsto pela Cury, condomínio, energia e demais encargos passam a ser do proprietário <strong>a partir do recebimento das chaves</strong>.</p>\n<p><strong>Recebi o boleto, mas ainda não fiz a vistoria ou não peguei as chaves</strong> (<span data-doc=\"ESCLA\">comunicado da OMA de 18/12/2026</span>):</p>\n<ul>\n<li>A OMA emite os boletos, mas <strong>quem decide quando você passa a pagar é o seu contrato com a Cury</strong>. A OMA não tem acesso ao que foi combinado com cada comprador.</li>\n<li>Procure no <strong>contrato de compra e venda</strong> (ou na renegociação com a Cury) a <strong>cláusula que diz quando o pagamento passa a ser seu</strong>.</li>\n<li>Dúvidas sobre isso são <strong>com a Cury</strong>: telefone <strong>(11) 3117-1300</strong> ou portal <a href=\"https://www.relacionamentocury.com.br\" target=\"_blank\" rel=\"noopener\">relacionamentocury.com.br</a>.</li>\n</ul>\n<p><strong>No site ou app da OMA:</strong></p>\n<ul>\n<li>A aba <strong>\"Boletos\"</strong> mostra o que está <strong>disponível para pagar</strong>.</li>\n<li>A aba <strong>\"Histórico\"</strong> mostra a <strong>discriminação das despesas</strong> cobradas, para transparência.</li>\n<li>Se a cota da sua unidade ainda é da Cury, você vê só o histórico, e o boleto fica <strong>bloqueado</strong> para evitar pagamento em dobro.</li>\n</ul>\n<p class=\"note\">Antes de reclamar do boleto, confira na aba \"Boletos\" se existe mesmo um boleto para pagar. Os comunicados da OMA são enviados a todos os moradores, mesmo a quem ainda não precisa pagar.</p>",
         "tags": [
             "condomínio",
             "taxa",
@@ -326,7 +326,14 @@
             "energia",
             "despesas",
             "pagar",
-            "começa"
+            "começa",
+            "boleto",
+            "OMA",
+            "vistoria",
+            "chaves",
+            "bloqueado",
+            "histórico",
+            "contrato"
         ],
         "src": [
             "1pVytJJTAJPQvAyLSw5KOB1kB4phxLp7o",
@@ -334,7 +341,7 @@
         ],
         "sort": 8,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:01"
+        "updated_at": "2026-12-18 18:00:00"
     },
     {
         "id": "apos-chaves",
@@ -2150,7 +2157,7 @@
         "cat": "condominio",
         "status": "oficial",
         "q": "Quanto vai custar o condomínio?",
-        "a": "<p><strong>Confirmado na <a href=\"#faq-resultado-agi\">ata da AGI</a></strong> (registrada em 11/12/2026): a previsão aprovada é a da <strong>segurança completa</strong>. Boletos a partir de <strong>dezembro/2026</strong>, com vencimento todo <strong>dia 10</strong>. Escolha o seu apartamento para ver o valor:</p>\n<div class=\"calc-condo\"></div>\n<p><strong>Como a conta é feita:</strong> as despesas do condomínio (R$ 198.392,05 por mês) mais o fundo de reserva de 5% são divididos pela <strong>fração ideal</strong> de cada unidade. Para três em cada quatro apartamentos, isso dá entre <strong>R$ 272 e R$ 276</strong> por mês, antes da segurança.</p>\n<p><strong>Segurança: foi aprovada a completa</strong> (comunicado do síndico de 01/12/2026). A diferença é temporária. As duas opções são a <strong>compra parcelada</strong> de equipamentos, não uma mensalidade para sempre (<a href=\"#doc-1rN1LmiRp9jc21evHb7UEYWsmQ5KBmOth\">proposta de segurança</a>):</p>\n<ul>\n<li><strong>Básica:</strong> 16 câmeras e 2 terminais faciais, por R$ 42.000 (10 × R$ 4.200). Cerca de <strong>R$ 5,50 a mais</strong> por mês, durante 10 meses.</li>\n<li><strong>Completa:</strong> 85 câmeras (inclusive nos elevadores), 2 terminais faciais e cerca elétrica em todo o perímetro, por R$ 324.000 (12 × R$ 27.000). Cerca de <strong>R$ 35 a R$ 41 a mais</strong> por mês, durante 12 meses.</li>\n</ul>\n<p><strong>Pela ata, o total aprovado é de R$ 235.311,65 por mês</strong> (despesas de R$ 198.392,05 + fundo de reserva de R$ 9.919,60 + segurança de R$ 27.000). No quadro de rateio, o total por apartamento vai de <strong>R$ 307,55 a R$ 359,56</strong>; a maioria fica entre R$ 307 e R$ 312.</p>\n<p class=\"note\"><strong>Não estão na previsão:</strong> a água e a luz das áreas comuns, rateadas todo mês pela fração ideal conforme as contas das concessionárias, e o <a href=\"#faq-iptu\">IPTU</a> enquanto não for individualizado. Como o <a href=\"#faq-resultado-agi\">síndico eleito é morador</a>, não entram os R$ 14 por unidade das empresas de síndico profissional. Mas a apresentação da AGI prevê que, com síndico morador, o condomínio contrate assessoria jurídica e de engenharia, e esse custo ainda não foi informado. O valor real do boleto deve ficar acima da previsão.</p>\n<p>Veja a tabela completa na <a href=\"#doc-1CydSUxYdIqK9def-poi5WRj4R1YRPXuW\">apresentação da AGI</a>.</p>",
+        "a": "<p><strong>Confirmado na <a href=\"#faq-resultado-agi\">ata da AGI</a></strong> (registrada em 11/12/2026): a previsão aprovada é a da <strong>segurança completa</strong>. Boletos a partir de <strong>dezembro/2026</strong>. Escolha o seu apartamento para ver o valor:</p>\n<div class=\"calc-condo\"></div>\n<p><strong>Vencimentos</strong> (<span data-doc=\"COMPOS\">comunicado da OMA de 18/12/2026</span>):</p>\n<table class=\"mini-table\">\n<thead><tr><th>Cota</th><th>Vencimento</th></tr></thead>\n<tbody>\n<tr><td>Dezembro/2026</td><td><strong>28/12/2026</strong> (prorrogado, excepcionalmente)</td></tr>\n<tr><td>Janeiro/2027</td><td><strong>15/01/2027</strong> (excepcionalmente)</td></tr>\n<tr><td>A partir de fevereiro/2027</td><td>todo <strong>dia 10</strong>, como aprovado na AGI</td></tr>\n</tbody>\n</table>\n<p>O boleto chega por <strong>e-mail</strong> e fica na aba <strong>\"Boletos\"</strong> do <a href=\"#faq-portal-oma-winker\">site ou app da OMA</a>.</p>\n<p><strong>O que vem no boleto de dezembro:</strong></p>\n<ul>\n<li><strong>Cota ordinária:</strong> mão de obra terceirizada e serviços, conservação e manutenção dos elevadores e equipamentos, materiais (limpeza, escritório) e manutenções periódicas das áreas comuns.</li>\n<li><strong>Fundo de reserva:</strong> uma poupança do condomínio para despesas fora da previsão. No <strong>primeiro ano</strong>, como aprovado na AGI, o dinheiro arrecadado vai para a <strong>compra do enxoval</strong> do condomínio (veja <a href=\"#faq-compras-condominio\">o que já foi comprado</a>).</li>\n<li><strong>Projeto de segurança:</strong> parcela <strong>01/12</strong>, rateada pela fração ideal.</li>\n</ul>\n<p>Os <strong>próximos boletos</strong> vão incluir também os rateios das contas de consumo (água e luz das áreas comuns), o <a href=\"#faq-iptu\">IPTU</a> e outras verbas aprovadas em assembleias futuras.</p>\n<p><strong>Como a conta é feita:</strong> as despesas do condomínio (R$ 198.392,05 por mês) mais o fundo de reserva de 5% são divididos pela <strong>fração ideal</strong> de cada unidade. Para três em cada quatro apartamentos, isso dá entre <strong>R$ 272 e R$ 276</strong> por mês, antes da segurança.</p>\n<p><strong>Segurança: foi aprovada a completa</strong> (comunicado do síndico de 01/12/2026). A diferença é temporária. As duas opções são a <strong>compra parcelada</strong> de equipamentos, não uma mensalidade para sempre (<a href=\"#doc-1rN1LmiRp9jc21evHb7UEYWsmQ5KBmOth\">proposta de segurança</a>):</p>\n<ul>\n<li><strong>Básica:</strong> 16 câmeras e 2 terminais faciais, por R$ 42.000 (10 × R$ 4.200). Cerca de <strong>R$ 5,50 a mais</strong> por mês, durante 10 meses.</li>\n<li><strong>Completa:</strong> 85 câmeras (inclusive nos elevadores), 2 terminais faciais e cerca elétrica em todo o perímetro, por R$ 324.000 (12 × R$ 27.000). Cerca de <strong>R$ 35 a R$ 41 a mais</strong> por mês, durante 12 meses.</li>\n</ul>\n<p><strong>Pela ata, o total aprovado é de R$ 235.311,65 por mês</strong> (despesas de R$ 198.392,05 + fundo de reserva de R$ 9.919,60 + segurança de R$ 27.000). No quadro de rateio, o total por apartamento vai de <strong>R$ 307,55 a R$ 359,56</strong>; a maioria fica entre R$ 307 e R$ 312.</p>\n<p class=\"note\"><strong>Não estão na previsão:</strong> a água e a luz das áreas comuns, rateadas todo mês pela fração ideal conforme as contas das concessionárias, e o <a href=\"#faq-iptu\">IPTU</a> enquanto não for individualizado. Como o <a href=\"#faq-resultado-agi\">síndico eleito é morador</a>, não entram os R$ 14 por unidade das empresas de síndico profissional. Mas a apresentação da AGI prevê que, com síndico morador, o condomínio contrate assessoria jurídica e de engenharia, e esse custo ainda não foi informado. O valor real do boleto deve ficar acima da previsão.</p>\n<p>Veja a tabela completa na <a href=\"#doc-1CydSUxYdIqK9def-poi5WRj4R1YRPXuW\">apresentação da AGI</a>.</p>",
         "tags": [
             "calculadora",
             "condomínio",
@@ -2166,7 +2173,12 @@
             "simular",
             "taxa",
             "unidade",
-            "valor"
+            "valor",
+            "vencimento",
+            "boleto",
+            "28/12",
+            "15/01",
+            "enxoval"
         ],
         "src": [
             "1JDF42Rj13rSNlH4SLw9CpJL4CNPe-Cub",
@@ -2176,7 +2188,7 @@
         ],
         "sort": 73,
         "published": 1,
-        "updated_at": "2026-12-15 14:30:00"
+        "updated_at": "2026-12-18 18:00:00"
     },
     {
         "id": "propostas-x-mercado",
