@@ -171,7 +171,7 @@
             }
         ],
         "average": 99.2,
-        "checked_at": "2026-12-18 17:24:33",
+        "checked_at": "2026-12-18 19:51:26",
         "changed_at": "2026-12-12 21:11:00",
         "source": "https://cury.net/imovel/SP/zona-sul/guido-parque-nacoes-unidas"
     },
@@ -211,6 +211,6 @@
     ],
     "initialized": true,
     "initialized_at": "2026-11-13 22:13:55",
-    "last_sync": "2026-12-18 17:24:33",
+    "last_sync": "2026-12-18 19:51:26",
     "extractor_version": 4
 }
