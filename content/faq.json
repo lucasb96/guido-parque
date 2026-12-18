@@ -318,7 +318,7 @@
         "cat": "entrega",
         "status": "oficial",
         "q": "A partir de quando começo a pagar condomínio, luz e gás?",
-        "a": "<p>A cobrança do condomínio <strong>não começa durante a obra</strong>. Ela só começa <strong>depois da AGI</strong>. No cenário previsto pela Cury, condomínio, energia e demais encargos passam a ser do proprietário <strong>a partir do recebimento das chaves</strong>.</p>\n<p><strong>Recebi o boleto, mas ainda não fiz a vistoria ou não peguei as chaves</strong> (<span data-doc=\"ESCLA\">comunicado da OMA de 18/12/2026</span>):</p>\n<ul>\n<li>A OMA emite os boletos, mas <strong>quem decide quando você passa a pagar é o seu contrato com a Cury</strong>. A OMA não tem acesso ao que foi combinado com cada comprador.</li>\n<li>Procure no <strong>contrato de compra e venda</strong> (ou na renegociação com a Cury) a <strong>cláusula que diz quando o pagamento passa a ser seu</strong>.</li>\n<li>Dúvidas sobre isso são <strong>com a Cury</strong>: telefone <strong>(11) 3117-1300</strong> ou portal <a href=\"https://www.relacionamentocury.com.br\" target=\"_blank\" rel=\"noopener\">relacionamentocury.com.br</a>.</li>\n</ul>\n<p><strong>No site ou app da OMA:</strong></p>\n<ul>\n<li>A aba <strong>\"Boletos\"</strong> mostra o que está <strong>disponível para pagar</strong>.</li>\n<li>A aba <strong>\"Histórico\"</strong> mostra a <strong>discriminação das despesas</strong> cobradas, para transparência.</li>\n<li>Se a cota da sua unidade ainda é da Cury, você vê só o histórico, e o boleto fica <strong>bloqueado</strong> para evitar pagamento em dobro.</li>\n</ul>\n<p class=\"note\">Antes de reclamar do boleto, confira na aba \"Boletos\" se existe mesmo um boleto para pagar. Os comunicados da OMA são enviados a todos os moradores, mesmo a quem ainda não precisa pagar.</p>",
+        "a": "<p>A cobrança do condomínio <strong>não começa durante a obra</strong>. Ela só começa <strong>depois da AGI</strong>. No cenário previsto pela Cury, condomínio, energia e demais encargos passam a ser do proprietário <strong>a partir do recebimento das chaves</strong>.</p>\n<p><strong>Recebi o boleto, mas ainda não fiz a vistoria ou não peguei as chaves</strong> (<a href=\"#doc-1f0epahCjtExFrhARdcr7et4KRVNbCp47\">comunicado da OMA de 18/12/2026</a>):</p>\n<ul>\n<li>A OMA emite os boletos, mas <strong>quem decide quando você passa a pagar é o seu contrato com a Cury</strong>. A OMA não tem acesso ao que foi combinado com cada comprador.</li>\n<li>Procure no <strong>contrato de compra e venda</strong> (ou na renegociação com a Cury) a <strong>cláusula que diz quando o pagamento passa a ser seu</strong>.</li>\n<li>Dúvidas sobre isso são <strong>com a Cury</strong>: telefone <strong>(11) 3117-1300</strong> ou portal <a href=\"https://www.relacionamentocury.com.br\" target=\"_blank\" rel=\"noopener\">relacionamentocury.com.br</a>.</li>\n</ul>\n<p><strong>No site ou app da OMA:</strong></p>\n<ul>\n<li>A aba <strong>\"Boletos\"</strong> mostra o que está <strong>disponível para pagar</strong>.</li>\n<li>A aba <strong>\"Histórico\"</strong> mostra a <strong>discriminação das despesas</strong> cobradas, para transparência.</li>\n<li>Se a cota da sua unidade ainda é da Cury, você vê só o histórico, e o boleto fica <strong>bloqueado</strong> para evitar pagamento em dobro.</li>\n</ul>\n<p class=\"note\">Antes de reclamar do boleto, confira na aba \"Boletos\" se existe mesmo um boleto para pagar. Os comunicados da OMA são enviados a todos os moradores, mesmo a quem ainda não precisa pagar.</p>",
         "tags": [
             "condomínio",
             "taxa",
@@ -336,6 +336,7 @@
             "contrato"
         ],
         "src": [
+            "1f0epahCjtExFrhARdcr7et4KRVNbCp47",
             "1pVytJJTAJPQvAyLSw5KOB1kB4phxLp7o",
             "1C9H_RhJY7jxeb4tlBZw5bEdotzJwi8LB"
         ],
@@ -1516,7 +1517,7 @@
         "cat": "reforma",
         "status": "oficial",
         "q": "Posso fechar a varanda com vidro?",
-        "a": "<p><strong>Não.</strong> O Memorial cita a Instrução Técnica 09/19 do Corpo de Bombeiros de SP, que <strong>proíbe fechamento em vidro nos terraços</strong>. O descumprimento pode impedir a renovação do AVCB do condomínio. Alterar a fachada também exige <strong>unanimidade</strong> em assembleia, segundo a Convenção.</p>\n<p><strong>Em pauta:</strong> a <a href=\"#faq-age-21-12\">AGE de 21/12/2026</a> vai apresentar e votar a <strong>padronização do envidraçamento das varandas</strong> e itens ligados (persianas, porta-balcão, piso). Aguarde o resultado antes de contratar.</p>",
+        "a": "<p><strong>Não.</strong> O Memorial cita a Instrução Técnica 09/19 do Corpo de Bombeiros de SP, que <strong>proíbe fechamento em vidro nos terraços</strong>. O descumprimento pode impedir a renovação do AVCB do condomínio. Alterar a fachada também exige <strong>unanimidade</strong> em assembleia, segundo a Convenção.</p>\n<p><strong>Em pauta:</strong> a <a href=\"#faq-age-21-12\">AGE de 21/12/2026</a> vai apresentar e votar a <strong>padronização do envidraçamento das varandas</strong> e itens ligados (persianas, porta-balcão, piso). Aguarde o resultado antes de contratar.</p>\n<p><strong>Varanda e fachada</strong> (<a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a>): nada pode ficar <strong>visível de fora</strong> na varanda ou sobre o guarda-corpo, como vasos, floreiras, móveis, eletrodomésticos, bicicletas ou varais. Também é proibido estender roupas ou tapetes na janela ou na varanda, e usar película, insulfilm ou adesivos. Telas e envidraçamento só no <strong>padrão aprovado em assembleia</strong>. Quem estiver fora da regra tem <strong>15 dias</strong>, depois da aprovação, para se adequar.</p>",
         "tags": [
             "varanda",
             "terraço",
@@ -1524,9 +1525,14 @@
             "fechamento",
             "envidraçamento",
             "sacada",
-            "fachada"
+            "fachada",
+            "vasos",
+            "varal",
+            "película",
+            "insulfilm"
         ],
         "src": [
+            "1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
@@ -1534,14 +1540,14 @@
         ],
         "sort": 56,
         "published": 1,
-        "updated_at": "2026-12-16 18:00:00"
+        "updated_at": "2026-12-18 19:00:00"
     },
     {
         "id": "horario-obra",
         "cat": "reforma",
         "status": "oficial",
         "q": "Em que horário posso fazer obra no apartamento?",
-        "a": "<p>A Convenção <strong>proíbe obras</strong>:</p>\n<ul><li>entre <strong>20h e 8h</strong>;</li><li>aos <strong>sábados depois das 16h</strong>;</li><li>aos <strong>domingos e feriados</strong>, o dia todo.</li></ul>\n<p>O entulho deve ficar dentro da unidade até ser levado direto para a caçamba ou o veículo de transporte.</p>",
+        "a": "<p><strong>Pelo <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a>:</strong> obras, reparos, montagens e uso de furadeira ou lixadeira só de <strong>segunda a sexta, das 8h às 17h</strong>, e aos <strong>sábados, das 8h às 12h</strong>. <strong>Domingos e feriados: proibido.</strong> Reparos urgentes (vazamento de água ou gás) podem ser feitos a qualquer hora, avisando o zelador ou o síndico.</p>\n<ul>\n<li><strong>Antes de começar:</strong> comunique o síndico por escrito. Obra que mexe em paredes, banheiros ou acabamentos mais pesados exige projeto, ART ou RRT de engenheiro ou arquiteto e declaração de que não há risco. O síndico tem 5 dias úteis para responder.</li>\n<li>É proibido mexer na estrutura de concreto, nas prumadas (água, esgoto, telefone, TV) e usar martelete ou ferramenta de alto impacto.</li>\n<li>Prestadores precisam estar cadastrados (nome completo e CPF) e não podem dormir no apartamento sem autorização.</li>\n<li><strong>Entulho:</strong> ensacado, só pelo <strong>elevador de serviço</strong> com protetores, e o descarte é por sua conta.</li>\n</ul>\n<p class=\"note\">A Convenção era mais permissiva (proibia só entre 20h e 8h e aos sábados depois das 16h). Vale a regra mais restritiva do Regulamento.</p>\n<p class=\"note\">Regras do <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a>, validado pelo síndico, subsíndico e Conselho e enviado pela OMA em 18/12/2026. Ele ainda será <strong>ratificado na <a href=\"#faq-age-21-12\">AGE de 21/12</a></strong> e pode mudar depois, em assembleia.</p>",
         "tags": [
             "horário",
             "obra",
@@ -1549,14 +1555,18 @@
             "sábado",
             "domingo",
             "entulho",
-            "reforma"
+            "reforma",
+            "17h",
+            "ART",
+            "furadeira"
         ],
         "src": [
+            "1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ"
         ],
         "sort": 57,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:07"
+        "updated_at": "2026-12-18 19:00:00"
     },
     {
         "id": "garantia",
@@ -1902,7 +1912,7 @@
         "cat": "condominio",
         "status": "oficial",
         "q": "O que é o portal/app da OMA (Winker) e para que serve?",
-        "a": "<p>É o <strong>portal do condomínio</strong>, mantido pela administradora <strong>OMA</strong> na plataforma <strong>Winker</strong>. O acesso foi liberado em <strong>17/11/2026</strong>, com usuário e senha enviados por e-mail.</p>\n<ul>\n<li><strong>Acesso:</strong> <a href=\"https://app.winker.com.br/intra/default/login?wl=oma\" target=\"_blank\" rel=\"noopener\">portal OMA (app.winker.com.br)</a> ou app <strong>Winker</strong> (App Store e Google Play).</li>\n<li><strong>Agora:</strong> é por ele que acontece a <a href=\"#faq-como-participar-agi\">AGI</a> (vídeo, documentos e votação em 27/11).</li>\n<li><strong>Depois da instalação do condomínio</strong>, a plataforma oferece funções como <strong>reservas online</strong> das áreas comuns, <strong>2ª via de boletos</strong>, <strong>aviso de chegada de correspondências</strong>, <strong>troca de mensagens</strong> com a administração e <strong>acesso às câmeras de segurança</strong>.</li>\n</ul>\n<p><strong>Manuais da OMA:</strong> veja <a href=\"#faq-manuais-winker\">como cadastrar moradores, visitantes e veículos, consultar o balancete e votar nas assembleias</a>.</p>\n<p class=\"note\">Quais funções serão ativadas, e as regras de uso (como as de reserva), dependem da administração e do Regulamento Interno. Ative as notificações do app para receber os avisos em tempo real.</p>",
+        "a": "<p>É o <strong>portal do condomínio</strong>, mantido pela administradora <strong>OMA</strong> na plataforma <strong>Winker</strong>. O acesso foi liberado em <strong>17/11/2026</strong>, com usuário e senha enviados por e-mail.</p>\n<ul>\n<li><strong>Acesso:</strong> <a href=\"https://app.winker.com.br/intra/default/login?wl=oma\" target=\"_blank\" rel=\"noopener\">portal OMA (app.winker.com.br)</a> ou app <strong>Winker</strong> (App Store e Google Play).</li>\n<li><strong>Agora:</strong> é por ele que acontece a <a href=\"#faq-como-participar-agi\">AGI</a> (vídeo, documentos e votação em 27/11).</li>\n<li><strong>Depois da instalação do condomínio</strong>, a plataforma oferece funções como <strong>reservas online</strong> das áreas comuns, <strong>2ª via de boletos</strong>, <strong>aviso de chegada de correspondências</strong>, <strong>troca de mensagens</strong> com a administração e <strong>acesso às câmeras de segurança</strong>.</li>\n</ul>\n<p><strong>Manuais da OMA:</strong> veja <a href=\"#faq-manuais-winker\">como cadastrar moradores, visitantes e veículos, consultar o balancete e votar nas assembleias</a>.</p>\n<p class=\"note\">As regras de uso, como as de reserva, estão no <a href=\"#faq-regulamento-interno\">Regulamento Interno</a>. Ative as notificações do app para receber os avisos em tempo real.</p>",
         "tags": [
             "OMA",
             "Winker",
@@ -2153,11 +2163,38 @@
         "updated_at": "2026-12-17 10:00:00"
     },
     {
+        "id": "regulamento-interno",
+        "cat": "condominio",
+        "status": "oficial",
+        "q": "Quais são as principais regras do Regulamento Interno?",
+        "a": "<p>O <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a> vale para proprietários, inquilinos e qualquer ocupante. Os pontos principais:</p>\n<table class=\"mini-table\">\n<thead><tr><th>Tema</th><th>Regra</th></tr></thead>\n<tbody>\n<tr><td>Silêncio</td><td>das <strong>22h às 7h</strong> de segunda a sexta; das <strong>22h às 8h</strong> nos fins de semana e feriados</td></tr>\n<tr><td>Obras</td><td>seg. a sex. das 8h às 17h; sáb. das 8h às 12h; proibidas aos domingos e feriados (<a href=\"#faq-horario-obra\">detalhes</a>)</td></tr>\n<tr><td>Mudanças</td><td>mesmos horários das obras, agendadas no app da OMA e só pelo elevador de serviço (<a href=\"#faq-mudanca-regras\">detalhes</a>)</td></tr>\n<tr><td>Cigarro</td><td><strong>proibido fumar em todo o condomínio</strong>, inclusive nas áreas abertas (pátios, jardins, piscina)</td></tr>\n<tr><td>Elevador social</td><td>só passageiros. Animais, compras, mudanças, bicicletas, lixo e prestadores vão pelo de serviço</td></tr>\n<tr><td>Animais</td><td>permitidos, de qualquer porte, com coleira (<a href=\"#faq-animais\">regras</a>)</td></tr>\n<tr><td>Varanda e fachada</td><td>nada visível de fora; sem varal, vasos ou película (<a href=\"#faq-fechar-varanda\">detalhes</a>)</td></tr>\n<tr><td>Aluguel</td><td>só residencial; <strong>Airbnb e curta temporada proibidos</strong> (<a href=\"#faq-alugar-vender\">detalhes</a>)</td></tr>\n<tr><td>Áreas de lazer</td><td>horários, reservas e taxas (<a href=\"#faq-reserva-areas-comuns\">salão R$ 150, churrasqueira R$ 120</a>); piscina e academia só para moradores (<a href=\"#faq-areas-comuns-convidados-trabalho\">detalhes</a>)</td></tr>\n<tr><td>Encomendas</td><td>portaria recebe até 15 kg e não recebe alimentos (<a href=\"#faq-entregas-encomendas\">detalhes</a>)</td></tr>\n<tr><td>Lixo</td><td>em sacos, nas lixeiras de orgânico e reciclável; caixas grandes amarradas</td></tr>\n<tr><td>Funcionários</td><td>cadastre empregados domésticos e diaristas na portaria e avise quando saírem. Os funcionários do condomínio não guardam chaves nem recebem móveis</td></tr>\n</tbody>\n</table>\n<p><strong>Multas:</strong> antes vem advertência verbal e escrita (salvo casos graves). A primeira multa é o valor da <strong>menor cota condominial</strong> e <strong>dobra a cada reincidência</strong>, até <strong>5 cotas</strong>. Ela vem no boleto seguinte. Você pode recorrer por escrito ao Corpo Diretivo em até <strong>30 dias</strong> (o recurso suspende a multa) e, depois, à assembleia.</p>\n<p>Inquilinos respondem junto com o proprietário, que é avisado das multas do inquilino.</p>\n<p class=\"note\">Regras do <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a>, validado pelo síndico, subsíndico e Conselho e enviado pela OMA em 18/12/2026. Ele ainda será <strong>ratificado na <a href=\"#faq-age-21-12\">AGE de 21/12</a></strong> e pode mudar depois, em assembleia.</p>",
+        "tags": [
+            "regulamento interno",
+            "regras",
+            "silêncio",
+            "barulho",
+            "multa",
+            "fumar",
+            "cigarro",
+            "elevador",
+            "lixo",
+            "convivência",
+            "horário"
+        ],
+        "src": [
+            "1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA",
+            "1E5-qbRQjo4D_QGIK44MXR420E44-TOcu"
+        ],
+        "sort": 74,
+        "published": 1,
+        "updated_at": "2026-12-18 19:00:00"
+    },
+    {
         "id": "valor-condominio",
         "cat": "condominio",
         "status": "oficial",
         "q": "Quanto vai custar o condomínio?",
-        "a": "<p><strong>Confirmado na <a href=\"#faq-resultado-agi\">ata da AGI</a></strong> (registrada em 11/12/2026): a previsão aprovada é a da <strong>segurança completa</strong>. Boletos a partir de <strong>dezembro/2026</strong>. Escolha o seu apartamento para ver o valor:</p>\n<div class=\"calc-condo\"></div>\n<p><strong>Vencimentos</strong> (<span data-doc=\"COMPOS\">comunicado da OMA de 18/12/2026</span>):</p>\n<table class=\"mini-table\">\n<thead><tr><th>Cota</th><th>Vencimento</th></tr></thead>\n<tbody>\n<tr><td>Dezembro/2026</td><td><strong>28/12/2026</strong> (prorrogado, excepcionalmente)</td></tr>\n<tr><td>Janeiro/2027</td><td><strong>15/01/2027</strong> (excepcionalmente)</td></tr>\n<tr><td>A partir de fevereiro/2027</td><td>todo <strong>dia 10</strong>, como aprovado na AGI</td></tr>\n</tbody>\n</table>\n<p>O boleto chega por <strong>e-mail</strong> e fica na aba <strong>\"Boletos\"</strong> do <a href=\"#faq-portal-oma-winker\">site ou app da OMA</a>.</p>\n<p><strong>O que vem no boleto de dezembro:</strong></p>\n<ul>\n<li><strong>Cota ordinária:</strong> mão de obra terceirizada e serviços, conservação e manutenção dos elevadores e equipamentos, materiais (limpeza, escritório) e manutenções periódicas das áreas comuns.</li>\n<li><strong>Fundo de reserva:</strong> uma poupança do condomínio para despesas fora da previsão. No <strong>primeiro ano</strong>, como aprovado na AGI, o dinheiro arrecadado vai para a <strong>compra do enxoval</strong> do condomínio (veja <a href=\"#faq-compras-condominio\">o que já foi comprado</a>).</li>\n<li><strong>Projeto de segurança:</strong> parcela <strong>01/12</strong>, rateada pela fração ideal.</li>\n</ul>\n<p>Os <strong>próximos boletos</strong> vão incluir também os rateios das contas de consumo (água e luz das áreas comuns), o <a href=\"#faq-iptu\">IPTU</a> e outras verbas aprovadas em assembleias futuras.</p>\n<p><strong>Como a conta é feita:</strong> as despesas do condomínio (R$ 198.392,05 por mês) mais o fundo de reserva de 5% são divididos pela <strong>fração ideal</strong> de cada unidade. Para três em cada quatro apartamentos, isso dá entre <strong>R$ 272 e R$ 276</strong> por mês, antes da segurança.</p>\n<p><strong>Segurança: foi aprovada a completa</strong> (comunicado do síndico de 01/12/2026). A diferença é temporária. As duas opções são a <strong>compra parcelada</strong> de equipamentos, não uma mensalidade para sempre (<a href=\"#doc-1rN1LmiRp9jc21evHb7UEYWsmQ5KBmOth\">proposta de segurança</a>):</p>\n<ul>\n<li><strong>Básica:</strong> 16 câmeras e 2 terminais faciais, por R$ 42.000 (10 × R$ 4.200). Cerca de <strong>R$ 5,50 a mais</strong> por mês, durante 10 meses.</li>\n<li><strong>Completa:</strong> 85 câmeras (inclusive nos elevadores), 2 terminais faciais e cerca elétrica em todo o perímetro, por R$ 324.000 (12 × R$ 27.000). Cerca de <strong>R$ 35 a R$ 41 a mais</strong> por mês, durante 12 meses.</li>\n</ul>\n<p><strong>Pela ata, o total aprovado é de R$ 235.311,65 por mês</strong> (despesas de R$ 198.392,05 + fundo de reserva de R$ 9.919,60 + segurança de R$ 27.000). No quadro de rateio, o total por apartamento vai de <strong>R$ 307,55 a R$ 359,56</strong>; a maioria fica entre R$ 307 e R$ 312.</p>\n<p class=\"note\"><strong>Não estão na previsão:</strong> a água e a luz das áreas comuns, rateadas todo mês pela fração ideal conforme as contas das concessionárias, e o <a href=\"#faq-iptu\">IPTU</a> enquanto não for individualizado. Como o <a href=\"#faq-resultado-agi\">síndico eleito é morador</a>, não entram os R$ 14 por unidade das empresas de síndico profissional. Mas a apresentação da AGI prevê que, com síndico morador, o condomínio contrate assessoria jurídica e de engenharia, e esse custo ainda não foi informado. O valor real do boleto deve ficar acima da previsão.</p>\n<p>Veja a tabela completa na <a href=\"#doc-1CydSUxYdIqK9def-poi5WRj4R1YRPXuW\">apresentação da AGI</a>.</p>",
+        "a": "<p><strong>Confirmado na <a href=\"#faq-resultado-agi\">ata da AGI</a></strong> (registrada em 11/12/2026): a previsão aprovada é a da <strong>segurança completa</strong>. Boletos a partir de <strong>dezembro/2026</strong>. Escolha o seu apartamento para ver o valor:</p>\n<div class=\"calc-condo\"></div>\n<p><strong>Vencimentos</strong> (<a href=\"#doc-1QCMGUlxNKhqZ-hrVo0vyRPiejm87vVcn\">comunicado da OMA de 18/12/2026</a>):</p>\n<table class=\"mini-table\">\n<thead><tr><th>Cota</th><th>Vencimento</th></tr></thead>\n<tbody>\n<tr><td>Dezembro/2026</td><td><strong>28/12/2026</strong> (prorrogado, excepcionalmente)</td></tr>\n<tr><td>Janeiro/2027</td><td><strong>15/01/2027</strong> (excepcionalmente)</td></tr>\n<tr><td>A partir de fevereiro/2027</td><td>todo <strong>dia 10</strong>, como aprovado na AGI</td></tr>\n</tbody>\n</table>\n<p>O boleto chega por <strong>e-mail</strong> e fica na aba <strong>\"Boletos\"</strong> do <a href=\"#faq-portal-oma-winker\">site ou app da OMA</a>.</p>\n<p><strong>O que vem no boleto de dezembro:</strong></p>\n<ul>\n<li><strong>Cota ordinária:</strong> mão de obra terceirizada e serviços, conservação e manutenção dos elevadores e equipamentos, materiais (limpeza, escritório) e manutenções periódicas das áreas comuns.</li>\n<li><strong>Fundo de reserva:</strong> uma poupança do condomínio para despesas fora da previsão. No <strong>primeiro ano</strong>, como aprovado na AGI, o dinheiro arrecadado vai para a <strong>compra do enxoval</strong> do condomínio (veja <a href=\"#faq-compras-condominio\">o que já foi comprado</a>).</li>\n<li><strong>Projeto de segurança:</strong> parcela <strong>01/12</strong>, rateada pela fração ideal.</li>\n</ul>\n<p>Os <strong>próximos boletos</strong> vão incluir também os rateios das contas de consumo (água e luz das áreas comuns), o <a href=\"#faq-iptu\">IPTU</a> e outras verbas aprovadas em assembleias futuras.</p>\n<p><strong>Como a conta é feita:</strong> as despesas do condomínio (R$ 198.392,05 por mês) mais o fundo de reserva de 5% são divididos pela <strong>fração ideal</strong> de cada unidade. Para três em cada quatro apartamentos, isso dá entre <strong>R$ 272 e R$ 276</strong> por mês, antes da segurança.</p>\n<p><strong>Segurança: foi aprovada a completa</strong> (comunicado do síndico de 01/12/2026). A diferença é temporária. As duas opções são a <strong>compra parcelada</strong> de equipamentos, não uma mensalidade para sempre (<a href=\"#doc-1rN1LmiRp9jc21evHb7UEYWsmQ5KBmOth\">proposta de segurança</a>):</p>\n<ul>\n<li><strong>Básica:</strong> 16 câmeras e 2 terminais faciais, por R$ 42.000 (10 × R$ 4.200). Cerca de <strong>R$ 5,50 a mais</strong> por mês, durante 10 meses.</li>\n<li><strong>Completa:</strong> 85 câmeras (inclusive nos elevadores), 2 terminais faciais e cerca elétrica em todo o perímetro, por R$ 324.000 (12 × R$ 27.000). Cerca de <strong>R$ 35 a R$ 41 a mais</strong> por mês, durante 12 meses.</li>\n</ul>\n<p><strong>Pela ata, o total aprovado é de R$ 235.311,65 por mês</strong> (despesas de R$ 198.392,05 + fundo de reserva de R$ 9.919,60 + segurança de R$ 27.000). No quadro de rateio, o total por apartamento vai de <strong>R$ 307,55 a R$ 359,56</strong>; a maioria fica entre R$ 307 e R$ 312.</p>\n<p class=\"note\"><strong>Não estão na previsão:</strong> a água e a luz das áreas comuns, rateadas todo mês pela fração ideal conforme as contas das concessionárias, e o <a href=\"#faq-iptu\">IPTU</a> enquanto não for individualizado. Como o <a href=\"#faq-resultado-agi\">síndico eleito é morador</a>, não entram os R$ 14 por unidade das empresas de síndico profissional. Mas a apresentação da AGI prevê que, com síndico morador, o condomínio contrate assessoria jurídica e de engenharia, e esse custo ainda não foi informado. O valor real do boleto deve ficar acima da previsão.</p>\n<p>Veja a tabela completa na <a href=\"#doc-1CydSUxYdIqK9def-poi5WRj4R1YRPXuW\">apresentação da AGI</a>.</p>",
         "tags": [
             "calculadora",
             "condomínio",
@@ -2181,6 +2218,7 @@
             "enxoval"
         ],
         "src": [
+            "1QCMGUlxNKhqZ-hrVo0vyRPiejm87vVcn",
             "1JDF42Rj13rSNlH4SLw9CpJL4CNPe-Cub",
             "1CydSUxYdIqK9def-poi5WRj4R1YRPXuW",
             "1rN1LmiRp9jc21evHb7UEYWsmQ5KBmOth",
@@ -2251,9 +2289,9 @@
     {
         "id": "animais",
         "cat": "condominio",
-        "status": "pendente",
+        "status": "oficial",
         "q": "Posso ter animais de estimação?",
-        "a": "<p>O texto da Convenção registrada lista entre as proibições <em>\"manter, ainda que temporariamente, animais e aves nas instalações do edifício\"</em>. Ao mesmo tempo, o empreendimento tem <strong>Pet Care</strong> nas áreas comuns.</p>\n<p>A jurisprudência do STJ costuma não aceitar a proibição genérica de animais que não causam incômodo ou risco aos vizinhos. O ideal é esclarecer o tema no <strong>Regulamento Interno</strong>, que deve ser votado na primeira assembleia. Em caso de dúvida, consulte um advogado.</p>",
+        "a": "<p><strong>Sim.</strong> O <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a> permite animais domésticos de <strong>porte pequeno, médio e grande</strong>. Isso resolve a dúvida criada pelo texto da Convenção, que proibia animais de forma genérica.</p>\n<p><strong>Regras:</strong></p>\n<ul>\n<li><strong>Coleira obrigatória</strong> para qualquer porte, ou animal no colo. Raças consideradas ferozes também usam <strong>focinheira</strong>.</li>\n<li>Entrar e sair sempre pelo <strong>elevador de serviço</strong>, com no máximo <strong>3 animais por vez</strong>. O elevador social é proibido para animais.</li>\n<li>Os animais não podem ficar nas áreas que não são destinadas a eles (por exemplo, o Espaço Baby).</li>\n<li>O tutor <strong>recolhe as fezes na hora</strong> e paga qualquer estrago. Também responde sozinho por incidentes com moradores.</li>\n<li>Barulho ou sujeira constantes: primeiro vem a notificação, depois a multa.</li>\n<li>O síndico pode pedir o <strong>atestado de vacina</strong>.</li>\n</ul>\n<p><strong>Espaço Pet Care</strong> (banho e tosa): das 8h às 22h, com <strong>reserva pelo app da OMA</strong>. Pode levar profissional contratado por você. Deixe o espaço limpo e não entre com comida ou bebida.</p>\n<p class=\"note\">Regras do <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a>, validado pelo síndico, subsíndico e Conselho e enviado pela OMA em 18/12/2026. Ele ainda será <strong>ratificado na <a href=\"#faq-age-21-12\">AGE de 21/12</a></strong> e pode mudar depois, em assembleia.</p>",
         "tags": [
             "animal",
             "pet",
@@ -2261,14 +2299,19 @@
             "gato",
             "estimação",
             "bicho",
-            "pet care"
+            "pet care",
+            "coleira",
+            "focinheira",
+            "elevador de serviço",
+            "vacina"
         ],
         "src": [
+            "1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ"
         ],
         "sort": 75,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:08"
+        "updated_at": "2026-12-18 19:00:00"
     },
     {
         "id": "regras-convivencia",
@@ -2300,7 +2343,7 @@
         "cat": "condominio",
         "status": "oficial",
         "q": "O que será votado na AGE de 21/12/2026? Como participar?",
-        "a": "<p>O síndico convocou uma <strong>Assembleia Geral Extraordinária (AGE)</strong> virtual para <strong>21/12/2026</strong> (<a href=\"#doc-1HdJIBYyujMT_jqZKGLFryOd7u9vmgNon\">edital</a>): 1ª convocação às <strong>19h</strong>, 2ª às <strong>19h30</strong>, com qualquer número de presentes.</p>\n<p><strong>Ordem do dia:</strong></p>\n<ol>\n<li><strong>Padronização do envidraçamento das varandas</strong> e itens ligados: persianas, remoção da porta-balcão, iluminação, nivelamento de piso, rede de proteção e fechaduras eletrônicas.</li>\n<li><strong>Remuneração do síndico</strong>: definir se haverá e quanto, incluir na previsão orçamentária e ajustar as cotas do condomínio. Pela ata da AGI, o síndico morador hoje não tem remuneração nem isenção, e isso só muda com aprovação em assembleia.</li>\n<li><strong>Regulamento Interno provisório</strong>: as regras do dia a dia (uso das áreas comuns, reservas, mudanças, barulho, animais etc.).</li>\n</ol>\n<p><strong>Como participar:</strong></p>\n<ol>\n<li>No dia, entre no <a href=\"#faq-portal-oma-winker\">portal da OMA</a> com o seu usuário e senha.</li>\n<li>Na área do condomínio, abra o link da assembleia.</li>\n<li>Participe pelo <strong>Zoom</strong> e vote ao vivo, pelo portal.</li>\n</ol>\n<ul>\n<li>Só votam condôminos <strong>cadastrados no portal da OMA</strong> e <strong>em dia</strong> com o condomínio.</li>\n<li><strong>Não</strong> são aceitos votos por e-mail nem por telefone.</li>\n<li>Você pode ser representado por <strong>procuração</strong> específica para esta assembleia (<a href=\"#faq-assembleias\">regras</a>).</li>\n<li><strong>Inquilino</strong> cadastrado só vota se o proprietário enviar a procuração por e-mail, no endereço indicado no edital, <strong>até 20/12/2026</strong>.</li>\n</ul>\n<p class=\"note\">Sobre o envidraçamento: o Memorial cita a norma do Corpo de Bombeiros que proíbe fechar os terraços com vidro, e a Convenção exige unanimidade para alterar a fachada (<a href=\"#faq-fechar-varanda\">veja</a>). Vale acompanhar a apresentação e o resultado da AGE antes de contratar qualquer serviço.</p>",
+        "a": "<p>O síndico convocou uma <strong>Assembleia Geral Extraordinária (AGE)</strong> virtual para <strong>21/12/2026</strong> (<a href=\"#doc-1HdJIBYyujMT_jqZKGLFryOd7u9vmgNon\">edital</a>): 1ª convocação às <strong>19h</strong>, 2ª às <strong>19h30</strong>, com qualquer número de presentes.</p>\n<p><strong>Ordem do dia:</strong></p>\n<ol>\n<li><strong>Padronização do envidraçamento das varandas</strong> e itens ligados: persianas, remoção da porta-balcão, iluminação, nivelamento de piso, rede de proteção e fechaduras eletrônicas.</li>\n<li><strong>Remuneração do síndico</strong>: definir se haverá e quanto, incluir na previsão orçamentária e ajustar as cotas do condomínio. Pela ata da AGI, o síndico morador hoje não tem remuneração nem isenção, e isso só muda com aprovação em assembleia.</li>\n<li><strong>Regulamento Interno provisório</strong> (<a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">leia o texto</a>; <a href=\"#faq-regulamento-interno\">resumo das regras</a>): as regras do dia a dia (uso das áreas comuns, reservas, mudanças, barulho, animais etc.).</li>\n</ol>\n<p><strong>Como participar:</strong></p>\n<ol>\n<li>No dia, entre no <a href=\"#faq-portal-oma-winker\">portal da OMA</a> com o seu usuário e senha.</li>\n<li>Na área do condomínio, abra o link da assembleia.</li>\n<li>Participe pelo <strong>Zoom</strong> e vote ao vivo, pelo portal.</li>\n</ol>\n<ul>\n<li>Só votam condôminos <strong>cadastrados no portal da OMA</strong> e <strong>em dia</strong> com o condomínio.</li>\n<li><strong>Não</strong> são aceitos votos por e-mail nem por telefone.</li>\n<li>Você pode ser representado por <strong>procuração</strong> específica para esta assembleia (<a href=\"#faq-assembleias\">regras</a>).</li>\n<li><strong>Inquilino</strong> cadastrado só vota se o proprietário enviar a procuração por e-mail, no endereço indicado no edital, <strong>até 20/12/2026</strong>.</li>\n</ul>\n<p class=\"note\">Sobre o envidraçamento: o Memorial cita a norma do Corpo de Bombeiros que proíbe fechar os terraços com vidro, e a Convenção exige unanimidade para alterar a fachada (<a href=\"#faq-fechar-varanda\">veja</a>). Vale acompanhar a apresentação e o resultado da AGE antes de contratar qualquer serviço.</p>",
         "tags": [
             "AGE",
             "assembleia",
@@ -2314,11 +2357,12 @@
             "procuração"
         ],
         "src": [
+            "1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA",
             "1HdJIBYyujMT_jqZKGLFryOd7u9vmgNon"
         ],
         "sort": 77,
         "published": 1,
-        "updated_at": "2026-12-16 18:00:00"
+        "updated_at": "2026-12-18 19:00:00"
     },
     {
         "id": "assembleias",
@@ -2573,7 +2617,7 @@
         "cat": "condominio",
         "status": "pendente",
         "q": "Tem vaga para visitantes, moto ou carga e descarga?",
-        "a": "<p>O capítulo da Convenção sobre garagem prevê <strong>14 vagas para carro + 1 vaga PNE</strong>, descobertas, em frente ao empreendimento. Elas são de uso <strong>rotativo, por aluguel com lances</strong> (veja \"Tem vaga de garagem?\").</p>\n<ul>\n<li><strong>Visitantes:</strong> não há vagas específicas previstas.</li>\n<li><strong>Motos:</strong> as unidades são <strong>\"sem direito ao uso de vaga para carro/moto\"</strong>. Não há área de motos prevista nos documentos.</li>\n<li><strong>Bicicletas:</strong> há <strong>bicicletário</strong> com ganchos.</li>\n</ul>\n<p class=\"note\">Outro artigo da Convenção (art. 3º) cita <strong>\"88 vagas\" e espaço de carga e descarga, com acesso pela Av. Alexandre Mackenzie</strong>, endereço que não é o nosso. Esse trecho parece ter vindo do modelo de outro empreendimento. A Comissão deve pedir esclarecimento à Cury.</p>",
+        "a": "<p>O capítulo da Convenção sobre garagem prevê <strong>14 vagas para carro + 1 vaga PNE</strong>, descobertas, em frente ao empreendimento. Elas são de uso <strong>rotativo, por aluguel com lances</strong> (veja \"Tem vaga de garagem?\").</p>\n<ul>\n<li><strong>Visitantes:</strong> não há vagas específicas previstas.</li>\n<li><strong>Motos:</strong> as unidades são <strong>\"sem direito ao uso de vaga para carro/moto\"</strong>. Não há área de motos prevista nos documentos.</li>\n<li><strong>Bicicletas:</strong> há <strong>bicicletário</strong> com ganchos.</li>\n</ul>\n<p><strong>Pelo <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a>:</strong></p>\n<ul>\n<li>As vagas são alugadas <strong>por lances</strong>, por ciclos de até <strong>12 meses</strong>, com <strong>uma vaga por unidade</strong>. No empate, têm preferência idosos, gestantes e outros grupos definidos pela administração. O dinheiro vai para as despesas do condomínio.</li>\n<li>É proibido ceder ou sublocar a vaga. A administração mantém uma lista de espera.</li>\n<li>Quem tem vaga e não usa pode deixar um <strong>visitante</strong> estacionar, avisando a portaria e cadastrando o carro e o motorista.</li>\n<li><strong>Prestadores de serviço</strong> só param para <strong>carga e descarga, por até 30 minutos</strong>.</li>\n<li>Velocidade máxima de 10 km/h, sem buzina e sem lavar o carro com mangueira.</li>\n</ul>\n<p class=\"note\">Outro artigo da Convenção (art. 3º) cita <strong>\"88 vagas\" e espaço de carga e descarga, com acesso pela Av. Alexandre Mackenzie</strong>, endereço que não é o nosso. Esse trecho parece ter vindo do modelo de outro empreendimento. A Comissão deve pedir esclarecimento à Cury.</p>",
         "tags": [
             "estacionamento",
             "vaga",
@@ -2584,22 +2628,26 @@
             "carga e descarga",
             "bicicleta",
             "garagem",
-            "carro"
+            "carro",
+            "lances",
+            "aluguel de vaga",
+            "prestador"
         ],
         "src": [
+            "1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73"
         ],
         "sort": 88,
         "published": 1,
-        "updated_at": "2026-11-13 23:19:30"
+        "updated_at": "2026-12-18 19:00:00"
     },
     {
         "id": "entregas-encomendas",
         "cat": "condominio",
         "status": "oficial",
         "q": "Entregador pode subir até o apartamento? Como recebo encomendas, móveis e eletrodomésticos?",
-        "a": "<ul>\n<li><strong>Entregadores não sobem.</strong> A Convenção proíbe autorizar os porteiros a liberar entregadores de qualquer tipo até a unidade. <strong>Todas as encomendas são recebidas na portaria.</strong></li>\n<li>Os porteiros recebem as correspondências e encomendas e as entregam aos moradores assim que possível.</li>\n<li>O condomínio tem um espaço de <strong>Delivery</strong> com <strong>armário locker</strong>, <strong>geladeira expositora</strong> (para pedidos de comida e bebida), estante e carrinho.</li>\n</ul>\n<p><strong>Móveis, eletrodomésticos e material de obra</strong> (<a href=\"#doc-1gy1ceiCMfVTuzgQqnEeScxOwuLkks-j_\">comunicado da OMA de 10/12/2026</a>): a portaria <strong>não recebe nem guarda</strong> itens de médio e grande porte, como máquina de lavar, geladeira, fogão, sofá, colchão e móveis. Vale também para <strong>qualquer material de obra ou reforma</strong>. O condomínio não tem espaço para guardar esses itens.</p>\n<p>👉 <strong>Você, ou alguém de sua confiança, precisa estar no apartamento na hora da entrega</strong> para receber direto da transportadora ou do fornecedor. Combine o dia e o horário com a loja e cadastre o entregador como <a href=\"#faq-visitantes-prestadores\">prestador no app da OMA</a>.</p>\n<p class=\"note\">As regras de uso do locker e da geladeira do Delivery serão definidas pela administração ou no Regulamento Interno.</p>",
+        "a": "<ul>\n<li><strong>Entregadores não sobem.</strong> A Convenção proíbe autorizar os porteiros a liberar entregadores de qualquer tipo até a unidade. <strong>Todas as encomendas são recebidas na portaria.</strong></li>\n<li>Os porteiros recebem as correspondências e encomendas e as entregam aos moradores assim que possível.</li>\n<li>O condomínio tem um espaço de <strong>Delivery</strong> com <strong>armário locker</strong>, <strong>geladeira expositora</strong> (para pedidos de comida e bebida), estante e carrinho.</li>\n</ul>\n<p><strong>Móveis, eletrodomésticos e material de obra</strong> (<a href=\"#doc-1gy1ceiCMfVTuzgQqnEeScxOwuLkks-j_\">comunicado da OMA de 10/12/2026</a>): a portaria <strong>não recebe nem guarda</strong> itens de médio e grande porte, como máquina de lavar, geladeira, fogão, sofá, colchão e móveis. Vale também para <strong>qualquer material de obra ou reforma</strong>. O condomínio não tem espaço para guardar esses itens.</p>\n<p>👉 <strong>Você, ou alguém de sua confiança, precisa estar no apartamento na hora da entrega</strong> para receber direto da transportadora ou do fornecedor. Combine o dia e o horário com a loja e cadastre o entregador como <a href=\"#faq-visitantes-prestadores\">prestador no app da OMA</a>.</p>\n<p class=\"note\">Pelo <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a>: a portaria recebe correspondências e <strong>encomendas pequenas</strong> (até o tamanho de uma caixa de micro-ondas e até <strong>15 kg</strong>) e avisa pelo app ou interfone. Ela <strong>não recebe alimentos</strong>, nem pacotes violados ou sem identificação. Entregadores <strong>não entram</strong> no condomínio. O <strong>Espaço Delivery</strong> funciona de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 14h; isso não limita o recebimento na portaria.</p>",
         "tags": [
             "Amazon",
             "Mercado Livre",
@@ -2620,23 +2668,27 @@
             "pacote",
             "portaria",
             "sofá",
-            "transportadora"
+            "transportadora",
+            "15 kg",
+            "espaço delivery",
+            "alimentos"
         ],
         "src": [
+            "1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA",
             "1gy1ceiCMfVTuzgQqnEeScxOwuLkks-j_",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73"
         ],
         "sort": 89,
         "published": 1,
-        "updated_at": "2026-12-10 14:00:00"
+        "updated_at": "2026-12-18 19:00:00"
     },
     {
         "id": "alugar-vender",
         "cat": "condominio",
         "status": "oficial",
         "q": "Posso alugar ou vender meu apartamento?",
-        "a": "<p>A Convenção garante ao proprietário o direito de <strong>vender, alugar ou dar em garantia</strong> a sua unidade, sem precisar da autorização dos outros condôminos. Algumas regras:</p>\n<ul>\n<li><strong>Inquilinos</strong> e outros ocupantes também precisam cumprir a Convenção e o Regulamento Interno.</li>\n<li>O <strong>contrato de aluguel</strong> deve incluir as proibições e regras da Convenção.</li>\n<li>O <strong>proprietário responde</strong> pelas infrações, danos e dívidas do inquilino perante o condomínio.</li>\n<li>As unidades são <strong>residenciais</strong>.</li>\n</ul>\n<p class=\"note\">As unidades são <strong>HIS-2</strong> (Habitação de Interesse Social). Por isso, podem existir <strong>regras municipais</strong> sobre a renda de quem compra ou aluga, e a matrícula deve trazer essa informação. Confirme antes de anunciar. A Convenção não trata expressamente de <strong>aluguel por temporada</strong> (como Airbnb); o tema pode ser regulado em assembleia.</p>",
+        "a": "<p>A Convenção garante ao proprietário o direito de <strong>vender, alugar ou dar em garantia</strong> a sua unidade, sem precisar da autorização dos outros condôminos. Algumas regras:</p>\n<ul>\n<li><strong>Inquilinos</strong> e outros ocupantes também precisam cumprir a Convenção e o Regulamento Interno.</li>\n<li>O <strong>contrato de aluguel</strong> deve incluir as proibições e regras da Convenção.</li>\n<li>O <strong>proprietário responde</strong> pelas infrações, danos e dívidas do inquilino perante o condomínio.</li>\n<li>As unidades são <strong>residenciais</strong>.</li>\n</ul>\n<p class=\"note\">As unidades são <strong>HIS-2</strong> (Habitação de Interesse Social). Por isso, podem existir <strong>regras municipais</strong> sobre a renda de quem compra ou aluga, e a matrícula deve trazer essa informação. Confirme antes de anunciar. </p>\n<p><strong>Aluguel de curta temporada (Airbnb e similares) é proibido.</strong> O <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a> proíbe usar ou alugar a unidade para locações de curta temporada, comércio ou serviços: os apartamentos são <strong>estritamente residenciais</strong>. Quem vende ou aluga deve entregar ao comprador ou inquilino a Convenção e o Regulamento.</p>\n<p class=\"note\">Regras do <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a>, validado pelo síndico, subsíndico e Conselho e enviado pela OMA em 18/12/2026. Ele ainda será <strong>ratificado na <a href=\"#faq-age-21-12\">AGE de 21/12</a></strong> e pode mudar depois, em assembleia.</p>",
         "tags": [
             "alugar",
             "aluguel",
@@ -2646,15 +2698,17 @@
             "venda",
             "Airbnb",
             "temporada",
-            "HIS"
+            "HIS",
+            "curta temporada"
         ],
         "src": [
+            "1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "14P75xpA0L9d5wH0KHEHUbh3saWbV9-q7"
         ],
         "sort": 90,
         "published": 1,
-        "updated_at": "2026-11-13 23:19:30"
+        "updated_at": "2026-12-18 19:00:00"
     },
     {
         "id": "taxa-obra",
@@ -2823,9 +2877,9 @@
     {
         "id": "reserva-areas-comuns",
         "cat": "lazer",
-        "status": "informado",
-        "q": "Como reservar o salão de festas, a churrasqueira, o coworking ou o espaço beleza?",
-        "a": "<p><strong>Como reservar:</strong> pelo <a href=\"#faq-portal-oma-winker\">app ou site da OMA (Winker)</a> (<a href=\"#doc-1vLvaQoN4f29L9hwVKH5s_J99TOSDOiVf\">manual de reservas</a>):</p>\n<ol>\n<li>Na página principal, abra a aba <strong>\"Reservas\"</strong>.</li>\n<li>Escolha o espaço e toque em <strong>\"Reservar\"</strong>.</li>\n<li>No calendário, escolha a data.</li>\n<li>Selecione a sua unidade e confirme.</li>\n<li>Dê um título ou descrição à reserva e toque em <strong>\"Enviar\"</strong> (no site, \"Criar reserva\").</li>\n</ol>\n<p>Para dúvidas com o app, há suporte por WhatsApp pelo QR Code do manual.</p>\n<p><strong>O que ainda falta definir</strong> (o <a href=\"#faq-age-21-12\">Regulamento Interno provisório será votado na AGE de 21/12</a>): as regras de cada espaço, que vêm no <strong>Regulamento Interno</strong> (aprovado por maioria simples em assembleia). Por exemplo: antecedência, horários, limite de reservas por unidade, taxa de uso ou de limpeza, número de convidados e quais espaços exigem reserva (salão de festas, churrasqueiras) ou são de uso livre (fitness, coworking, playground). Até lá, a reserva fica disponível no app conforme o que a administração liberar.</p>\n<p>A <strong>lavanderia</strong> e o <strong>easy market</strong> funcionam no sistema <strong>pay-per-use</strong>, com autoatendimento por QR code.</p>\n<p>Veja <a href=\"#lazer\">o que vem em cada espaço</a>: o salão de festas tem 9 mesas com 4 cadeiras e copa com fogão e geladeira, e cada churrasqueira tem forno de pizza e 5 mesas.</p>",
+        "status": "oficial",
+        "q": "Como reservar o salão de festas, a churrasqueira e outros espaços? Quanto custa?",
+        "a": "<p><strong>Como reservar:</strong> pelo <a href=\"#faq-portal-oma-winker\">app ou site da OMA (Winker)</a> (<a href=\"#doc-1vLvaQoN4f29L9hwVKH5s_J99TOSDOiVf\">manual de reservas</a>): aba <strong>\"Reservas\"</strong> → escolha o espaço → <strong>\"Reservar\"</strong> → data → sua unidade → título → <strong>\"Enviar\"</strong>. Há suporte por WhatsApp pelo QR Code do manual.</p>\n<p><strong>Regras de cada espaço</strong> (<a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a>):</p>\n<table class=\"mini-table\">\n<thead><tr><th>Espaço</th><th>Reserva</th><th>Taxa</th></tr></thead>\n<tbody>\n<tr><td><strong>Salão de festas</strong><br><small>10h às 23h · até 33 pessoas</small></td><td>de 48h a 3 meses antes; cancele até 48h antes</td><td><strong>R$ 150</strong></td></tr>\n<tr><td><strong>Churrasqueira (2)</strong><br><small>10h às 22h · até 12 pessoas cada</small></td><td>de 48h a 90 dias antes</td><td><strong>R$ 120</strong> cada</td></tr>\n<tr><td><strong>Beauty Care</strong><br><small>8h às 22h · até 4 pessoas</small></td><td>2h antes; usos de 2h; até 4 por mês</td><td>grátis</td></tr>\n<tr><td><strong>SPA e massagem</strong><br><small>8h às 22h</small></td><td>48h antes; até 4 por mês</td><td>grátis</td></tr>\n<tr><td><strong>Oficina</strong><br><small>8h às 22h</small></td><td>usos de até 2h; 2 por horário</td><td>grátis</td></tr>\n<tr><td><strong>Pet Care</strong><br><small>8h às 22h</small></td><td>pelo app</td><td>grátis</td></tr>\n<tr><td><strong>Coworking</strong><br><small>8h às 22h · só moradores</small></td><td>sem reserva</td><td>grátis</td></tr>\n</tbody>\n</table>\n<p>As taxas vêm <strong>no boleto do mês seguinte</strong> e cobrem limpeza, manutenção dos móveis e melhorias. Reajustes dependem de assembleia.</p>\n<p><strong>Salão de festas e churrasqueira:</strong></p>\n<ul>\n<li>Só reserva quem tem <strong>18 anos ou mais</strong>, <strong>uma reserva por vez</strong>. A churrasqueira pode ser reservada junto com o salão.</li>\n<li><strong>Não</strong> podem ser reservados no <strong>Natal (24 e 25/12)</strong> nem no <strong>Réveillon (31/12 e 01/01)</strong>. O uso nessas datas será decidido em votação.</li>\n<li>Deixe na portaria a <strong>lista de convidados</strong> pelo menos 4h antes. Na churrasqueira, os convidados recebem <strong>pulseira</strong>.</li>\n<li>Quem reservou precisa ficar no local. Os convidados não podem circular por outras áreas do condomínio.</li>\n<li>Entrega do salão no <strong>dia seguinte, até as 8h</strong>, com vistoria. Danos são cobrados de quem reservou.</li>\n<li>É proibido reservar para terceiros ou para fins comerciais, políticos ou religiosos.</li>\n</ul>\n<p>A <strong>lavanderia</strong> e o <strong>easy market</strong> são <a href=\"#faq-pay-per-use\">pay-per-use</a>. Veja <a href=\"#lazer\">o que vem em cada espaço</a>.</p>\n<p class=\"note\">Regras do <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a>, validado pelo síndico, subsíndico e Conselho e enviado pela OMA em 18/12/2026. Ele ainda será <strong>ratificado na <a href=\"#faq-age-21-12\">AGE de 21/12</a></strong> e pode mudar depois, em assembleia.</p>",
         "tags": [
             "Winker",
             "agendamento",
@@ -2842,23 +2896,31 @@
             "reservar",
             "reservas",
             "salão de festas",
-            "taxa"
+            "taxa",
+            "R$ 150",
+            "R$ 120",
+            "antecedência",
+            "convidados",
+            "beauty care",
+            "spa",
+            "oficina"
         ],
         "src": [
+            "1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA",
             "1vLvaQoN4f29L9hwVKH5s_J99TOSDOiVf",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73"
         ],
         "sort": 98,
         "published": 1,
-        "updated_at": "2026-12-16 18:00:00"
+        "updated_at": "2026-12-18 19:00:00"
     },
     {
         "id": "areas-comuns-convidados-trabalho",
         "cat": "lazer",
-        "status": "pendente",
+        "status": "oficial",
         "q": "Posso levar convidados às áreas de lazer ou usar os espaços para trabalhar?",
-        "a": "<ul>\n<li><strong>Familiares:</strong> pela Convenção, todo morador pode usar as áreas comuns <strong>com seus familiares</strong>.</li>\n<li><strong>Convidados:</strong> a quantidade e as regras (por exemplo, na piscina e no salão de festas) serão definidas no <strong>Regulamento Interno</strong>. O morador <strong>responde pelo comportamento</strong> de quem levar ao condomínio.</li>\n<li><strong>Coworking:</strong> foi pensado para os moradores trabalharem ou estudarem. Regras de uso, como horário e tempo máximo, também ficam para o Regulamento.</li>\n<li><strong>Atender clientes</strong> nas áreas comuns (por exemplo, no espaço beleza): a Convenção diz que as partes comuns devem ser usadas conforme a <strong>sua finalidade</strong> e que os apartamentos são <strong>residenciais</strong>. O Habite-se não autoriza atividades não residenciais. Uso comercial dependeria de aprovação em assembleia.</li>\n</ul>",
+        "a": "<p>O <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a> define quem pode usar cada espaço:</p>\n<ul>\n<li><strong>Piscina:</strong> <strong>só moradores</strong>. Visitantes e convidados não entram, nem acompanhados. Funciona das 8h às 22h; crianças só com os pais ou responsáveis.</li>\n<li><strong>Academia (interna e externa) e coworking:</strong> <strong>só moradores</strong>, sem visitantes. Academia interna das 6h às 23h; externa e coworking das 8h às 22h. Menores de 16 anos só acompanhados e com atestado médico.</li>\n<li><strong>Salão de festas e churrasqueira:</strong> os convidados ficam <strong>só na área reservada</strong> (até 33 pessoas no salão e 12 em cada churrasqueira). Veja <a href=\"#faq-reserva-areas-comuns\">regras e taxas</a>.</li>\n<li><strong>Personal trainer e aulas</strong> (dança, natação, futebol etc.): precisam de <strong>aprovação do síndico</strong>. Na academia, o personal só entra acompanhado do morador.</li>\n<li><strong>Beauty Care:</strong> você pode levar o seu profissional, autorizado na portaria, para uso próprio. É proibido vender produtos ou serviços.</li>\n<li><strong>Proprietário que alugou o apartamento:</strong> ele e a família <strong>não usam</strong> as áreas de lazer. Quem usa é o inquilino.</li>\n</ul>\n<p>O morador <strong>responde pelo comportamento</strong> de quem levar ao condomínio. As unidades e as áreas comuns não podem ter uso comercial.</p>\n<p class=\"note\">Regras do <a href=\"#doc-1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA\">Regulamento Interno provisório</a>, validado pelo síndico, subsíndico e Conselho e enviado pela OMA em 18/12/2026. Ele ainda será <strong>ratificado na <a href=\"#faq-age-21-12\">AGE de 21/12</a></strong> e pode mudar depois, em assembleia.</p>",
         "tags": [
             "convidado",
             "visita",
@@ -2870,14 +2932,19 @@
             "espaço beleza",
             "cliente",
             "comercial",
-            "atender"
+            "atender",
+            "visitantes",
+            "academia",
+            "personal",
+            "inquilino"
         ],
         "src": [
+            "1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA",
             "1BSJO7v0oS9gpKsf29vctkh968YUxXnVZ",
             "14P75xpA0L9d5wH0KHEHUbh3saWbV9-q7"
         ],
         "sort": 99,
         "published": 1,
-        "updated_at": "2026-11-13 23:20:23"
+        "updated_at": "2026-12-18 19:00:00"
     }
 ]

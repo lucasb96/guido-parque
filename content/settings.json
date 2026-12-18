@@ -1804,6 +1804,12 @@
     "announcements": [
         {
             "date": "18/12/2026",
+            "title": "Regulamento Interno provisório",
+            "text": "Silêncio das 22h, obras até 17h, animais liberados, Airbnb proibido, salão R$ 150. Será ratificado na AGE de 21/12.",
+            "link": "#faq-regulamento-interno"
+        },
+        {
+            "date": "18/12/2026",
             "title": "Boleto de dezembro vence em 28/12",
             "text": "Janeiro vence em 15/01 e, a partir de fevereiro, todo dia 10. Ainda sem chaves? Veja quando o boleto é seu.",
             "link": "#faq-valor-condominio"
