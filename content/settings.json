@@ -278,6 +278,12 @@
             "state": "next"
         },
         {
+            "date": "28/12/2026",
+            "title": "Vencimento do 1º boleto do condomínio",
+            "text": "Cota de dezembro, prorrogada excepcionalmente. A de janeiro vence em 15/01/2027 (<a href=\"#faq-valor-condominio\">detalhes</a>).",
+            "state": "next"
+        },
+        {
             "date": "Dez/26 – Abr/27",
             "title": "Vistorias e entregas de todas as unidades",
             "text": "Previsão da obra: a maior parte das entregas entre dezembro e fevereiro, e todas até abril de 2027.",
@@ -1796,6 +1802,18 @@
         ]
     },
     "announcements": [
+        {
+            "date": "18/12/2026",
+            "title": "Regulamento Interno provisório",
+            "text": "Silêncio das 22h, obras até 17h, animais liberados, Airbnb proibido, salão R$ 150. Será ratificado na AGE de 21/12.",
+            "link": "#faq-regulamento-interno"
+        },
+        {
+            "date": "18/12/2026",
+            "title": "Boleto de dezembro vence em 28/12",
+            "text": "Janeiro vence em 15/01 e, a partir de fevereiro, todo dia 10. Ainda sem chaves? Veja quando o boleto é seu.",
+            "link": "#faq-valor-condominio"
+        },
         {
             "date": "17/12/2026",
             "title": "Lavanderia: R$ 9,00 por ciclo",

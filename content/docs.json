@@ -1222,5 +1222,37 @@
         "doc_date": "17/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
+    },
+    "1-cLb-xikN5hd9hBSREwgV-d85ECr0OqA": {
+        "title": "Regulamento Interno provisório",
+        "description": "Regras de convivência e de uso das áreas comuns: silêncio, obras, mudanças, animais, garagem, reservas, taxas do salão e das churrasqueiras e multas. Será ratificado em assembleia.",
+        "doc_type": "Administradora",
+        "doc_date": "18/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1E5-qbRQjo4D_QGIK44MXR420E44-TOcu": {
+        "title": "Comunicado: Regulamento Interno provisório",
+        "description": "A OMA informa que o Regulamento Interno provisório foi validado pela sindicatura, subsíndico e Conselho e será ratificado em assembleia.",
+        "doc_type": "Administradora",
+        "doc_date": "18/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1QCMGUlxNKhqZ-hrVo0vyRPiejm87vVcn": {
+        "title": "Comunicado: composição do boleto de dezembro/2026 e vencimentos",
+        "description": "Dezembro vence em 28/12/2026, janeiro em 15/01/2027 e, a partir de fevereiro, todo dia 10. Explica a cota ordinária, o fundo de reserva e a parcela 01/12 da segurança.",
+        "doc_type": "Administradora",
+        "doc_date": "18/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1f0epahCjtExFrhARdcr7et4KRVNbCp47": {
+        "title": "Comunicado: esclarecimentos sobre os boletos",
+        "description": "Quem ainda não fez a vistoria ou não pegou as chaves deve ver no contrato com a Cury quando passa a pagar. Explica as abas Boletos e Histórico do app da OMA.",
+        "doc_type": "Administradora",
+        "doc_date": "18/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
     }
 }
