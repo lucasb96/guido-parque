@@ -1254,5 +1254,13 @@
         "doc_date": "18/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
+    },
+    "1Bc6il6vep_z9kVCQRpfnDFZ7YIHTBmpZ": {
+        "title": "Comunicado: atenção à vistoria elétrica",
+        "description": "Faltam disjuntores e fiação nos shafts de algumas unidades. Na vistoria, peça ao técnico da Cury para verificar o shaft elétrico e registrar pendências.",
+        "doc_type": "Síndico",
+        "doc_date": "19/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
     }
 }

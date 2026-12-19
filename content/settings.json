@@ -443,7 +443,8 @@
                 "Ponto 220V do chuveiro elétrico (se aplicável)",
                 "Quadro de distribuição: disjuntores identificados",
                 "Exaustor do banheiro ligando com a luz",
-                "Pontos de TV (sala e dormitório)"
+                "Pontos de TV (sala e dormitório)",
+                "Pedir ao técnico da Cury para abrir o shaft elétrico da unidade: disjuntor e fiação instalados? Se faltar, registrar no relatório (sem isso a Enel pode não ligar a energia)"
             ]
         },
         {
@@ -1802,6 +1803,12 @@
         ]
     },
     "announcements": [
+        {
+            "date": "19/12/2026",
+            "title": "Vistoria: confira o shaft elétrico",
+            "text": "Faltam disjuntor e fiação em algumas unidades. Peça ao técnico da Cury para conferir e registrar no relatório.",
+            "link": "#faq-vistoria-atencao"
+        },
         {
             "date": "18/12/2026",
             "title": "Regulamento Interno provisório",
