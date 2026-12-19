@@ -632,8 +632,8 @@
     "1Bc6il6vep_z9kVCQRpfnDFZ7YIHTBmpZ": {
         "id": "1Bc6il6vep_z9kVCQRpfnDFZ7YIHTBmpZ",
         "name": "78c041f9-d87d-443d-a4df-85ddcb4ce5be.jpg",
-        "title": null,
-        "description": null,
+        "title": "Comunicado: atenção à vistoria elétrica",
+        "description": "Faltam disjuntores e fiação nos shafts de algumas unidades. Na vistoria, peça ao técnico da Cury para verificar o shaft elétrico e registrar pendências.",
         "mime": "image/jpeg",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -643,12 +643,12 @@
         "first_seen": "2026-12-19 10:28:55",
         "text_status": "ok",
         "char_count": 813,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Síndico",
+        "doc_date": "19/12/2026"
     },
     "1C9H_RhJY7jxeb4tlBZw5bEdotzJwi8LB": {
         "id": "1C9H_RhJY7jxeb4tlBZw5bEdotzJwi8LB",
