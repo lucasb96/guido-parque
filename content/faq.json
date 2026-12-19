@@ -576,22 +576,27 @@
         "cat": "vistoria",
         "status": "informado",
         "q": "Em que devo prestar atenção na vistoria?",
-        "a": "<p>Veja o <a href=\"#checklist\">checklist completo</a>. Os pontos destacados pela Comissão são:</p>\n<ul>\n<li><strong>Ralos:</strong> banheiro (perto do vaso), lavanderia (perto do tanque) e varanda. <em>Não há ralo na cozinha.</em></li>\n<li>Caimento da água, vazamentos e funcionamento das descargas e torneiras.</li>\n<li>Tomadas e disjuntores, incluindo a <strong>tomada de circuito dedicado</strong> (micro-ondas, geladeira, airfryer).</li>\n<li>Exaustor do banheiro, que liga junto com a luz.</li>\n<li>Esquadrias, vidros, portas e acabamentos.</li>\n</ul>",
+        "a": "<p>Veja o <a href=\"#checklist\">checklist completo</a>. Os pontos destacados pela Comissão são:</p>\n<ul>\n<li><strong>Ralos:</strong> banheiro (perto do vaso), lavanderia (perto do tanque) e varanda. <em>Não há ralo na cozinha.</em></li>\n<li>Caimento da água, vazamentos e funcionamento das descargas e torneiras.</li>\n<li>Tomadas e disjuntores, incluindo a <strong>tomada de circuito dedicado</strong> (micro-ondas, geladeira, airfryer).</li>\n<li>Exaustor do banheiro, que liga junto com a luz.</li>\n<li>Esquadrias, vidros, portas e acabamentos.</li>\n</ul>\n<p>⚡ <strong>Atenção ao shaft elétrico</strong> (<a href=\"#doc-1Bc6il6vep_z9kVCQRpfnDFZ7YIHTBmpZ\">comunicado do síndico</a>): a vistoria técnica do condomínio encontrou <strong>shafts sem disjuntor e sem fiação</strong> em algumas unidades, e a Cury começou as vistorias mesmo assim. <strong>Sem esses componentes, a Enel pode não conseguir ligar a energia.</strong> Na vistoria, peça ao técnico da Cury para:</p>\n<ol>\n<li>verificar o <strong>shaft elétrico</strong> da sua unidade;</li>\n<li>confirmar que o <strong>disjuntor e a fiação</strong> estão instalados;</li>\n<li><strong>registrar qualquer pendência no relatório</strong> da vistoria.</li>\n</ol>\n<p class=\"note\">Não mexa nas instalações elétricas. Peça a conferência ao técnico responsável.</p>",
         "tags": [
             "checklist",
             "ralo",
             "atenção",
             "verificar",
-            "dicas"
+            "dicas",
+            "shaft",
+            "disjuntor",
+            "fiação",
+            "Enel"
         ],
         "src": [
+            "1Bc6il6vep_z9kVCQRpfnDFZ7YIHTBmpZ",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
             "1B9U8its5hlKiCQlRrlo_yhVlIlZyBf2u",
             "1haD54wduRBM79dAGbeU9NN4ueh524H73"
         ],
         "sort": 18,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:02"
+        "updated_at": "2026-12-19 10:00:00"
     },
     {
         "id": "vistoria-habitese",
@@ -1250,7 +1255,7 @@
         "cat": "instalacoes",
         "status": "oficial",
         "q": "Como peço a ligação de energia (Enel) do meu apartamento?",
-        "a": "<p>Os apartamentos são entregues <strong>sem energia</strong>. Cada proprietário pede à <strong>Enel</strong> a ligação individual, em seu nome (<a href=\"#doc-1o7hKqiIn2VaruNJrH25-rC0CqFgJ1KdR\">comunicado da OMA de 02/12/2026</a>).</p>\n<p><strong>Quem pode pedir:</strong> só quem <strong>já retirou as chaves</strong> e tem o <strong>termo de posse</strong> entregue pela Cury. Quem ainda espera vistoria, remarcação ou entrega das chaves deve aguardar.</p>\n<p><strong>Como pedir:</strong></p>\n<ul>\n<li><strong>Telefone:</strong> 0800 72 72 120; ou</li>\n<li><strong>Site ou app da Enel:</strong> <a href=\"https://portalhome.eneldistribuicaosp.com.br/#/area-aberta/ligacao-nova-apartamento/servicos\" target=\"_blank\" rel=\"noopener\">ligação nova de apartamento</a>.</li>\n</ul>\n<p><strong>Dados para informar:</strong></p>\n<ul>\n<li>Endereço: <strong>Av. Guido Caloi, nº 2131</strong>, CEP <strong>05802-140</strong>;</li>\n<li><strong>Nota de liberação: 385536802</strong>;</li>\n<li>Campo <strong>\"Torre\"</strong>: o número da sua torre (1, 2, 3 ou 4);</li>\n<li>No site ou app, marque <strong>\"eu que irei receber a equipe\"</strong>. É só uma exigência do sistema.</li>\n</ul>\n<p><strong>Não precisa estar presente:</strong> o relógio é ligado na área comum e o <strong>zelador acompanha</strong> a Enel para abrir os shafts. Por isso a ligação só acontece de <strong>segunda a sexta, das 8h às 17h</strong>, e aos <strong>sábados, das 8h às 12h</strong>.</p>\n<p class=\"note\">Se for reformar, ligue a energia <strong>antes</strong> de começar: usar a energia da área comum na obra pode fazer a HFX paralisá-la (<a href=\"#faq-reforma-hfx\">regras de reforma</a>).</p>",
+        "a": "<p>Os apartamentos são entregues <strong>sem energia</strong>. Cada proprietário pede à <strong>Enel</strong> a ligação individual, em seu nome (<a href=\"#doc-1o7hKqiIn2VaruNJrH25-rC0CqFgJ1KdR\">comunicado da OMA de 02/12/2026</a>).</p>\n<p><strong>Quem pode pedir:</strong> só quem <strong>já retirou as chaves</strong> e tem o <strong>termo de posse</strong> entregue pela Cury. Quem ainda espera vistoria, remarcação ou entrega das chaves deve aguardar.</p>\n<p><strong>Como pedir:</strong></p>\n<ul>\n<li><strong>Telefone:</strong> 0800 72 72 120; ou</li>\n<li><strong>Site ou app da Enel:</strong> <a href=\"https://portalhome.eneldistribuicaosp.com.br/#/area-aberta/ligacao-nova-apartamento/servicos\" target=\"_blank\" rel=\"noopener\">ligação nova de apartamento</a>.</li>\n</ul>\n<p><strong>Dados para informar:</strong></p>\n<ul>\n<li>Endereço: <strong>Av. Guido Caloi, nº 2131</strong>, CEP <strong>05802-140</strong>;</li>\n<li><strong>Nota de liberação: 385536802</strong>;</li>\n<li>Campo <strong>\"Torre\"</strong>: o número da sua torre (1, 2, 3 ou 4);</li>\n<li>No site ou app, marque <strong>\"eu que irei receber a equipe\"</strong>. É só uma exigência do sistema.</li>\n</ul>\n<p class=\"note\">⚡ <strong>Antes de pedir:</strong> em algumas unidades faltam <strong>disjuntor e fiação no shaft</strong>, o que pode impedir a ligação pela Enel (<a href=\"#doc-1Bc6il6vep_z9kVCQRpfnDFZ7YIHTBmpZ\">comunicado do síndico</a>). Confira isso com o técnico da Cury na vistoria e peça que qualquer pendência fique no relatório (<a href=\"#faq-vistoria-atencao\">o que pedir</a>).</p>\n<p><strong>Não precisa estar presente:</strong> o relógio é ligado na área comum e o <strong>zelador acompanha</strong> a Enel para abrir os shafts. Por isso a ligação só acontece de <strong>segunda a sexta, das 8h às 17h</strong>, e aos <strong>sábados, das 8h às 12h</strong>.</p>\n<p class=\"note\">Se for reformar, ligue a energia <strong>antes</strong> de começar: usar a energia da área comum na obra pode fazer a HFX paralisá-la (<a href=\"#faq-reforma-hfx\">regras de reforma</a>).</p>",
         "tags": [
             "Enel",
             "chaves",
@@ -1261,16 +1266,19 @@
             "medidor",
             "nota de liberação",
             "relógio",
-            "termo de posse"
+            "termo de posse",
+            "shaft",
+            "disjuntor"
         ],
         "src": [
+            "1Bc6il6vep_z9kVCQRpfnDFZ7YIHTBmpZ",
             "1o7hKqiIn2VaruNJrH25-rC0CqFgJ1KdR",
             "1qmvLGNMZXLBz4XUNgMTxWkJs3RUlrnfa",
             "1A7OVlY9phIIREcowlMLHcVJb_DPHkCFbxJhNXiY4H7o"
         ],
         "sort": 48,
         "published": 1,
-        "updated_at": "2026-12-04 09:00:00"
+        "updated_at": "2026-12-19 10:00:00"
     },
     {
         "id": "agua",
