@@ -1,0 +1,208 @@
+2026-12-22 21:06:11,955 MatchingPostProcessor WARNING 1 of 907 pdf cells matched neither a row nor a column band of the 48x9 grid and were dropped from the table
+
+São Paulo, 22 de dezembro de 2026.
+
+## Condomínio Guido Parque Nações Unidas
+
+Assunto: Resumo das DECISÕES tomadas durante a Assembleia Condominial realizada em 21/12/2026.
+
+Prezados Condôminos,
+
+Compartilhamos com vocês as decisões tomadas durante a última Assembleia Geral Extraordinária do Condomínio, realizada em 21/12/2026.
+
+Por favor, leiam atentamente as seguintes decisões:
+
+- 1 - Apresentação e deliberação quanto à padronização do envidraçamento das varandas, bem como dos itens correlatos (persianas, remoção da porta-balcão, iluminação, nivelamento de piso, rede de proteção e fechaduras eletrônicas):
+
+ENVIDRAÇAMENTO: Informamos que, em razão da atualização da normativa IT (Instrução Tecnica) N° 09/2019 do Corpo de Bombeiros, houve uma alteração nos requisitos para o envidraçamento de sacadas. A nova regulamentação determina que as unidades residenciais devem possuir, no mínimo, 1,20 m de anteparo (com proteção que segure o fogo por pelo menos 120 minutos) para que o envidraçamento seja aprovado. No caso do Condomínio Guido Parque Nações Unidas, o anteparo atualmente existente não atende integralmente às exigências previstas na normativa vigente. Diante disso, e visando adequação às disposições da Instrução Técnica nº 09/2019, que trata da compartimentação vertical das fachadas, foi identificada uma solução técnica que poderá viabilizar o envidraçamento das sacadas sem comprometer as exigências de segurança contra incêndio, conforme descrito abaixo:
+
+DryWall "Rosa": Essa solução consiste na instalação de um anteparo em Dry Wall resistente a fogo na parte inferior da sacada. A função desse elemento é complementar a compartimentação vertical exigida pelo Corpo de Bombeiros, criando uma barreira física que ajuda a impedir a propagação de fogo e calor entre pavimentos pela fachada do edifício. Ressaltamos que a solução técnica ainda deverá ser submetida à análise e aprovação do Corpo de Bombeiros, por meio dos procedimentos técnicos cabíveis e do respectivo Formulário de Atendimento Técnico (FAT). Visando otimizar o tempo e dar andamento às tratativas necessárias, o tema foi apresentado em assembleia com o objetivo de obter uma pré-aprovação da alternativa técnica relacionada ao envidraçamento das sacadas.
+
+RESSALTAMOS, ENTRETANTO, QUE QUALQUER EXECUÇÃO SOMENTE PODERÁ OCORRER APÓS ANÁLISE E DEFERIMENTO DO CORPO DE BOMBEIROS, POR MEIO DOS PROCEDIMENTOS TÉCNICOS CABÍVEIS E DA APROVAÇÃO DO RESPECTIVO FAT.
+
+Informamos ainda que todos os condôminos serão devidamente atualizados por meio dos comunicados oficiais do condomínio sobre o andamento deste processo e sobre eventuais aprovações ou orientações dos órgãos competentes.
+
+|
+
+| Você aprova a pré-aprovação do projeto de padronização do envidraçamento das varandas, bem como dos itens correlatos apresentados, ficando sua implementação condicionada à aprovação do Corpo de Bombeiros? - ITEM | Você aprova a pré-aprovação do projeto de padronização do envidraçamento das varandas, bem como dos itens correlatos apresentados, ficando sua implementação condicionada à aprovação do Corpo de Bombeiros? - voTos | Você aprova a pré-aprovação do projeto de padronização do envidraçamento das varandas, bem como dos itens correlatos apresentados, ficando sua implementação condicionada à aprovação do Corpo de Bombeiros? - Fração ideal - total | Você aprova a pré-aprovação do projeto de padronização do envidraçamento das varandas, bem como dos itens correlatos apresentados, ficando sua implementação condicionada à aprovação do Corpo de Bombeiros? - Fração ideal - % |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Sim, aprovo | 144 | 0,195181 | 94,19% &#124; |
+| Não aprovo | 8 | 0,010729 | 5,21% |
+| TOTAL | 152 | 0,205910 | 100% |
+
+RESULTADO: FOI APROVADO pela maioria das frações dos condôminos votantes a opção de Anteparo em DryWall "Rosa"para viabilização do envidraçamento das sacadas. Ressaltamos, no entanto, que a execução do envidraçamento ainda não poderá ser realizada neste momento, uma vez que o projeto aprovado precisa ser previamente analisado e deferido pelo Corpo de Bombeiros, por meio dos procedimentos técnicos e do respectivo Formulário de Atendimento Técnico (FAT). Somente após a manifestação favorável do órgão competente será possível autorizar a execução do sistema pelas unidades. O condomínio manterá todos os condôminos devidamente informados por meio dos comunicados oficiais sobre o andamento do processo e eventuais atualizações relacionadas ao tema.
+
+ABAIXO REFORÇAMOS ALGUMAS INFORMAÇÕES SOBRE PROJETO DE ENVIDRAÇAMENTO E OS ITENS CORRELATOS PRÉ APROVADOS QUE DEVERÃO AGUARDAR A AUTORIZAÇÃO DO CORPO DE BOMBEIROS PARA EXECUÇÃO.
+
+Envidraçamento: Para garantir conformidade, segurança e qualidade, a empresa contratada deve apresentar os seguintes requisitos técnicos:
+
+## Documentos Obrigatórios:
+
+- LAUDO TÉCNICO atestando que seu equipamento suporta ventos com pressões, mínimas de 2020 Pascals, de acordo com os itens 5.6.1 e 5.6.2 (Resistência a Cargas Uniformemente Distribuídas), conforme Norma de Sistemas de Envidraçamento de Sacadas ABNT NBR 16.259-2014.
+- A contratada deve apresentar Ensaio de Impacto de Corpo Mole, e neste o sistema não pode apresentar ruptura, conforme item 5.7.2 da NBR 16.259.
+- A empresa contratada deverá obrigatoriamente apresentar ao morador e condomínio ART/RRT (anotação de responsabilidade técnica) devidamente assinada por engenheiro ou arquiteto responsável pelo serviço mediante a contratação do serviço.
+
+O projeto conta com as seguintes especificações definidas como padrão: Vidro laminado incolor; Espessura do vidro 10 mm ou 12 mm; Estrutura em alumínio Branca, na mesma cor das demais esquadrias da fachada do condomínio. A escolha do sentido de abertura dos vidros e o recolhimento deles serão de livre escolha das unidades. Persianas: Tipo Rollo na cor Off-White de 1%, 3% ou 5% de transparência ou blackout, sendo livre a quantidade de painéis e podendo ser lado a lado ou transpassado. Retirada de Porta Balcão: Esclarecemos que, conforme entendimento consolidado em nossos tribunais, a retirada da porta-balcão não é considerada alteração da harmonia arquitetônica quando realizada na linha divisória entre a sala e a varanda, desde que acompanhada do envidraçamento da sacada e da instalação das persianas, tornando-se, assim, imperceptível na fachada. Por se tratar de uma obra interna da unidade, deverão ser observados todos os requisitos aplicáveis às obras e reformas, em especial a NBR 16280, que exige a apresentação da documentação comprobatória da regularidade do projeto, incluindo a respectiva ART/RRT. Os proprietários interessados deverão, obrigatoriamente, apresentar o projeto da obra ao engenheiro contratado pelo condomínio, a fim de obter a devida liberação. Nivelamento de piso: As unidades que realizarem o envidraçamento da sacada estarão autorizadas a nivelar a varanda. O preenchimento necessário para o processo de nivelamento deverá ser executado com a utilização de
+
+materiais leves, tais como argila expandida e nata de cimento
+
+## ITENS APROVADOS, COM EXECUÇÃO AUTORIZADA:
+
+Rede de Proteção: O padrão definido para a cor das redes de proteção é BRANCO CRISTAL.
+
+Iluminação da Varanda: Quantidade de iluminação, disposição e tipo de luminária fica livre, padrão de cores Iluminação na cor branca fria ou quente (2000k a 4000k), no restante da unidade a cor é livre;
+
+Fechaduras Eletrônicas, Chave Tetra e Olho Mágico: A instalação de fechaduras eletrônicas, olho mágico e chave tetra está autorizada, por serem itens de segurança, desde que:
+
+- Não possuam câmera ou qualquer sistema de monitoramento, em tempo real ou não;
+- No caso de fechaduras eletrônicas, a instalação deve ocorrer exatamente na posição original da maçaneta entregue pela construtora;
+- A escolha da marca e modelo é livre, desde que respeitadas as especificações acima.
+
+[CLIQUE AQUI PARA ACESSAR O PROJETO PRÉ APROVADO - ENVIDRAÇAMENTO E PERSIANAS](https://omadocumentos.s3.sa-east-1.amazonaws.com/Documentos/GuidoParqueNacoesUnidasIT09ProjetodePadronizacaoDellaGlass.pdf)
+
+- 2 - Análise e deliberação acerca da definição da remuneração do síndico, bem como respectiva alocação na previsão orçamentária e consequente fixação das cotas condominiais:
+
+Durante a discussão da pauta, foi apresentada a proposta de fixação da remuneração mensal do Síndico, no valor de R$ 5.500,00, considerando sua atuação na gestão condominial e a necessidade de dedicação às demandas administrativas e operacionais do empreendimento. Foi esclarecido que o Síndico exercerá suas atividades por meio de pessoa jurídica própria, mediante emissão de nota fiscal, e que o valor proposto corresponde à remuneração integral, sem isenção da cota condominial de sua unidade. Na sequência, os condôminos apresentaram questionamentos sobre a experiência profissional e as qualificações do Síndico, sua atuação em outros condomínios, a estrutura de apoio disponível e a forma como conciliaria, inicialmente, suas atividades profissionais atuais com as responsabilidades da sindicatura. Em resposta, o Síndico informou possuir experiência na área condominial, tendo iniciado sua trajetória profissional em funções administrativas e alcançado o cargo de gerente de condomínios. Informou, ainda, que atualmente acompanha uma carteira de 18 condomínios, contando com equipe de apoio, e que está em processo de transição profissional para se dedicar integralmente à atividade de síndico. Também foram prestados esclarecimentos sobre a disponibilidade para atendimento aos moradores. O Síndico informou que, inicialmente, manteria uma rotina de atendimento e acompanhamento presencial no condomínio, com previsão de ampliar sua dedicação após o período necessário para organizar sua transição profissional. Esclareceu que pretende estabelecer horários de atendimento, sem deixar de atender situações urgentes, e realizar encontros mensais com os moradores, por meio de um café com o Síndico, destinado ao recebimento de dúvidas, críticas e sugestões. Outro ponto abordado foi a preocupação dos condôminos quanto ao impacto financeiro da remuneração nas cotas condominiais. Foi apresentada a estimativa de acréscimo de aproximadamente R$ 7,39 por unidade, a ser incorporado à cota ordinária. O valor efetivo poderá variar conforme a fração ideal de cada unidade. Também foi esclarecido que o valor de R$ 5.500,00 permanecerá fixo durante o primeiro ano, não estando vinculado a reajustes automáticos do salário mínimo. Eventual alteração da remuneração poderá ser discutida em assembleia futura, após avaliação do trabalho desenvolvido. Durante as manifestações, alguns moradores demonstraram preocupação com a aprovação da remuneração em um momento inicial da implantação do condomínio, considerando que o Síndico havia se apresentado anteriormente como voluntário. Foi esclarecido que a proposta de remuneração já havia sido comunicada pelo Síndico como uma questão a ser submetida à deliberação dos condôminos, e que a aprovação dependeria exclusivamente da votação em assembleia. Outros moradores manifestaram apoio à remuneração, destacando a importância de reconhecer o trabalho e a dedicação exigidos pela função. Também foram levantadas questões relacionadas à comunicação entre a gestão e os moradores, à transparência na divulgação das informações e à agilidade no retorno às solicitações. O Síndico reconheceu a importância desses pontos e informou que busca compartilhar as informações consideradas relevantes para os condôminos, ressaltando, contudo, a necessidade de organizar os canais de comunicação e as demandas recebidas. O Sr. Alan Braga também destacou que o período de implantação de um condomínio envolve diversos desafios e que o aprimoramento da gestão depende da colaboração, do diálogo e do retorno dos moradores, para que as necessidades coletivas sejam identificadas e tratadas de maneira adequada.
+
+| Você aprova a fixação da remuneração mensal do Síndico no valor de R$ 5.500,00 com a inclusão dessa despesa na previsão orçamentária e o consequente reajuste das cotas condominiais? CIENTE DE QUE A APROVAÇÃO DA REMUNERAÇÃO IMPLICARÁ ALTERAÇÃO DO VALOR DA COTA CONDOMINIAL APROVADO NA ASSEMBLEIA DE INSTALAÇÃO, COM CONSEQUENTE AUMENTO NO VALOR MENSAL PAGO POR CADA UNIDADE. - ITEM | Você aprova a fixação da remuneração mensal do Síndico no valor de R$ 5.500,00 com a inclusão dessa despesa na previsão orçamentária e o consequente reajuste das cotas condominiais? CIENTE DE QUE A APROVAÇÃO DA REMUNERAÇÃO IMPLICARÁ ALTERAÇÃO DO VALOR DA COTA CONDOMINIAL APROVADO NA ASSEMBLEIA DE INSTALAÇÃO, COM CONSEQUENTE AUMENTO NO VALOR MENSAL PAGO POR CADA UNIDADE. - votos | Você aprova a fixação da remuneração mensal do Síndico no valor de R$ 5.500,00 com a inclusão dessa despesa na previsão orçamentária e o consequente reajuste das cotas condominiais? CIENTE DE QUE A APROVAÇÃO DA REMUNERAÇÃO IMPLICARÁ ALTERAÇÃO DO VALOR DA COTA CONDOMINIAL APROVADO NA ASSEMBLEIA DE INSTALAÇÃO, COM CONSEQUENTE AUMENTO NO VALOR MENSAL PAGO POR CADA UNIDADE. - Fração ideal - total | Você aprova a fixação da remuneração mensal do Síndico no valor de R$ 5.500,00 com a inclusão dessa despesa na previsão orçamentária e o consequente reajuste das cotas condominiais? CIENTE DE QUE A APROVAÇÃO DA REMUNERAÇÃO IMPLICARÁ ALTERAÇÃO DO VALOR DA COTA CONDOMINIAL APROVADO NA ASSEMBLEIA DE INSTALAÇÃO, COM CONSEQUENTE AUMENTO NO VALOR MENSAL PAGO POR CADA UNIDADE. - Fração ideal - % |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Sim, aprovo | 126 | 0,170935 | 88,24% &#124; |
+| Não aprovo | 17 | 0,022773 | 11,76% |
+| TOTAL | 143 | 0,193708 | 100% |
+
+RESULTADO: FOI APROVADO pela maioria das frações dos condôminos votantes a remuneração mensal do Síndico no valor de R$ 5.500,00. Ficou, portanto, aprovada a inclusão da respectiva despesa na previsão orçamentária do condomínio, com o consequente acréscimo na cota condominial de cada unidade.
+
+Quadro de Rateio atualizado:
+
+| Condomínio Guido Parque Nações Unidas Avenida Guido Caloi, s/n, lote 1 - Santo Amaro - Unidades | Condomínio Guido Parque Nações Unidas Avenida Guido Caloi, s/n, lote 1 - Santo Amaro - Qtde. | Condomínio Guido Parque Nações Unidas Avenida Guido Caloi, s/n, lote 1 - Santo Amaro - Área | Condomínio Guido Parque Nações Unidas Avenida Guido Caloi, s/n, lote 1 - Santo Amaro - Valor por m² Quadro | Condomínio Guido Parque Nações Unidas Avenida Guido Caloi, s/n, lote 1 - Santo Amaro - Fração Ideal de Rateio - Opção | Condomínio Guido Parque Nações Unidas Avenida Guido Caloi, s/n, lote 1 - Santo Amaro - Cota Mensal 2 | Condomínio Guido Parque Nações Unidas Avenida Guido Caloi, s/n, lote 1 - Santo Amaro - Fundo de Reserva | Condomínio Guido Parque Nações Unidas Avenida Guido Caloi, s/n, lote 1 - Santo Amaro - Sistema de Segurança - Completo | Condomínio Guido Parque Nações Unidas Avenida Guido Caloi, s/n, lote 1 - Santo Amaro - Total |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
+| Térreo Torres A (Subcond. 1) e D (Subcond. 4) | Térreo Torres A (Subcond. 1) e D (Subcond. 4) | Térreo Torres A (Subcond. 1) e D (Subcond. 4) | Térreo Torres A (Subcond. 1) e D (Subcond. 4) | Térreo Torres A (Subcond. 1) e D (Subcond. 4) | Térreo Torres A (Subcond. 1) e D (Subcond. 4) | Térreo Torres A (Subcond. 1) e D (Subcond. 4) | Térreo Torres A (Subcond. 1) e D (Subcond. 4) | Térreo Torres A (Subcond. 1) e D (Subcond. 4) |
+| 02, 03, 08, 09 e 13 | 10 | 34,36 | 9,26 | 0,001320 | 269,14 | 13,46 | 35,64 | 318,23 |
+| 04, 07, 16 e 19 | 8 | 34,30 | 9,27 | 0,001319 | 268,93 | 13,45 | 35,61 | 317,99 |
+| 05, 06, 17 e 18 | 8 | 38,62 | 8,98 | 0,001438 | 293,20 | 14,66 | 38,83 | 346,68 |
+| 11 | 2 | 40,98 | 8,99 | 0,001528 | 311,55 | 15,58 | 41,26 | 368,38 |
+| 14, 15, 20 e 21 | 8 | 34,67 | 9,28 | 0,001334 | 271,99 | 13,60 | 36,02 | 321,61 |
+| Torres B (Subcond. 2) e C (Subcond. 3) | Torres B (Subcond. 2) e C (Subcond. 3) | Torres B (Subcond. 2) e C (Subcond. 3) | Torres B (Subcond. 2) e C (Subcond. 3) | Torres B (Subcond. 2) e C (Subcond. 3) | Torres B (Subcond. 2) e C (Subcond. 3) | Torres B (Subcond. 2) e C (Subcond. 3) | Torres B (Subcond. 2) e C (Subcond. 3) | Torres B (Subcond. 2) e C (Subcond. 3) |
+| 02, 07, 10 e 15 | 8 | 34,36 | 9,26 | 0,001320 | 269,14 | 13,46 | 35,64 | 318,23 |
+| 03 e 06 | 4 | 34,30 | 9,27 | 0,001319 | 268,93 | 13,45 | 35,61 | 317,99 |
+| 04, 05, 12 e 13 | 8 | 38,62 | 8,98 | 0,001438 | 293,20 | 14,66 | 38,83 | 346,68 |
+| 11 e 14 | 4 | 34,52 | 9,28 | 0,001329 | 270,97 | 13,55 | 35,88 | 320,40 |
+| 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento |
+| 101, 110, 201, 210, 301, 310, 401, 410, 501, 510, 601, 610, 701, 710, 801, 810, 901, 910 | 36 | 34,26 | 9,28 Torres | 0,001319 (Subcond. 1) e D (Subcond. | 268,93 4) | 13,45 | 35,61 | 317,99 |
+| 102, 103, 108, 109, 113, 122, 202, 203, 208, 209, 213, 222, 302, 303, 308, 309, 313, 322, 402, 403, 408, 409, 413, 422, 502, 503, 508, 509, 513, 522, 602, 603, 608, 609, 613, 622, 702, 703, 708, 709, 713, 722, 802, 803, 808, 809, 813, 822, 902, 903, 908, 909, 913, 922 &#124; | 108 | 34,01 | 9,28 | 0,001309 | 266,89 | 13,34 | 35,34 | 315,58 |
+| 104, 107, 112, 116, 119, 204, 207, 212, 216, 219, 304, 307, 312, 316, 319, 404, 407, 412, 416, 419, 504, 507, 512, 516, 519, 604, 607, 612, 616, 619, 704, 707, 712, 716, 719, 804, 807, 812, 816, 819, 904, 907, 912, 916, 919 | 90 | 33,95 | 9,28 | 0,001307 | 266,49 | 13,32 | 35,29 | 315,10 |
+| 105, 106, 117, 118, 205, 206, 217, 218, 305, 306, 317, 318, 405, 406, 417, 418, 505, 506, 517, 518, 605, 606, 617, 618, 705, 706, 717, 718, 805, 806, 817, 818, 905, 906, 917, 918 | 72 | 38,37 | 8,98 | 0,001429 | 291,36 | 14,57 | 38,58 | 344,51 |
+| 111, 211, 311, 411, 511, 611, 711, 811, 911 | 18 | 40,76 | 9,00 | 0,001521 | 310,12 | 15,51 | 41,07 | 366,69 |
+| 114, 115, 120, 121, 214, 215, 220, 221, 314, 315, 320, 321, 414, 415, 420, 421, 514, 515, 520, 521, 614, 615, 620, 621, 714, 715, 720, 721, 814, 815, 820, 821, 914, 915, 920, 921 | 72 | 34,36 | 9,28 | 0,001322 | 269,55 | 13,48 | 35,69 | 318,72 |
+| Torre B (Subcond. 2) | Torre B (Subcond. 2) | Torre B (Subcond. 2) | Torre B (Subcond. 2) | Torre B (Subcond. 2) | Torre B (Subcond. 2) | Torre B (Subcond. 2) | Torre B (Subcond. 2) | Torre B (Subcond. 2) |
+| 1º e 2º Pavimento | 1º e 2º Pavimento | 1º e 2º Pavimento | 1º e 2º Pavimento | 1º e 2º Pavimento | 1º e 2º Pavimento | 1º e 2º Pavimento | 1º e 2º Pavimento | 1º e 2º Pavimento |
+| 101, 116, 201, 216 | 4 | 34,22 | 9,28 | 0,001317 | 268,53 | 13,43 | 35,56 | 317,51 |
+| 102, 107, 110, 115, 202, 207, 210, 215 | 8 | 34,01 | 9,28 | 0,001309 | 266,89 | 13,34 | 35,34 | 315,58 |
+| 103, 106, 203, 206 | 4 | 33,95 | 9,28 | 0,001307 | 266,49 | 13,32 | 35,29 | 315,10 |
+| 104, 105, 112, 113, 204, 205, 212, 213 | 8 | 38,37 | 8,98 | 0,001429 | 291,36 | 14,57 | 38,58 | 344,51 |
+| 108, 109, 208, 209 | 4 | 34,26 | 9,28 | 0,001319 | 268,93 | 13,45 | 35,61 | 317,99 |
+| 111, 114, 211, 214 | 4 | 34,16 | 9,28 | 0,001315 | 268,12 | 13,41 | 35,51 | 317,03 |
+| 3º ao 9º Pavimento | 3º ao 9º Pavimento | 3º ao 9º Pavimento | 3º ao 9º Pavimento | 3º ao 9º Pavimento | 3º ao 9º Pavimento | 3º ao 9º Pavimento | 3º ao 9º Pavimento | 3º ao 9º Pavimento |
+| 301, 316, 401, 416, 501, 516, 601, 616, 701, 716, 801, 816, 901, 916 | 14 | 34,22 | 9,28 | 0,001317 | 268,53 | 13,43 | 35,56 | 317,51 |
+| 302, 307, 310, 315, 402, 407, 410, 415, 502, 507, 510, 515, 602, 607, 610, 615, 702, 707, 710, 715, 802, 807, 810, 815, 902, 907, 910, 915 | 28 | 34,01 | 9,28 | 0,001309 | 266,89 | 13,34 | 35,34 | 315,58 |
+| 303, 306, 403, 406, 503, 506, 603, 606, 703, 706, 803, 806, 903, 906 | 14 | 33,95 | 9,28 | 0,001307 | 266,49 | 13,32 | 35,29 | 315,10 |
+| 304, 305, 312, 313, 404, 405, 412, 413, 504, 505, 512, 513, 604, 605, 612, 613, 704, 705, 712, 713, 804, 805, | 28 | 38,37 | 8,98 | 0,001429 | 291,36 | 14,57 | 38,58 | 344,51 |
+| 812, 813, 904, 905, 912, 913 308, 309, 408, 409, 508, 509, 608, 609, 708, 709, 808, 809, 908, 909 | 14 | 34,26 | 9,28 | 0,001319 | 268,93 | 13,45 | 35,61 | 317,99 |
+| 311, 411, 511, 611, 711, 811, 911 | 7 | 34,16 | 9,28 | 0,001315 | 268,12 | 13,41 | 35,51 | 317,03 |
+| 314, 414, 514, 614, 714, 814, 914 | 7 | 34,17 | 9,28 | 0,001315 | 268,12 | 13,41 | 35,51 | 317,03 |
+| 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento | 1º ao 9º Pavimento |
+| Torre C (Subcond. 3) | Torre C (Subcond. 3) | Torre C (Subcond. 3) | Torre C (Subcond. 3) | Torre C (Subcond. 3) | Torre C (Subcond. 3) | Torre C (Subcond. 3) | Torre C (Subcond. 3) | Torre C (Subcond. 3) |
+| 101, 116, 201, 216, 301, 316, 401, 416, 501, 516, 601, 616, 701, 716, 801, 816, 901, 916 | 18 | 34,22 | 9,28 | 0,001317 | 268,53 | 13,43 | 35,56 | 317,51 |
+| 102, 107, 110, 115, 202, 207, 210, 215, 302, 307, 310, 315, 402, 407, 410, 415, 502, 507, 510, 515, 602, 607, 610, 615, 702, 707, 710, 715, 802, 807, 810, 815, 902, | 36 | 34,01 | 9,28 | 0,001309 | 266,89 | 13,34 | 35,34 | 315,58 |
+| 907, 910, 915 103, 106, 203, 206, 303, 306, 403, 406, 503, 506, 603, 606, 703, 706, 803, 806, 903, 906 | 18 | 33,95 | 9,28 | 0,001307 | 266,49 | 13,32 | 35,29 | 315,10 |
+| 104, 105, 112, 113, 204, 205, 212, 213, 304, 305, 312, 313, 404, 405, 412, 413, 504, 505, 512, 513, 604, 605, 612, 613, 704, 705, 712, 713, 804, 805, 812, 813, 904, | 36 | 38,37 | 8,98 | 0,001429 | 291,36 | 14,57 | 38,58 | 344,51 |
+| 905, 912, 913 108, 109, 208, 209, 308, 309, 408, 409, 508, 509, 608, 609, 708, 709, 808, 809, 908, 909 | 18 | 34,26 | 9,28 | 0,001319 | 268,93 | 13,45 | 35,61 | 317,99 |
+| 111, 211, 311, 411, 511, 611, 711, 811, 911 | 9 | 34,16 | 9,28 | 0,001315 | 268,12 | 13,41 | 35,51 | 317,03 |
+| 114, 214, 314, 414, 514, 614, 714, 814, 914 | 9 | 34,17 | 9,28 | 0,001315 | 268,12 | 13,41 | 35,51 | 317,03 |
+| Total | 744 &#124; | 26.206,34 | - | 100% | R$ 203.892,05 | R$ 10.194,60 | R$ 27.000,00 | R$ 241.086,65 |
+
+## 3 - Análise e deliberação acerca da aprovação do Regulamento Interno Provisório do condomínio:
+
+Foi apresentada a proposta de Regulamento Interno Inicial, a ser adotada em caráter provisório, permitindo que, durante o período de utilização das áreas comuns, sejam identificadas eventuais necessidades de ajustes e melhorias.
+
+Esclareceu-se que a minuta inicial do documento já havia sido encaminhada aos condôminos por meio de comunicado enviado na da semana anterior. Informou, ainda, que o regulamento havia sido previamente analisado, revisado e ajustado pelo Síndico, Subsíndico e Conselho. E durante a assembleia, seriam apresentados os principais pontos do documento que comportavam diferentes possibilidades de aplicação e que, por sua relevância, seriam submetidos à deliberação dos condôminos, especialmente aqueles relacionados aos horários de utilização das áreas comuns, às condições de uso e aos valores para reserva dos espaços de lazer.
+
+Ficou estabelecido que com a utilização das áreas os condôminos poderão apresentar sugestões, que serão analisadas pela Síndicatura, Subsíndico e pelo Conselho. Eventuais alterações no Regulamento deverão ser submetidas à deliberação em assembleia, mediante inclusão do respectivo assunto em pauta, para posterior aprovação pelos condôminos.
+
+| Você aprova o Regulamento Interno Provisório, do condomínio? DOCUEMNTO FOI AJUSTADO E REVISADO PELO SINDICO, SUBSINDICO E CONSELHO - O ITEM | Você aprova o Regulamento Interno Provisório, do condomínio? DOCUEMNTO FOI AJUSTADO E REVISADO PELO SINDICO, SUBSINDICO E CONSELHO - voTOosS | Você aprova o Regulamento Interno Provisório, do condomínio? DOCUEMNTO FOI AJUSTADO E REVISADO PELO SINDICO, SUBSINDICO E CONSELHO - Fração ideal - total | Você aprova o Regulamento Interno Provisório, do condomínio? DOCUEMNTO FOI AJUSTADO E REVISADO PELO SINDICO, SUBSINDICO E CONSELHO - Fração ideal - % |
+|-----------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Sim, aprovo | 63 | 0,085686 | 88,69% |
+| Não aprovo | 8 | 0,010932 | 11,31% |
+| TOTAL | n | 0,096618 | 100% |
+
+RESULTADO: FOI APROVADO pela maioria das frações dos condôminos votantes o Regulamento Interno Provisório do condomínio.
+
+| Qual o horário ideal para utilização da churrasqueira? - ITEM | Qual o horário ideal para utilização da churrasqueira? - voTos | Qual o horário ideal para utilização da churrasqueira? - Fração ideal - total | Qual o horário ideal para utilização da churrasqueira? - Fração ideal - % |
+|-----------------------------------------------------------------|------------------------------------------------------------------|---------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| 10h as 20h | 14 | 0,019000 | 18,65% |
+| 10h às 21h | 13 | 0,017532 | 17,21% |
+| 10h às 22h | 48 | 0,065341 | 64,14% |
+| TOTAL | 75 | 0,101873 | 100% |
+
+RESULTADO: FOI APROVADO pela maioria das frações dos condôminos votantes o funcionamento da Churrasqueira das 10h às 22h.
+
+| Qual o horário ideal para utilização do salão de festas? - ITEM | Qual o horário ideal para utilização do salão de festas? - votos | Qual o horário ideal para utilização do salão de festas? - Fração ideal - total | Qual o horário ideal para utilização do salão de festas? - Fração ideal - % |
+|-------------------------------------------------------------------|--------------------------------------------------------------------|-----------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
+| 10h às 21h | 13 | 0,017747 | 17,88% |
+| [10h às 22h | 31 | 0,041549 | 41,86% &#124; |
+| 10h às 23h | 29 | 0,039953 | 40,26% |
+| TOTAL | 73 | 0,099249 | 100% |
+
+RESULTADO: FOI APROVADO pela maioria das frações dos condôminos votantes o funcionamento do Salão de Festas das 10h às 22h.
+
+| Qual modo de uso você entende como ideal para o Coworking do condomínio? - ITEM | Qual modo de uso você entende como ideal para o Coworking do condomínio? - votos | Qual modo de uso você entende como ideal para o Coworking do condomínio? - Fração ideal - total | Qual modo de uso você entende como ideal para o Coworking do condomínio? - Fração ideal - % |
+|-----------------------------------------------------------------------------------|------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| Individual, com agendamento de 02h | 28 | 0,038143 | 40,02% |
+| Sem agendamento, aberto para uso coletivo | 42 | 0,057166 | 59,98% |
+| TOTAL | 70 | 0,095309 | 100% |
+
+RESULTADO: FOI APROVADO pela maioria das frações dos condôminos votantes o funcionamento do Coworking sem agendamento, aberto para uso coletivo.
+
+| Levando em consideração os prós e contras, qual horário você entende como ideal para o uso da academia no condomínio? - ITEM | Levando em consideração os prós e contras, qual horário você entende como ideal para o uso da academia no condomínio? - voTos | Levando em consideração os prós e contras, qual horário você entende como ideal para o uso da academia no condomínio? - Fração ideal - total | Levando em consideração os prós e contras, qual horário você entende como ideal para o uso da academia no condomínio? - Fração ideal - % |
+|--------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| 05h às 22h | 7 | 0,009656 | 9,73% |
+| 06h às 23h | 6 | 0,008192 | 8,25% |
+| &#124; 24 horas | 60 | 0,081401 | 82,02% |
+| "TOTAL | 73 | 0,099249 | 100% |
+
+RESULTADO: FOI APROVADO pela maioria dos condôminos votantes Academia durante 24 horas, todos os dias da semana.
+
+| Levando em consideração os prós e contras, qual opção você entende como ideal para a liberação de visitantes na piscina do condomínio? - ITEM | Levando em consideração os prós e contras, qual opção você entende como ideal para a liberação de visitantes na piscina do condomínio? - voTos | Levando em consideração os prós e contras, qual opção você entende como ideal para a liberação de visitantes na piscina do condomínio? - Fração ideal - total | Levando em consideração os prós e contras, qual opção você entende como ideal para a liberação de visitantes na piscina do condomínio? - Fração ideal - % |
+|-------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| limitado a 01 visitante por apartamento | 11 | 0,014582 | 15,12% |
+| limitado a 02 visitantes por apartamento | 26 | 0,035947 | 37,28% |
+| Sem visitantes | 34 | 0,045884 | 47,59% ] |
+| TOTAL | n | 0,096413 | 100% |
+
+RESULTADO: FOI REPROVADO pela maioria das frações dos condôminos votantes a utilização da piscina por visitantes.
+
+| Qual valor você aprova para cada utilização do Salão de Festas? - ITEM | Qual valor você aprova para cada utilização do Salão de Festas? - voTOos | Qual valor você aprova para cada utilização do Salão de Festas? - Fração ideal - total | Qual valor você aprova para cada utilização do Salão de Festas? - Fração ideal - % |
+|--------------------------------------------------------------------------|----------------------------------------------------------------------------|------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| 8% do salário mínimo vigente | 53 | 0,071875 | 75,57% ] |
+| 9% do salário mínimo vigente | 12 | 0,016324 | 17,16% |
+| 10% do salário mínimo vigente | 5 | 0,006913 | 7,27% |
+| TOTAL | 7 | 0,095112 | 100% |
+
+RESULTADO: FOI APROVADO pela maioria das frações dos condôminos votantes a cobrança de 8 % do salário mínimo vigente para cada utilização do Salão de Festas.
+
+| Qual valor você aprova para cada utilização da Churrasqueira? - ITEM | Qual valor você aprova para cada utilização da Churrasqueira? - voTOos | Qual valor você aprova para cada utilização da Churrasqueira? - Fração ideal - total | Qual valor você aprova para cada utilização da Churrasqueira? - Fração ideal - % |
+|------------------------------------------------------------------------|--------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| 4% do salário mínimo vigente | 50 | 0,068069 | 72,55% |
+| 5% do salário mínimo vigente | 14 | 0,018963 | 20,21% |
+| 6% do salário mínimo vigente | 5 | 0,006793 | 7,24% |
+| TOTAL | 69 | 0,093825 | 100% |
+
+RESULTADO: FOI APROVADO pela maioria das frações dos condôminos votantes de 4 % do salário mínimo vigente para cada utilização da Churrasqueira.
+
+Agradecemos a participação de todos os condôminos na Assembleia e reforçamos a importância da colaboração de cada um para o bem-estar e harmonia do Condomínio.
+
+Em caso de dúvidas ou necessidade de esclarecimentos adicionais, estamos à disposição para atendê-los.
+
+Atenciosamente,
+
+## ADMINISTRAÇÃO
