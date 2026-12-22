@@ -641,7 +641,7 @@
         "cat": "obra",
         "status": "informado",
         "q": "O que ainda falta terminar na obra?",
-        "a": "<p>Na visita de <strong>05/11/2026</strong>, faltavam:</p>\n<ul>\n<li>Aplicação da <strong>textura</strong>;</li>\n<li><strong>Paisagismo</strong>;</li>\n<li><strong>Salão de festas e academia</strong> (em fase de pintura e decoração).</li>\n</ul>\n<p>Cerca de <strong>80 profissionais</strong> da Cury trabalham na obra, ou cerca de 100 contando as empresas parceiras. Água, esgoto, energia (Enel) e gás já estão ligados.</p>",
+        "a": "<p>Na visita de <strong>05/11/2026</strong>, faltavam:</p>\n<ul>\n<li>Aplicação da <strong>textura</strong>;</li>\n<li><strong>Paisagismo</strong>;</li>\n<li><strong>Salão de festas e academia</strong> (em fase de pintura e decoração).</li>\n</ul>\n<p>Cerca de <strong>80 profissionais</strong> da Cury trabalham na obra, ou cerca de 100 contando as empresas parceiras. Água, esgoto, energia (Enel) e gás já estão ligados.</p>\n<p><strong>Atualização (03/12/2026):</strong> o laudo da HFX listou <strong>948 pendências</strong> nas torres e áreas comuns, que a Cury precisa corrigir antes do recebimento definitivo (<a href=\"#faq-laudo-areas-comuns\">resumo do laudo</a>).</p>",
         "tags": [
             "andamento",
             "evolução",
@@ -651,11 +651,38 @@
             "textura"
         ],
         "src": [
+            "1Hy13HP7tjhVd80dmi-GG5Wd5OMebZFjA",
             "1A7OVlY9phIIREcowlMLHcVJb_DPHkCFbxJhNXiY4H7o"
         ],
         "sort": 21,
         "published": 1,
-        "updated_at": "2026-11-13 22:13:02"
+        "updated_at": "2026-12-23 10:00:00"
+    },
+    {
+        "id": "laudo-areas-comuns",
+        "cat": "obra",
+        "status": "oficial",
+        "q": "O que o laudo de inspeção das áreas comuns encontrou?",
+        "a": "<p>A <strong>HFX Assessoria</strong> inspecionou as <strong>4 torres e as áreas comuns</strong> em <strong>01, 02 e 03/12/2026</strong> e entregou um <a href=\"#doc-1Hy13HP7tjhVd80dmi-GG5Wd5OMebZFjA\">laudo de inspeção das áreas comuns</a> de 565 páginas, com <strong>948 apontamentos fotografados</strong> em 62 áreas. A inspeção foi visual.</p>\n<p><strong>Os pontos mais graves</strong> (risco alto ou moderado a alto):</p>\n<ul>\n<li><strong>Torre 4, 6º andar:</strong> <strong>vazamento de gás</strong> no corredor e falta de alarme de emergência na escada.</li>\n<li><strong>Elevadores da Torre 4:</strong> o elevador 4 não parava no 5º andar e fazia ruído; os alarmes e interfones dos elevadores 1 e 2 não funcionavam.</li>\n<li><strong>Ruas internas:</strong> tampas quebradas ou desniveladas (risco de queda), fiação exposta e luminárias quebradas ou apagadas.</li>\n</ul>\n<p>Os outros 59 grupos de apontamentos são de risco <strong>moderado</strong>.</p>\n<p><strong>O que aparece em quase todo lugar:</strong></p>\n<table class=\"mini-table\">\n<thead><tr><th>Área</th><th>Principais problemas</th></tr></thead>\n<tbody>\n<tr><td>Combate a incêndio</td><td>portas corta-fogo que não fecham ou não travam, alarmes soltos, falta de extintores e mangueiras, luz de emergência sem funcionar</td></tr>\n<tr><td>Elétrica</td><td>cabos expostos ou soltos, falta de disjuntores, tomadas sem espelho, lâmpadas queimadas</td></tr>\n<tr><td>Elevadores (4 torres)</td><td>cabines riscadas, botoeiras e visores quebrados, plástico de proteção, falhas de funcionamento</td></tr>\n<tr><td>Coberturas</td><td>telhas e cumeeiras quebradas, ralos sem grelha, falhas de calafetação (risco de infiltração)</td></tr>\n<tr><td>Acabamento</td><td>pintura, pisos lascados ou trincados, rejuntes, rodapés, shafts sem identificação</td></tr>\n<tr><td>Lazer</td><td>rejuntes e ralo da piscina, refletores da quadra apagados, tampas desniveladas no playground, banheiro da churrasqueira 2 não entregue, academia e coworking sem interfone</td></tr>\n<tr><td>Áreas externas</td><td>textura da fachada, fissuras em muros, falta de postes de luz, jardim não entregue, piso do bicicletário, gradis soltos</td></tr>\n</tbody>\n</table>\n<p><strong>Conclusão do laudo:</strong> a <strong>Cury deve corrigir todas as pendências</strong>, com um plano de ação por torre, andar e ambiente, com responsáveis e prazos, começando pela segurança (incêndio, elétrica, elevadores, tampas e gradis) e pelas infiltrações. Depois, uma <strong>nova vistoria</strong> confere os reparos antes do <strong>recebimento definitivo</strong> das áreas comuns pelo condomínio.</p>\n<p><strong>O que você pode fazer:</strong> se notar algum desses problemas, como tampa solta, elevador com defeito, porta corta-fogo que não fecha ou cheiro de gás, avise a portaria ou o síndico. Em caso de <strong>cheiro de gás</strong>, não acione interruptores e ligue para a Comgás (0800 011 0197).</p>\n<p class=\"note\">O laudo mostra a situação de 01 a 03/12/2026. Parte dos itens pode já ter sido corrigida. O campo \"solicitante\" traz o nome de outro condomínio, provavelmente um erro de modelo da empresa.</p>",
+        "tags": [
+            "laudo",
+            "HFX",
+            "inspeção",
+            "pendências",
+            "áreas comuns",
+            "elevador",
+            "porta corta-fogo",
+            "gás",
+            "vazamento",
+            "infiltração",
+            "recebimento"
+        ],
+        "src": [
+            "1Hy13HP7tjhVd80dmi-GG5Wd5OMebZFjA"
+        ],
+        "sort": 22,
+        "published": 1,
+        "updated_at": "2026-12-23 10:00:00"
     },
     {
         "id": "percentual",

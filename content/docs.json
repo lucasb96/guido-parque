@@ -1270,5 +1270,13 @@
         "doc_date": "22/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
+    },
+    "1Hy13HP7tjhVd80dmi-GG5Wd5OMebZFjA": {
+        "title": "Laudo técnico de inspeção das áreas comuns (HFX)",
+        "description": "Inspeção das 4 torres e das áreas comuns feita pela HFX Assessoria em 01, 02 e 03/12/2026: 948 apontamentos com fotos, níveis de risco e recomendações à Cury. 565 páginas.",
+        "doc_type": "Laudo",
+        "doc_date": "03/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
     }
 }

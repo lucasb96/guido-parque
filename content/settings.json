@@ -1804,6 +1804,12 @@
     },
     "announcements": [
         {
+            "date": "23/12/2026",
+            "title": "Laudo das áreas comuns: 948 pendências",
+            "text": "A inspeção da HFX aponta problemas em incêndio, elétrica e elevadores. A Cury precisa corrigir antes do recebimento.",
+            "link": "#faq-laudo-areas-comuns"
+        },
+        {
             "date": "22/12/2026",
             "title": "Resultado da AGE de 21/12",
             "text": "Regulamento aprovado, envidraçamento pré-aprovado (falta o Corpo de Bombeiros), academia 24h, salão 8% e churrasqueira 4% do salário mínimo.",
