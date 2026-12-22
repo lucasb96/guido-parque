@@ -1007,6 +1007,27 @@
         "doc_type": "Síndico",
         "doc_date": "16/12/2026"
     },
+    "1Hy13HP7tjhVd80dmi-GG5Wd5OMebZFjA": {
+        "id": "1Hy13HP7tjhVd80dmi-GG5Wd5OMebZFjA",
+        "name": "LAUDO - GUIDO CALOI..pdf",
+        "title": null,
+        "description": null,
+        "mime": "application/pdf",
+        "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
+        "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
+        "size": 14587594,
+        "md5": "cd3ce15df7d1e1ed500fb8a8e67d83e4",
+        "modified_time": "2026-12-22T21:41:06.876Z",
+        "first_seen": "2026-12-22 18:43:38",
+        "text_status": "ok",
+        "char_count": 191485,
+        "review_status": "new",
+        "is_public": 1,
+        "duplicate_of": null,
+        "removed": 0,
+        "doc_type": "",
+        "doc_date": ""
+    },
     "1IFOIuFONuCHyRmPH0Ap9mDxd0uvHmuej": {
         "id": "1IFOIuFONuCHyRmPH0Ap9mDxd0uvHmuej",
         "name": "2483- RECEBIMENTO DE MERCADORIAS E MATERIAIS.pdf",
