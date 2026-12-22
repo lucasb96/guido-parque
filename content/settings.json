@@ -2033,9 +2033,9 @@
         }
     ],
     "condo_rateio": {
-        "fonte": "Apresentação da AGI (25/11/2026), quadros de rateio",
-        "despesas": 198392.05,
-        "fundo_reserva": 9919.6,
+        "fonte": "Quadro de rateio atualizado na AGE de 21/12/2026 (com a remuneração do síndico)",
+        "despesas": 203892.05,
+        "fundo_reserva": 10194.6,
         "seguranca": {
             "basica": {
                 "mensal": 4200,
@@ -2211,17 +2211,17 @@
                 }
             }
         },
-        "nota_sindico": "O síndico eleito é morador: a previsão não diz se haverá remuneração, nem quanto custarão as assessorias jurídica e de engenharia que a OMA indica contratar nesse caso",
+        "nota_sindico": "O valor já inclui a remuneração do síndico (R$ 5.500 por mês, aprovada na AGE de 21/12). Ainda não inclui as assessorias jurídica e de engenharia que a OMA indica contratar, sem valor definido",
         "seguranca_aprovada": "completa"
     },
     "highlight": {
         "title": "Resultado da AGE de 21/12",
-        "text": "Votação encerrada às 23h59 de 21/12.",
+        "text": "Votação de 21/12. Síndico: R$ 5.500/mês (≈ R$ 7,39 por apartamento).",
         "items": [
             {
                 "label": "Envidraçamento",
                 "value": "Pré-aprovado",
-                "detail": "94,79% · depende do Corpo de Bombeiros"
+                "detail": "94,79% · drywall resistente a fogo · falta o Corpo de Bombeiros"
             },
             {
                 "label": "Regulamento Interno",
