@@ -1010,8 +1010,8 @@
     "1Hy13HP7tjhVd80dmi-GG5Wd5OMebZFjA": {
         "id": "1Hy13HP7tjhVd80dmi-GG5Wd5OMebZFjA",
         "name": "LAUDO - GUIDO CALOI..pdf",
-        "title": null,
-        "description": null,
+        "title": "Laudo técnico de inspeção das áreas comuns (HFX)",
+        "description": "Inspeção das 4 torres e das áreas comuns feita pela HFX Assessoria em 01, 02 e 03/12/2026: 948 apontamentos com fotos, níveis de risco e recomendações à Cury. 565 páginas.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1021,12 +1021,12 @@
         "first_seen": "2026-12-22 18:43:38",
         "text_status": "ok",
         "char_count": 191485,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Laudo",
+        "doc_date": "03/12/2026"
     },
     "1IFOIuFONuCHyRmPH0Ap9mDxd0uvHmuej": {
         "id": "1IFOIuFONuCHyRmPH0Ap9mDxd0uvHmuej",
