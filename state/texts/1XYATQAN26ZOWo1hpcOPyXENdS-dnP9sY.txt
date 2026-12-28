@@ -1,0 +1,365 @@
+20261223u63059273000121
+
+## PREFEITURA DO MUNICÍPIO DE SÃO PAULO
+
+## SECRETARIA MUNICIPAL DA FAZENDA
+
+## NOTA FISCAL ELETRÔNICA DE SERVIÇOS - NFS-e
+
+RPS Nº 284776 Série 1, emitido em 23/12/2026
+
+Número da Nota
+
+00178269
+
+Data e Hora de Emissão
+
+23/12/2026 10:13:35
+
+Código de Verificação
+
+A2M7-XKFM
+
+Identificador Nacional: 35503081263059273000121000000017826926120149324086
+
+CPF/CNPJ:
+
+63.059.273/0001-21
+
+Nome/Razão Social:
+
+Endereço:
+
+Inscrição Municipal: 1.064.611-6
+
+OMA ADMINISTRACAO DE IMOVEIS E CORRETAGEM LTDA
+
+AV PAULISTA 807, ANDAR 1 - BELA VISTA - CEP: 01311-915
+
+Município: São Paulo UF: SP
+
+Nome/Razão Social:
+
+CPF/CNPJ:
+
+Endereço:
+
+Município:
+
+GUIDO PARQUE NACOES UNIDAS
+
+70.815.888/0001-04
+
+GUIDO CALOI S/N - JARDIM SAO LUIS - CEP: 05802-140
+
+São Paulo
+
+CPF/CNPJ: ---- UF:
+
+E-mail: ----
+
+## INTERMEDIÁRIO DE SERVIÇOS
+
+Nome/Razão Social:
+
+GESTÃO DE RECEBIMENTOS R$ 2.827,20
+
+Contribuição Previdenciária - Retida (R$)
+
+----
+
+## DISCRIMINAÇÃO DE SERVIÇOS
+
+## VALOR TOTAL DO SERVIÇO = R$ 2.827,20
+
+IRRF (R$)
+
+COFINS (R$)
+
+PIS/PASEP (R$)
+
+IPI (R$)
+
+0,00
+
+0,00
+
+84,81
+
+18,38
+
+0,00
+
+Contribuições Sociais - Retidas (R$)
+
+Descrição Contribuições Sociais - Retidas
+
+131,46
+
+3 - PIS/COFINS/CSLL Retidos.
+
+Código do Serviço
+
+03212 - Administração de imóveis, exceto se realizada via plataforma digital
+
+Valor Total das Deduções (R$)
+
+Base de Cálculo (R$)
+
+Alíquota (%)
+
+Valor do ISS (R$)
+
+Crédito Programa da NFP (R$)
+
+0,00
+
+2.827,20
+
+5,00%
+
+141,36
+
+0,00
+
+Município de Prestação do Serviço Número Inscrição da Obra Valor Aproximado dos Tributos / Fonte
+
+-
+
+-
+
+-
+
+## OUTRAS INFORMAÇÕES
+
+(1) Esta NFS-e foi emitida com respaldo na Lei nº 14.097/2005; (2) Esta NFS-e não gera crédito no Programa da Nota Fiscal Paulistana pois o tomador não possui inscrição municipal em São Paulo; (3) Esta NFS-e substitui o RPS Nº 284776 Série 1, emitido em 23/12/2026; (4) Data de vencimento do ISS desta NFS-e: 10/01/2027; (5) Informações preenchidas nos campos de PIS e COFINS são referentes aos valores totais sobre a operação.;
+
+## TOMADOR DE SERVIÇOS
+
+Inscrição Municipal: ----
+
+## PRESTADOR DE SERVIÇOS
+
+## IMPOSTO E CONTRIBUIÇÃO SOBRE BENS E SERVIÇOS (IBS E CBS)
+
+CPF/CNPJ:
+
+CPF/CNPJ/NIF do Fornecedor Identificador: 35503081263059273000121000000017826926120149324086
+
+Número da Nota
+
+63.059.273/0001-21
+
+00178269
+
+Código de Verificação
+
+A2M7-XKFM
+
+70.815.888/0001-04
+
+Nome/Razão Social:
+
+Endereço:
+
+Bairro:
+
+GUIDO PARQUE NACOES UNIDAS
+
+GUIDO CALOI
+
+JARDIM SAO LUIS
+
+Município:
+
+País:
+
+----
+
+Estado/Província/Região:
+
+CPF/CNPJ:
+
+3550308 - São Paulo - SP
+
+----
+
+70.815.888/0001-04
+
+Nome/Razão Social:
+
+Endereço:
+
+Bairro:
+
+GUIDO PARQUE NACOES UNIDAS
+
+GUIDO CALOI
+
+JARDIM SAO LUIS
+
+Município:
+
+País:
+
+----
+
+Estado/Província/Região:
+
+3550308 - São Paulo - SP
+
+----
+
+CIB: ----
+
+Número de identificação da obra:
+
+Endereço: GUIDO CALOI
+
+----
+
+INFORMAÇÕES DE ENDEREÇO NACIONAL
+
+INFORMAÇÕES DE ENDEREÇO NO EXTERIOR
+
+Cidade:
+
+----
+
+## IMÓVEL / OBRA
+
+Inscrição Imobiliária Fiscal:
+
+Nº: S/N
+
+Complemento:
+
+Município: 3550308 - São Paulo - SP
+
+País: ---- Bairro: JARDIM SÃO LUÍS
+
+INFORMAÇÕES DE ENDEREÇO NACIONAL
+
+INFORMAÇÕES DE ENDEREÇO NO EXTERIOR
+
+Cidade: ----
+
+Estado/Província/Região:
+
+Local de prestação:
+
+Localidade de incidência:
+
+Tipo de operação:
+
+Situação tributária:
+
+----
+
+3550308 - São Paulo - SP
+
+3550308 - São Paulo - SP
+
+1-Fornecimento com pagamento posterior.
+
+200 - Alíquota reduzida
+
+Classificação tributária: 200046
+
+NBS:
+
+NCM:
+
+## SERVIÇO PRESTADO
+
+Código indicador da operação:
+
+Operação de doação:
+
+Operação de uso:
+
+## CLASSIFICAÇÃO TRIBUTÁRIA
+
+## OUTRAS CLASSIFICAÇÕES
+
+110011100 - Serviços de administração e locação de imóveis residenciais
+
+----
+
+| Valor dos Ajustes de IBS e CBS(R$) 0,00 | Base de Cálculo do IBS e CBS (R$) | Alíquota Estadual do IBS (%) 0,10% | Alíquota Municipal do IBS (%) 0,00% | Redução de Alíquota do IBS (%) 50,00% | Alíquota Efetiva do IBS (%) 0,05% | Valor Diferido do IBS (R$) - | Valor do IBS (R$) 1,29 |
+|-------------------------------------------|-------------------------------------|--------------------------------------|---------------------------------------|-----------------------------------------|-------------------------------------|---------------------------------|--------------------------|
+| Ajustes de IBS e CBS Exterior (R$) - | 2.582,65 | Alíquota da CBS (%) 0,90% | Alíquota da CBS (%) 0,90% | Redução de Alíquota da CBS (%) 50,00% | Alíquota Efetiva da CBS (%) 0,45% | Valor Diferido da CBS (R$) 0,00 | Valor da CBS (R$) 11,62 |
+
+## ESTORNO DE CRÉDITOS
+
+Valor CBS (R$):
+
+## DESTINATÁRIO
+
+NIF:
+
+Nº: S/N
+
+Compl.:
+
+Compl.:
+
+CEP:
+
+CEP:
+
+CEP:
+
+CEP:
+
+05802-140
+
+----
+
+05802-140
+
+----
+
+CEP: 05802-140
+
+CEP: ----
+
+E-mail:
+
+---- E-mail:
+
+----
+
+INFORMAÇÕES DE ENDEREÇO NACIONAL
+
+INFORMAÇÕES DE ENDEREÇO NO EXTERIOR
+
+Cidade:
+
+## ADQUIRENTE
+
+NIF:
+
+Nº:
+
+S/N
+
+----
+
+----
+
+020301
+
+Não
+
+Sim
+
+Valor IBS (R$):
+
+-
+
+-
+
+VALOR TOTAL COBRADO = R$ 2.827,20
+
+INFORMAÇÕES ADICIONAIS
