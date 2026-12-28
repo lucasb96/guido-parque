@@ -1850,8 +1850,8 @@
     "1XYATQAN26ZOWo1hpcOPyXENdS-dnP9sY": {
         "id": "1XYATQAN26ZOWo1hpcOPyXENdS-dnP9sY",
         "name": "GESTÃO DE RECEBIMENTOS.pdf",
-        "title": null,
-        "description": null,
+        "title": "Nota fiscal OMA: gestão de recebimentos (dez/2026)",
+        "description": "NFS-e de R$ 2.827,20 (R$ 3,80 por unidade) emitida pela OMA ao condomínio em 23/12/2026.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -1861,12 +1861,12 @@
         "first_seen": "2026-12-28 13:49:41",
         "text_status": "ok",
         "char_count": 4919,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "23/12/2026"
     },
     "1Y3nTCnkIlyiPnBpU_LqIze-ObOu9ndaR": {
         "id": "1Y3nTCnkIlyiPnBpU_LqIze-ObOu9ndaR",
@@ -2690,8 +2690,8 @@
     "1hku3j5NP9r6opmmUzloaOy_EmdTnZIsk": {
         "id": "1hku3j5NP9r6opmmUzloaOy_EmdTnZIsk",
         "name": "INSCRIÇÃO DE 1º\nESTABALECIMENTO JUNTO A SRF (CNPJ).pdf",
-        "title": null,
-        "description": null,
+        "title": "Nota fiscal OMA: inscrição do CNPJ do condomínio",
+        "description": "NFS-e de R$ 970,00 pela inscrição do condomínio na Receita Federal (CNPJ 70.815.888/0001-04), emitida em 22/12/2026.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -2701,12 +2701,12 @@
         "first_seen": "2026-12-28 13:49:41",
         "text_status": "ok",
         "char_count": 4960,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "22/12/2026"
     },
     "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I": {
         "id": "1hx0xeP9tdHQtO3RSPLBWLGMSjntcshE3xMD48vyZR_I",
@@ -2921,8 +2921,8 @@
     "1p33E6dyrD_3LZ-Wp2k7cb-38RN3khZQa": {
         "id": "1p33E6dyrD_3LZ-Wp2k7cb-38RN3khZQa",
         "name": "REEMBOLSO DE DESPESAS.pdf",
-        "title": null,
-        "description": null,
+        "title": "Nota de reembolso de despesas OMA (dez/2026)",
+        "description": "Material administrativo (R$ 1.488,00), hospedagem do condomínio na internet (R$ 210,00) e guarda de documentos (R$ 0,01). Total R$ 1.698,01.",
         "mime": "application/pdf",
         "folder_id": "1Facfx9GzPhTotkJDz3ZP_T6RLUzY314m",
         "folder_path": "GUIDO PARQUE NAÇÕES UNIDAS",
@@ -2932,12 +2932,12 @@
         "first_seen": "2026-12-28 13:49:41",
         "text_status": "ok",
         "char_count": 847,
-        "review_status": "new",
+        "review_status": "reviewed",
         "is_public": 1,
         "duplicate_of": null,
         "removed": 0,
-        "doc_type": "",
-        "doc_date": ""
+        "doc_type": "Administradora",
+        "doc_date": "22/12/2026"
     },
     "1pVytJJTAJPQvAyLSw5KOB1kB4phxLp7o": {
         "id": "1pVytJJTAJPQvAyLSw5KOB1kB4phxLp7o",
