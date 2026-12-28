@@ -1278,5 +1278,29 @@
         "doc_date": "03/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
+    },
+    "1XYATQAN26ZOWo1hpcOPyXENdS-dnP9sY": {
+        "title": "Nota fiscal OMA: gestão de recebimentos (dez/2026)",
+        "description": "NFS-e de R$ 2.827,20 (R$ 3,80 por unidade) emitida pela OMA ao condomínio em 23/12/2026.",
+        "doc_type": "Administradora",
+        "doc_date": "23/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1hku3j5NP9r6opmmUzloaOy_EmdTnZIsk": {
+        "title": "Nota fiscal OMA: inscrição do CNPJ do condomínio",
+        "description": "NFS-e de R$ 970,00 pela inscrição do condomínio na Receita Federal (CNPJ 70.815.888/0001-04), emitida em 22/12/2026.",
+        "doc_type": "Administradora",
+        "doc_date": "22/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "1p33E6dyrD_3LZ-Wp2k7cb-38RN3khZQa": {
+        "title": "Nota de reembolso de despesas OMA (dez/2026)",
+        "description": "Material administrativo (R$ 1.488,00), hospedagem do condomínio na internet (R$ 210,00) e guarda de documentos (R$ 0,01). Total R$ 1.698,01.",
+        "doc_type": "Administradora",
+        "doc_date": "22/12/2026",
+        "is_public": 1,
+        "review_status": "reviewed"
     }
 }
