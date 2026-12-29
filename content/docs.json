@@ -1302,5 +1302,21 @@
         "doc_date": "22/12/2026",
         "is_public": 1,
         "review_status": "reviewed"
+    },
+    "1boQ_0wkmYEPPwStA0_0gWCBPDWPYVdrg": {
+        "title": "Market4U: mercadinho 24 horas em breve no condomínio",
+        "description": "Cartaz de divulgação: mercado autônomo 24 horas da Market4U, com compra pelo aplicativo (Android e iPhone).",
+        "doc_type": "Comercial",
+        "doc_date": "",
+        "is_public": 1,
+        "review_status": "reviewed"
+    },
+    "192WGBSyXPyV6clD_12auzoLiSnigk7W-": {
+        "title": "Sorteio de Natal IPSCAPE: 12 meses de internet",
+        "description": "Resultado oficial do sorteio de 12 meses de internet para 5 apartamentos, em parceria com a IPSCAPE. Documento interno porque lista as unidades sorteadas.",
+        "doc_type": "Comercial",
+        "doc_date": "",
+        "is_public": 0,
+        "review_status": "reviewed"
     }
 }
