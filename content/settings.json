@@ -1804,6 +1804,12 @@
     },
     "announcements": [
         {
+            "date": "29/12/2026",
+            "title": "Mercadinho 24h da Market4U em breve",
+            "text": "O mercado autônomo vai funcionar 24 horas, com compra pelo aplicativo. Ainda sem data de abertura.",
+            "link": "#faq-pay-per-use"
+        },
+        {
             "date": "23/12/2026",
             "title": "Laudo das áreas comuns: 948 pendências",
             "text": "A inspeção da HFX aponta problemas em incêndio, elétrica e elevadores. A Cury precisa corrigir antes do recebimento.",
